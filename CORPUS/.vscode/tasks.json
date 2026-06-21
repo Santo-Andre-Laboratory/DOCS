@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "lab: discovery",
+      "type": "shell",
+      "command": "pwd && git status --short && find . -maxdepth 3 -type f | sort | sed -n '1,200p'",
+      "problemMatcher": []
+    },
+    {
+      "label": "lab: cargo test workspace",
+      "type": "shell",
+      "command": "cargo test --workspace",
+      "problemMatcher": ["$rustc"]
+    },
+    {
+      "label": "lab: make conformance",
+      "type": "shell",
+      "command": "make conformance",
+      "problemMatcher": []
+    },
+    {
+      "label": "lab: doc stale scan",
+      "type": "shell",
+      "command": "grep -R \"live\\|verified\\|connected\\|working\" -n docs .agents devin 2>/dev/null | head -100",
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "who": "chief_of_staff",
+  "did": "proposed",
+  "this": "action.open-aux-to-pack-emergence-first-card-v0",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "milestone:milestone.aux-to-pack-emergence.m1",
+  "if_ok": "create experiment card if five-field method is present",
+  "if_doubt": "ask Dan or Research Agent to narrow taxonomy",
+  "if_not": "archive action if it cannot be executed, verified, criticized, and briefed",
+  "status": "candidate",
+  "research": {
+    "kind": "short_term_action",
+    "front": "aux-to-pack-emergence",
+    "expected_duration": "1-3 days",
+    "expected_outputs": [
+      "experiment card",
+      "fixtures",
+      "scorecard",
+      "run folder",
+      "verification",
+      "critic review"
+    ]
+  }
+}

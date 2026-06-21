@@ -1,0 +1,16 @@
+{
+  "name": "Santo Andre Daily Morning Brief",
+  "status": "draft_not_created",
+  "cron": "30 8 * * *",
+  "timezone": "Europe/Lisbon",
+  "playbook": "!lab-morning-brief",
+  "requires_manual_success_first": true,
+  "max_acu_budget": "TODO",
+  "owner": "dan",
+  "forbidden": [
+    "auto-merge",
+    "auto-publish",
+    "auto-admit",
+    "send secrets"
+  ]
+}

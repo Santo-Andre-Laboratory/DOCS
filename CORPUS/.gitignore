@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Devin Desktop local config (contains secrets)
+.devin/config.local.json

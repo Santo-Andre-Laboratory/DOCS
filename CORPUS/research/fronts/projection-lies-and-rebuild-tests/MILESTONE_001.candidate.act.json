@@ -1,0 +1,19 @@
+{
+  "who": "dan",
+  "did": "defined",
+  "this": "milestone.projection-lies-and-rebuild-tests.m1",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "research_profile:santo-andre.research-profile.v1",
+  "if_ok": "short-term action may attach to this milestone",
+  "if_doubt": "keep milestone open for scoping if evidence plan is weak",
+  "if_not": "reject dependent action if front cannot define a testable capability",
+  "status": "candidate",
+  "research": {
+    "kind": "research_milestone",
+    "front": "projection-lies-and-rebuild-tests",
+    "title": "Projection Lies and Rebuild Tests",
+    "question": "How do projections deceive, and what rebuild tests reveal that deception?",
+    "capability_claim": "Drop, rebuild, hash, and compare projections to catch private truth and stale views.",
+    "priority_lane": "C"
+  }
+}

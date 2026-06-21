@@ -1,0 +1,16 @@
+{
+  "who": "dan",
+  "did": "registered_externalization_bridge",
+  "this": "santo-andre.research-object-profile.v1",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "international_pack:sha256:a695ee4775d0fb406a5c7aaf2b6039923003ffb655d55239a135664043d22e8e;source_pdf:sha256:3dff193bd03c636888b32ad6c6c26f96985941ba91d21881c7c50f8d3b239ad8",
+  "if_ok": "use research object layout for public/citable packages when Dan approves scope",
+  "if_doubt": "hold release if redaction, license, or non-claims are incomplete",
+  "if_not": "do not publish package or claim DOI readiness",
+  "status": "candidate",
+  "externalization": {
+    "kind": "research_object_bridge",
+    "role": "external passport, not semantic authority",
+    "source_pack_sha256": "a695ee4775d0fb406a5c7aaf2b6039923003ffb655d55239a135664043d22e8e"
+  }
+}

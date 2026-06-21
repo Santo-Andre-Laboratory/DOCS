@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lab-readonly": {
+      "command": "lab",
+      "args": ["mcp", "--read-only"],
+      "env": {
+        "LAB_MCP_MODE": "read_only"
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# Devin blueprint draft - review in Devin Web before approval.
+# This describes the desired environment; it is not proof that the environment exists.
+initialize:
+  - name: install-system-tools
+    run: |
+      echo "Install Rust, Node, Python, jq, ripgrep, git, docker if absent."
+      echo "This is a blueprint placeholder; replace with actual org-approved commands."
+maintenance:
+  - name: repository-check
+    run: |
+      git status --short
+      find . -maxdepth 3 -type f | sort | sed -n '1,200p'
+knowledge:
+  - "Read AGENTS.md before work."
+  - "Only admitted LogLine Acts are durable semantic consequence."
+  - "Devin output is material/candidate/evidence, not truth."
+  - "No fake green. No invented wiring."
+clone:
+  method: organization_default

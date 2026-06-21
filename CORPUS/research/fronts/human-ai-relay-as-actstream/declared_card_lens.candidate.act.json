@@ -1,0 +1,49 @@
+{
+  "who": "dan",
+  "did": "declared",
+  "this": "santo-andre.card-lens.v0",
+  "when": "2026-06-14T21:36:59Z",
+  "confirmed_by": "minilab.substrate.v0 (one primitive: the LogLine Act) + ACADEMY.md card vocabulary + research-profile front human-ai-relay-as-actstream",
+  "if_ok": "UIs and agents may speak card/board/deck/table/hand/game as nicknames for Acts; no new primitive and no new authority is created",
+  "if_doubt": "if a card ever needs to be anything other than a LogLine Act, stop and open a ghost — that is drift",
+  "if_not": "supersede with a later card-lens act; never let the nickname become a primitive",
+  "status": "candidate",
+  "card_lens": {
+    "kind": "ui_lens",
+    "version": "0.0.0",
+    "one_primitive": "The LogLine Act is the only primitive. Card, Board, Deck, Table, Hand, Game are UI/agent nicknames — opinions for talking, never new shapes, never new authority. A card is the same Act that registered the Constitution, rendered.",
+    "lexicon": {
+      "card": "a LogLine Act, rendered for a human or agent surface",
+      "front": "how the surface renders the Act's nine slots and AUX",
+      "play_a_card": "submit a candidate to the gate (admission); the gate decides",
+      "table": "the ledger — admitted Acts only",
+      "board": "agent-facing nickname for the table",
+      "deck": "a pack — loadable card vocabulary, never canon",
+      "hand": "a selection/projection of cards available to play now",
+      "game": "a run — one bounded cycle of Acts (session)",
+      "move": "a single Act within a game"
+    },
+    "law": [
+      "no card is down until the gate admits it",
+      "the table renders only admitted Acts; a candidate shown must be marked not-yet-played",
+      "card/board/deck vocabulary is a pack, never canon",
+      "the nickname creates no authority — only the Act behind it does",
+      "playing is admission; the gate is the only thing that turns a held card into a played one"
+    ],
+    "belongs_to_front": "human-ai-relay-as-actstream",
+    "seed": "the presence-home record-an-act textarea + live feed (passport.minilab.work) is the first card and the first table: a blank note card played onto the ledger",
+    "reads": {
+      "human": "plays cards, sees the table",
+      "agent": "plays moves onto the board, formed by the cycle",
+      "academy": "reads the same act-stream as evidence and proposes new cards"
+    }
+  },
+  "law": {
+    "superior": [
+      "pinned_canon",
+      "minilab.substrate.v0"
+    ],
+    "scope": "ui_lens_declaration_candidate",
+    "shape": "flat_nine_slots_plus_aux"
+  }
+}

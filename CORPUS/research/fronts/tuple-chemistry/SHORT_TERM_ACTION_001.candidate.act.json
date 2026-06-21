@@ -1,0 +1,24 @@
+{
+  "who": "chief_of_staff",
+  "did": "proposed",
+  "this": "action.open-tuple-chemistry-first-card-v0",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "milestone:milestone.tuple-chemistry.m1",
+  "if_ok": "create experiment card if five-field method is present",
+  "if_doubt": "ask Dan or Research Agent to narrow taxonomy",
+  "if_not": "archive action if it cannot be executed, verified, criticized, and briefed",
+  "status": "candidate",
+  "research": {
+    "kind": "short_term_action",
+    "front": "tuple-chemistry",
+    "expected_duration": "1-3 days",
+    "expected_outputs": [
+      "experiment card",
+      "fixtures",
+      "scorecard",
+      "run folder",
+      "verification",
+      "critic review"
+    ]
+  }
+}

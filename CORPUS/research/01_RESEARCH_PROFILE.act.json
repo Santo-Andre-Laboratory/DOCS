@@ -1,0 +1,132 @@
+{
+  "who": "dan",
+  "did": "authored",
+  "this": "santo-andre.research-profile.v1",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "source_pdf:sha256:3dff193bd03c636888b32ad6c6c26f96985941ba91d21881c7c50f8d3b239ad8",
+  "if_ok": "experiments may reference this profile after admission",
+  "if_doubt": "do not accept dependent experiments until profile hash is filled from admitted Act",
+  "if_not": "freeze dependent experiments as non-admitted research material",
+  "status": "candidate",
+  "research": {
+    "kind": "research_profile",
+    "version": "1.0.0",
+    "title": "Santo André Research Profile",
+    "source_pdf_sha256": "3dff193bd03c636888b32ad6c6c26f96985941ba91d21881c7c50f8d3b239ad8",
+    "question": "What does LogLine become when it is studied and operated as a living structure for action, memory, evidence, doubt, consequence, and institutional learning?",
+    "evidence_counts": [
+      "hash-bound experiment chains",
+      "run folders",
+      "verification Acts",
+      "critic Acts",
+      "Daily Briefs",
+      "Dan decisions",
+      "admitted/doubted/rejected outcomes"
+    ],
+    "non_claims": [
+      "The PDF examples are not admitted canon shape as written.",
+      "The Research Bench is not Lab.",
+      "Run folders are evidence substrate, not ledger."
+    ],
+    "fronts": [
+      {
+        "slug": "tuple-chemistry",
+        "title": "Tuple Chemistry",
+        "question": "What stable behavior emerges from the nine-slot tuple as an institutional molecule?"
+      },
+      {
+        "slug": "if-doubt-as-engine",
+        "title": "if_doubt as Engine",
+        "question": "Can if_doubt become the active branch that drives research instead of an error sink?"
+      },
+      {
+        "slug": "ghost-records",
+        "title": "Ghost Records",
+        "question": "How should absence, insufficiency, conflict, and incompleteness be preserved as future work?"
+      },
+      {
+        "slug": "epistemic-field-computing",
+        "title": "Epistemic Field Computing",
+        "question": "Can local epistemic states across many small Acts compose into a field the Lab can navigate?"
+      },
+      {
+        "slug": "auditable-mathematical-simulation",
+        "title": "Auditable Mathematical Simulation",
+        "question": "How can simulations be convincing evidence without becoming government?"
+      },
+      {
+        "slug": "pre-ghost-immune-recognition",
+        "title": "Pre-Ghost Immune Recognition",
+        "question": "Can weak Acts be detected before they become Ghosts or false closures?"
+      },
+      {
+        "slug": "aux-to-pack-emergence",
+        "title": "AUX to Pack Emergence",
+        "question": "When does repeated AUX structure deserve promotion into a pack without becoming canon drift?"
+      },
+      {
+        "slug": "projection-lies-and-rebuild-tests",
+        "title": "Projection Lies and Rebuild Tests",
+        "question": "How do projections deceive, and what rebuild tests reveal that deception?"
+      },
+      {
+        "slug": "human-ai-relay-as-actstream",
+        "title": "Human-AI Relay as Actstream",
+        "question": "What is the right relay between Dan, agents, Devin, local models, and Apps when every consequential handoff has Act shape?"
+      },
+      {
+        "slug": "failure-ecology",
+        "title": "Failure Ecology",
+        "question": "What ecology of failures makes the Lab safer, smarter, and more alive?"
+      }
+    ],
+    "priority_lanes": [
+      {
+        "lane": "A",
+        "title": "Immune System",
+        "fronts": [
+          "if-doubt-as-engine",
+          "ghost-records",
+          "pre-ghost-immune-recognition"
+        ],
+        "reason": "Fastest path to visible learning: doubts, ghosts, and weak-Act detection."
+      },
+      {
+        "lane": "B",
+        "title": "Tuple / Pack Chemistry",
+        "fronts": [
+          "tuple-chemistry",
+          "aux-to-pack-emergence"
+        ],
+        "reason": "Most native LogLine research: how the primitive forms higher structures."
+      },
+      {
+        "lane": "C",
+        "title": "Shadow & Projection",
+        "fronts": [
+          "auditable-mathematical-simulation",
+          "projection-lies-and-rebuild-tests"
+        ],
+        "reason": "Most useful for governance: simulation, rebuild, and not fooling yourself."
+      },
+      {
+        "lane": "D",
+        "title": "Population & Culture",
+        "fronts": [
+          "human-ai-relay-as-actstream",
+          "failure-ecology",
+          "epistemic-field-computing"
+        ],
+        "reason": "Most human/fun: how the nation feels alive without becoming noise."
+      }
+    ],
+    "first_experiment": "pre-ghost-immune-recognition/EXP-001"
+  },
+  "law": {
+    "superior": [
+      "pinned_canon",
+      "formal_foundations_pointer_act_if_available"
+    ],
+    "shape": "flat_nine_slots_plus_aux"
+  }
+}

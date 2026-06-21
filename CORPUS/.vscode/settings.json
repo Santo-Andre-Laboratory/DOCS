@@ -1,0 +1,15 @@
+{
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "editor.formatOnSave": false,
+  "editor.rulers": [100],
+  "markdown.validate.enabled": true,
+  "yaml.validate": true,
+  "rust-analyzer.check.command": "clippy",
+  "python.analysis.typeCheckingMode": "basic",
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "chat.mcp.discovery.enabled": true,
+  "chat.pluginLocations": {
+    "${workspaceFolder}/configs/agent-plugin": false
+  }
+}

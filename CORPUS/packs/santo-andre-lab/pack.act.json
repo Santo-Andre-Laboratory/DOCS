@@ -1,0 +1,29 @@
+{
+  "who": "dan",
+  "did": "declared",
+  "this": "santo-andre.lab-pack.v0",
+  "when": "2026-06-15T02:50:17Z",
+  "confirmed_by": "LAB_PACK.md + canon.lock (canon@2ebed9a, conformance@389a6b6) + minilab.substrate.v0",
+  "if_ok": "this Space loads the Lab Pack: its fields, workflows, qualifiers, templates, and vectors govern interpretation under Canon",
+  "if_doubt": "open a pack_bootstrap_ghost; do not treat unproven pack behavior as authority",
+  "if_not": "supersede with a later declared lab-pack act; never let the pack restate or extend Canon",
+  "status": "candidate",
+  "pack": {
+    "id": "santo-andre.lab-pack.v0",
+    "kind": "loaded_interpretation",
+    "contract_doc": "LAB_PACK.md",
+    "law": "Packs do not extend Canon; they extend interpretation under Canon.",
+    "fields": ["pack", "template", "workflow", "policy", "qualifier", "runtime", "run"],
+    "field_rule": "identity-bearing references are hashes, never floating names; 0 means none",
+    "register_only": "qualifier=0 AND runtime=0 AND run=0",
+    "qualified_run": "mints a new result Act citing the request; never mutates the request",
+    "type": "inferred from template/workflow/policy/qualifier/runtime/run/sent_to; never a field",
+    "destination": "transport.sent_to on the envelope; never inside the Act",
+    "vectors": "packs/santo-andre-lab/vectors/{valid,invalid,ambiguous} — interpretation only, canon imported"
+  },
+  "law": {
+    "superior": ["pinned_canon", "minilab.substrate.v0"],
+    "scope": "pack_declaration_candidate",
+    "shape": "flat_nine_slots_plus_aux"
+  }
+}

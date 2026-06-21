@@ -1,0 +1,24 @@
+{
+  "who": "agent_academy",
+  "did": "certified",
+  "this": "agent.<role>.v0",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "academy_profile:sha256:<hash>",
+  "if_ok": "agent may work inside declared scope",
+  "if_doubt": "restrict agent to report-only mode",
+  "if_not": "do not assign agent to experiments",
+  "status": "candidate",
+  "agent": {
+    "kind": "agent_contract",
+    "role": "",
+    "mission": "",
+    "inputs": [],
+    "outputs": [],
+    "allowed_actions": [],
+    "forbidden_actions": [],
+    "sandbox_profile": "",
+    "scorecard": "",
+    "handoff_format": "",
+    "failure_behavior": []
+  }
+}

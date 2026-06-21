@@ -1,0 +1,28 @@
+{
+  "who": "chief_of_staff",
+  "did": "issued",
+  "this": "experiment.<id>",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "research_profile:sha256:<hash>;milestone:sha256:<hash>;short_term_action:sha256:<hash>",
+  "if_ok": "provision sandbox and assign agents",
+  "if_doubt": "hold experiment until missing hashes are resolved",
+  "if_not": "reject experiment as ungrounded",
+  "status": "candidate",
+  "experiment": {
+    "kind": "experiment_card",
+    "question": "",
+    "hypothesis": "",
+    "method": "",
+    "evidence_plan": [],
+    "stop_next_rule": [],
+    "agents": [],
+    "sandbox": "",
+    "budget": {},
+    "acceptance": {}
+  },
+  "research": {
+    "profile_hash": "sha256:<hash>",
+    "milestone_hash": "sha256:<hash>",
+    "short_term_action_hash": "sha256:<hash>"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "who": "dan",
+  "did": "defined",
+  "this": "santo-andre.research-milestones.v1",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "research_profile:santo-andre.research-profile.v1;source_pdf:sha256:3dff193bd03c636888b32ad6c6c26f96985941ba91d21881c7c50f8d3b239ad8",
+  "if_ok": "short-term actions may attach to these milestones after profile admission",
+  "if_doubt": "hold actions if milestone cannot name evidence required",
+  "if_not": "archive actions attached to rejected milestones",
+  "status": "candidate",
+  "research": {
+    "kind": "research_milestone_set",
+    "profile_ref": "santo-andre.research-profile.v1",
+    "milestones": [
+      {
+        "id": "M01",
+        "front": "tuple-chemistry",
+        "title": "Tuple Chemistry M1",
+        "capability_claim": "Map tuple-slot interactions as chemistry: actor, action, payload, time, witness, branches, status.",
+        "minimum_corpus": "10 fixture Acts or 3 real runs, whichever exists first",
+        "success_criteria": [
+          "one experiment card exists",
+          "one run folder exists",
+          "verification + critique exist",
+          "Dan decision candidate exists"
+        ],
+        "failure_criteria": [
+          "cannot state five-field method",
+          "cannot produce replayable evidence",
+          "critic finds unsupported conclusion"
+        ]
+      },
+      {
+        "id": "M02",
+        "front": "if-doubt-as-engine",
+        "title": "if_doubt as Engine M1",
+        "capability_claim": "Study doubt as a productive engine: branch, schedule, dispatch, and repair.",
+        "minimum_corpus": "10 fixture Acts or 3 real runs, whichever exists first",
+        "success_criteria": [
+          "one experiment card exists",
+          "one run folder exists",
+          "verification + critique exist",
+          "Dan decision candidate exists"
+        ],
+        "failure_criteria": [
+          "cannot state five-field method",
+          "cannot produce replayable evidence",
+          "critic finds unsupported conclusion"
+        ]
+      },
+      {
+        "id": "M03",
+        "front": "ghost-records",
+        "title": "Ghost Records M1",
+        "capability_claim": "Build and evaluate Ghost records as honest memory rather than failure.",
+        "minimum_corpus": "10 fixture Acts or 3 real runs, whichever exists first",
+        "success_criteria": [
+          "one experiment card exists",
+          "one run folder exists",
+          "verification + critique exist",
+          "Dan decision candidate exists"
+        ],
+        "failure_criteria": [
+          "cannot state five-field method",
+          "cannot produce replayable evidence",
+          "critic finds unsupported conclusion"
+        ]
+      },
+      {
+        "id": "M04",
+        "front": "epistemic-field-computing",
+        "title": "Epistemic Field Computing M1",
+        "capability_claim": "Model clusters of certainty, doubt, risk, evidence, and silence as a navigable field.",
+        "minimum_corpus": "10 fixture Acts or 3 real runs, whichever exists first",
+        "success_criteria": [
+          "one experiment card exists",
+          "one run folder exists",
+          "verification + critique exist",
+          "Dan decision candidate exists"
+        ],
+        "failure_criteria": [
+          "cannot state five-field method",
+          "cannot produce replayable evidence",
+          "critic finds unsupported conclusion"
+        ]
+      },
+      {
+        "id": "M05",
+        "front": "auditable-mathematical-simulation",
+        "title": "Auditable Mathematical Simulation M1",
+        "capability_claim": "Run real rules against shadow histories, then compare traces, diffs, costs, and risk findings.",
+        "minimum_corpus": "10 fixture Acts or 3 real runs, whichever exists first",
+        "success_criteria": [
+          "one experiment card exists",
+          "one run folder exists",
+          "verification + critique exist",
+          "Dan decision candidate exists"
+        ],
+        "failure_criteria": [
+          "cannot state five-field method",
+          "cannot produce replayable evidence",
+          "critic finds unsupported conclusion"
+        ]
+      },
+      {
+        "id": "M06",
+        "front": "pre-ghost-immune-recognition",
+        "title": "Pre-Ghost Immune Recognition M1",
+        "capability_claim": "Detect vague actors, weak confirmations, empty if_doubt, status mismatch, and contradiction shadows.",
+        "minimum_corpus": "10 fixture Acts or 3 real runs, whichever exists first",
+        "success_criteria": [
+          "one experiment card exists",
+          "one run folder exists",
+          "verification + critique exist",
+          "Dan decision candidate exists"
+        ],
+        "failure_criteria": [
+          "cannot state five-field method",
+          "cannot produce replayable evidence",
+          "critic finds unsupported conclusion"
+        ]
+      },
+      {
+        "id": "M07",
+        "front": "aux-to-pack-emergence",
+        "title": "AUX to Pack Emergence M1",
+        "capability_claim": "Track recurring AUX patterns, score usefulness, and define promotion/rejection criteria.",
+        "minimum_corpus": "10 fixture Acts or 3 real runs, whichever exists first",
+        "success_criteria": [
+          "one experiment card exists",
+          "one run folder exists",
+          "verification + critique exist",
+          "Dan decision candidate exists"
+        ],
+        "failure_criteria": [
+          "cannot state five-field method",
+          "cannot produce replayable evidence",
+          "critic finds unsupported conclusion"
+        ]
+      },
+      {
+        "id": "M08",
+        "front": "projection-lies-and-rebuild-tests",
+        "title": "Projection Lies and Rebuild Tests M1",
+        "capability_claim": "Drop, rebuild, hash, and compare projections to catch private truth and stale views.",
+        "minimum_corpus": "10 fixture Acts or 3 real runs, whichever exists first",
+        "success_criteria": [
+          "one experiment card exists",
+          "one run folder exists",
+          "verification + critique exist",
+          "Dan decision candidate exists"
+        ],
+        "failure_criteria": [
+          "cannot state five-field method",
+          "cannot produce replayable evidence",
+          "critic finds unsupported conclusion"
+        ]
+      },
+      {
+        "id": "M09",
+        "front": "human-ai-relay-as-actstream",
+        "title": "Human-AI Relay as Actstream M1",
+        "capability_claim": "Study handoffs, daily briefs, service language, overload, and decision compression.",
+        "minimum_corpus": "10 fixture Acts or 3 real runs, whichever exists first",
+        "success_criteria": [
+          "one experiment card exists",
+          "one run folder exists",
+          "verification + critique exist",
+          "Dan decision candidate exists"
+        ],
+        "failure_criteria": [
+          "cannot state five-field method",
+          "cannot produce replayable evidence",
+          "critic finds unsupported conclusion"
+        ]
+      },
+      {
+        "id": "M10",
+        "front": "failure-ecology",
+        "title": "Failure Ecology M1",
+        "capability_claim": "Classify failures, false greens, drift, missing evidence, bad claims, weak methods, and dead fronts.",
+        "minimum_corpus": "10 fixture Acts or 3 real runs, whichever exists first",
+        "success_criteria": [
+          "one experiment card exists",
+          "one run folder exists",
+          "verification + critique exist",
+          "Dan decision candidate exists"
+        ],
+        "failure_criteria": [
+          "cannot state five-field method",
+          "cannot produce replayable evidence",
+          "critic finds unsupported conclusion"
+        ]
+      }
+    ]
+  },
+  "law": {
+    "shape": "flat_nine_slots_plus_aux"
+  }
+}

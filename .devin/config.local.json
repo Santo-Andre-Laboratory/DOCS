@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "devin-platform": {
+      "url": "https://mcp.devin.ai/mcp",
+      "transport": "http",
+      "headers": {
+        "Authorization": "Bearer cog_2g4wldzzcpk4g3vfduiq7scczyvw2yfdfncrhxfcntzm22vil43q"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "who": "critic_agent",
+  "did": "challenged",
+  "this": "run.<experiment>.<cycle>",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "critic_report:sha256:<hash>",
+  "if_ok": "allow Reporter to brief with caveats",
+  "if_doubt": "escalate unresolved objections to Dan",
+  "if_not": "block admission and create repair action",
+  "status": "candidate",
+  "critic": {
+    "kind": "critic_review",
+    "severity": "",
+    "objections": [],
+    "recommended_next": []
+  }
+}

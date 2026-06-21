@@ -1,0 +1,19 @@
+{
+  "_comment": "Copy this to .devin/config.local.json and fill in your local values. This file is gitignored — never commit secrets.",
+  "mcpServers": {
+    "lab-readonly": {
+      "env": {
+        "LAB_DB_URL": "postgres://localhost:54322/postgres",
+        "LAB_MCP_MODE": "read_only"
+      }
+    },
+    "supabase": {
+      "command": "npx",
+      "args": ["-y", "supabase", "mcp"],
+      "env": {
+        "SUPABASE_URL": "https://your-project.supabase.co",
+        "SUPABASE_SERVICE_KEY": "your-service-key-here"
+      }
+    }
+  }
+}

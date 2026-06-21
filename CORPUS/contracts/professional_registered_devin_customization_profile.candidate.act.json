@@ -1,0 +1,17 @@
+{
+  "who": "dan",
+  "when": "2026-06-14T20:57:03Z",
+  "status": "candidate",
+  "did": "registered_profile",
+  "this": "santo-andre.devin-customization-profile.v3",
+  "confirmed_by": "source:devin_docs_research_and_v3_pack",
+  "if_ok": "configure Devin Web/Desktop from reviewed docs and configs",
+  "if_doubt": "do not activate schedules or privileged MCP tools",
+  "if_not": "keep Devin customization as draft material only",
+  "devin": {
+    "kind": "customization_profile",
+    "web_docs": "docs/devin/DEVIN_WEB_ORG_SETUP.md",
+    "desktop_docs": "docs/devin/DEVIN_DESKTOP_VSCODE_CUSTOMIZATION.md",
+    "requires_manual_setup": true
+  }
+}

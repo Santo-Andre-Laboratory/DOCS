@@ -1,0 +1,11 @@
+scorecard_id: santo-andre.verification.v1
+checks:
+- required_outputs_exist
+- hashes_computed
+- replay_hash_matches
+- invariants_pass
+- test_log_exists
+- score_json_valid
+- candidate_acts_reference_research_hashes
+- report_claims_supported
+fail_result: doubted verification Act

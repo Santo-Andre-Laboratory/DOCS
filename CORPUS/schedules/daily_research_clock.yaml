@@ -1,0 +1,37 @@
+clock_id: santo-andre.daily-research-clock.v1
+timezone: Europe/Lisbon
+daily:
+- time: 07:00
+  role: chief_of_staff
+  action: read_context_and_create_daily_cards
+- time: 07:30
+  role: research_agent
+  action: refine_method
+- time: 08:00
+  role: builder_or_devin
+  action: run_selected_experiment
+- time: 09:00
+  role: local_model_agent
+  action: parallel_low_cost_inference_when_useful
+- time: '10:00'
+  role: verifier_agent
+  action: verify_runs
+- time: '10:30'
+  role: critic_agent
+  action: attack_conclusion
+- time: '11:00'
+  role: reporter_agent
+  action: draft_daily_brief
+- time: '11:30'
+  role: archivist_agent
+  action: close_run_folders_and_references
+- time: '12:00'
+  role: dan
+  action: admit_doubt_refuse_redirect
+- time: '18:00'
+  role: archivist_agent
+  action: final_archive_and_heatmap_update
+- time: '22:00'
+  role: local_model_agent
+  action: low_risk_candidate_material_only
+law: Clock surfaces due Acts; night runs cannot admit truth.

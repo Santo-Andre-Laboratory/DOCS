@@ -1,0 +1,20 @@
+{
+  "who": "dan",
+  "when": "2026-06-14T20:57:03Z",
+  "status": "candidate",
+  "did": "declared_rule",
+  "this": "santo-andre.professional-ai-code-lab-standard.v3",
+  "confirmed_by": "source:professional_ai_code_lab_v3_pack",
+  "if_ok": "use professional lab standard as candidate operating doctrine after review",
+  "if_doubt": "open ghost for unresolved standard conflict",
+  "if_not": "do not use as active procedure",
+  "law": {
+    "kind": "professional_lab_standard",
+    "superior": [
+      "LogLine admission boundary",
+      "Santo Andre Laboratory PDF method",
+      "Formal Foundations"
+    ],
+    "not_authority_until_admitted": true
+  }
+}

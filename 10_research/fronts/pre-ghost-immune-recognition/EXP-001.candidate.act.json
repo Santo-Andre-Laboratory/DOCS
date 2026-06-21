@@ -1,0 +1,48 @@
+{
+  "who": "chief_of_staff",
+  "did": "issued",
+  "this": "experiment.exp-001.pre-ghost-detector",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "research_profile:santo-andre.research-profile.v1;milestone:milestone.pre-ghost-immune-recognition.m1;short_term_action:action.build-pre-ghost-detector-v0",
+  "if_ok": "provision sandbox and assign verifier/critic after readiness check",
+  "if_doubt": "hold experiment until missing hashes or fixtures are resolved",
+  "if_not": "reject experiment as ungrounded if chain refs are absent",
+  "status": "candidate",
+  "experiment": {
+    "kind": "experiment_card",
+    "front": "pre-ghost-immune-recognition",
+    "question": "Can weak Acts be detected before they become Ghost Records or false closures?",
+    "hypothesis": "Pre-Ghost risk can be detected from vague actor, vague verb, weak confirmation, empty if_doubt, status mismatch, missing evidence, and contradiction shadow.",
+    "method": "Run deterministic simulation over fixture Acts and classify pre-ghost signals; compare against verifier and critic findings.",
+    "evidence_plan": [
+      "run.log",
+      "test.log",
+      "score.json",
+      "invariant_report.json",
+      "replay_hash.txt",
+      "report.md",
+      "candidate_acts/"
+    ],
+    "stop_next_rule": [
+      "stop if verifier fails twice",
+      "stop if critic finds high severity issue",
+      "repeat with calibrated thresholds if overflags",
+      "brief Dan if score >= threshold and objections are bounded"
+    ],
+    "autonomy_budget": {
+      "max_cycles": 3,
+      "max_wall_time_hours": 4,
+      "max_files_changed": 30
+    },
+    "acceptance": {
+      "replay_hash_matches": true,
+      "invariants_passed": true,
+      "score_minimum": 0.75
+    }
+  },
+  "research": {
+    "profile_ref": "santo-andre.research-profile.v1",
+    "milestone_ref": "milestone.pre-ghost-immune-recognition.m1",
+    "short_term_action_ref": "action.build-pre-ghost-detector-v0"
+  }
+}

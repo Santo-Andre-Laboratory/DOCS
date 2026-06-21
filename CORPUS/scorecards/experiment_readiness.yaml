@@ -1,0 +1,15 @@
+scorecard_id: santo-andre.experiment-readiness.v1
+checks:
+- has_research_profile_hash
+- has_milestone_hash
+- has_short_term_action_hash
+- has_question
+- has_hypothesis
+- has_method
+- has_evidence_plan
+- has_stop_next_rule
+- has_sandbox
+- has_agent_contract
+- has_budget
+- forbidden_preprocessing_absent
+fail_result: blocked.experiment_readiness candidate, not silent execution

@@ -1,0 +1,20 @@
+{
+  "who": "dan",
+  "when": "2026-06-14T20:57:03Z",
+  "status": "candidate",
+  "did": "registered_profile",
+  "this": "santo-andre.development-environment-profile.v3",
+  "confirmed_by": "source:vscode_devcontainer_devin_desktop_docs",
+  "if_ok": "use workspace extension recommendations, settings, tasks and devcontainer as reviewed environment profile",
+  "if_doubt": "do not auto-install or execute hooks",
+  "if_not": "keep environment files as non-authoritative examples",
+  "environment": {
+    "kind": "dev_environment_profile",
+    "files": [
+      ".vscode/extensions.json",
+      ".vscode/settings.json",
+      ".devcontainer/devcontainer.json",
+      "mcp/lab.mcp.json"
+    ]
+  }
+}

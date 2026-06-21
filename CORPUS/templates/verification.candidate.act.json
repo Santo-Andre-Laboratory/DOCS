@@ -1,0 +1,19 @@
+{
+  "who": "verifier_agent",
+  "did": "verified",
+  "this": "run.<experiment>.<cycle>",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "score_json:sha256:<hash>;replay_hash:sha256:<hash>;invariant_report:sha256:<hash>",
+  "if_ok": "send run to Critic",
+  "if_doubt": "request rerun with same seed",
+  "if_not": "reject run as non-reproducible",
+  "status": "candidate",
+  "verification": {
+    "kind": "verification",
+    "replay_hash_matches": false,
+    "invariants_passed": 0,
+    "invariants_failed": 0,
+    "score": 0,
+    "missing_outputs": []
+  }
+}

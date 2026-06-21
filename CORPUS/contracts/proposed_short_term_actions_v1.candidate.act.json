@@ -1,0 +1,171 @@
+{
+  "who": "chief_of_staff",
+  "did": "proposed",
+  "this": "santo-andre.short-term-actions.v1",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "milestones:santo-andre.research-milestones.v1;source_pdf:sha256:3dff193bd03c636888b32ad6c6c26f96985941ba91d21881c7c50f8d3b239ad8",
+  "if_ok": "create experiment cards for priority A first",
+  "if_doubt": "ask Dan to narrow actions without five-field method",
+  "if_not": "archive action as non-executable if no evidence plan can be named",
+  "status": "candidate",
+  "research": {
+    "kind": "short_term_action_set",
+    "profile_ref": "santo-andre.research-profile.v1",
+    "milestone_ref": "santo-andre.research-milestones.v1",
+    "actions": [
+      {
+        "id": "ST01",
+        "front": "tuple-chemistry",
+        "this": "action.open-tuple-chemistry-first-card-v0",
+        "expected_duration": "1-3 days",
+        "expected_outputs": [
+          "experiment card",
+          "fixtures",
+          "scorecard",
+          "run folder",
+          "verification",
+          "critic review"
+        ],
+        "priority": "B"
+      },
+      {
+        "id": "ST02",
+        "front": "if-doubt-as-engine",
+        "this": "action.open-if-doubt-as-engine-first-card-v0",
+        "expected_duration": "1-3 days",
+        "expected_outputs": [
+          "experiment card",
+          "fixtures",
+          "scorecard",
+          "run folder",
+          "verification",
+          "critic review"
+        ],
+        "priority": "A"
+      },
+      {
+        "id": "ST03",
+        "front": "ghost-records",
+        "this": "action.open-ghost-records-first-card-v0",
+        "expected_duration": "1-3 days",
+        "expected_outputs": [
+          "experiment card",
+          "fixtures",
+          "scorecard",
+          "run folder",
+          "verification",
+          "critic review"
+        ],
+        "priority": "A"
+      },
+      {
+        "id": "ST04",
+        "front": "epistemic-field-computing",
+        "this": "action.open-epistemic-field-computing-first-card-v0",
+        "expected_duration": "1-3 days",
+        "expected_outputs": [
+          "experiment card",
+          "fixtures",
+          "scorecard",
+          "run folder",
+          "verification",
+          "critic review"
+        ],
+        "priority": "D"
+      },
+      {
+        "id": "ST05",
+        "front": "auditable-mathematical-simulation",
+        "this": "action.open-auditable-mathematical-simulation-first-card-v0",
+        "expected_duration": "1-3 days",
+        "expected_outputs": [
+          "experiment card",
+          "fixtures",
+          "scorecard",
+          "run folder",
+          "verification",
+          "critic review"
+        ],
+        "priority": "C"
+      },
+      {
+        "id": "ST06",
+        "front": "pre-ghost-immune-recognition",
+        "this": "action.build-pre-ghost-detector-v0",
+        "expected_duration": "1 day",
+        "expected_outputs": [
+          "experiment card",
+          "fixtures",
+          "scorecard",
+          "run folder",
+          "verification",
+          "critic review"
+        ],
+        "priority": "A"
+      },
+      {
+        "id": "ST07",
+        "front": "aux-to-pack-emergence",
+        "this": "action.open-aux-to-pack-emergence-first-card-v0",
+        "expected_duration": "1-3 days",
+        "expected_outputs": [
+          "experiment card",
+          "fixtures",
+          "scorecard",
+          "run folder",
+          "verification",
+          "critic review"
+        ],
+        "priority": "B"
+      },
+      {
+        "id": "ST08",
+        "front": "projection-lies-and-rebuild-tests",
+        "this": "action.open-projection-lies-and-rebuild-tests-first-card-v0",
+        "expected_duration": "1-3 days",
+        "expected_outputs": [
+          "experiment card",
+          "fixtures",
+          "scorecard",
+          "run folder",
+          "verification",
+          "critic review"
+        ],
+        "priority": "C"
+      },
+      {
+        "id": "ST09",
+        "front": "human-ai-relay-as-actstream",
+        "this": "action.open-human-ai-relay-as-actstream-first-card-v0",
+        "expected_duration": "1-3 days",
+        "expected_outputs": [
+          "experiment card",
+          "fixtures",
+          "scorecard",
+          "run folder",
+          "verification",
+          "critic review"
+        ],
+        "priority": "D"
+      },
+      {
+        "id": "ST10",
+        "front": "failure-ecology",
+        "this": "action.open-failure-ecology-first-card-v0",
+        "expected_duration": "1-3 days",
+        "expected_outputs": [
+          "experiment card",
+          "fixtures",
+          "scorecard",
+          "run folder",
+          "verification",
+          "critic review"
+        ],
+        "priority": "D"
+      }
+    ]
+  },
+  "law": {
+    "shape": "flat_nine_slots_plus_aux"
+  }
+}

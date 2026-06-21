@@ -1,0 +1,19 @@
+{
+  "who": "dan",
+  "did": "defined",
+  "this": "milestone.epistemic-field-computing.m1",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "research_profile:santo-andre.research-profile.v1",
+  "if_ok": "short-term action may attach to this milestone",
+  "if_doubt": "keep milestone open for scoping if evidence plan is weak",
+  "if_not": "reject dependent action if front cannot define a testable capability",
+  "status": "candidate",
+  "research": {
+    "kind": "research_milestone",
+    "front": "epistemic-field-computing",
+    "title": "Epistemic Field Computing",
+    "question": "Can local epistemic states across many small Acts compose into a field the Lab can navigate?",
+    "capability_claim": "Model clusters of certainty, doubt, risk, evidence, and silence as a navigable field.",
+    "priority_lane": "D"
+  }
+}

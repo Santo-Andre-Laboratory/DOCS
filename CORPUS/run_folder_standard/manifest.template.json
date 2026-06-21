@@ -1,0 +1,19 @@
+{
+  "experiment_id": "",
+  "run_id": "",
+  "created_at": "",
+  "required_outputs": [
+    "run.log",
+    "test.log",
+    "score.json",
+    "invariant_report.json",
+    "replay_hash.txt",
+    "report.md"
+  ],
+  "hashes": {},
+  "admission_refs": {
+    "admitted": [],
+    "rejected": [],
+    "pending": []
+  }
+}

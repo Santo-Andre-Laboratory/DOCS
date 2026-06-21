@@ -1,0 +1,16 @@
+{
+  "who": "dan",
+  "did": "declared_conformance_correction",
+  "this": "santo-andre.pdf.examples.require-flat-act-reshape",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "source_pdf:sha256:3dff193bd03c636888b32ad6c6c26f96985941ba91d21881c7c50f8d3b239ad8",
+  "if_ok": "derive all candidate Acts as flat nine slots plus AUX",
+  "if_doubt": "open ghost if any nested logline/envelope/aux example is proposed for admission",
+  "if_not": "reject nested PDF examples as non-conformant to current canon",
+  "status": "candidate",
+  "correction": {
+    "issue": "PDF examples use nested logline/envelope/aux wrapper",
+    "required_shape": "flat nine top-level string slots plus AUX",
+    "scope": "this package and future derived candidates"
+  }
+}

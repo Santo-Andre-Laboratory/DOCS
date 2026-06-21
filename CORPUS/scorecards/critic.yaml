@@ -1,0 +1,13 @@
+scorecard_id: santo-andre.critic.v1
+checks:
+- unsupported_claims
+- overfitting
+- projection_lies
+- missing_evidence
+- fake_precision
+- weak_method
+- scope_drift
+- report_stronger_than_evidence
+- AUX_bloat
+- Ghost_pollution
+fail_result: critic challenge or repair action

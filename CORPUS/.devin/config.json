@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(**)",
+      "Exec(git *)",
+      "Exec(cargo check *)",
+      "Exec(cargo test *)",
+      "Exec(cargo clippy *)",
+      "Exec(python -m pytest *)",
+      "Exec(python -m loglinecanon *)",
+      "Exec(npm run check)",
+      "Exec(npm run build)",
+      "Exec(jq *)",
+      "Exec(rg *)",
+      "Exec(sha256sum *)"
+    ],
+    "deny": [
+      "Exec(sudo *)",
+      "Exec(rm -rf /)",
+      "Exec(curl * | sh)",
+      "Exec(curl * | bash)"
+    ]
+  },
+  "mcpServers": {
+    "lab-readonly": {
+      "command": "lab",
+      "args": ["mcp", "--read-only"],
+      "env": {
+        "LAB_MCP_MODE": "read_only"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Santo Andre Weekly Doc Drift Audit",
+  "status": "draft_not_created",
+  "cron": "0 10 * * 1",
+  "timezone": "Europe/Lisbon",
+  "playbook": "!lab-doc-audit",
+  "requires_manual_success_first": true,
+  "max_acu_budget": "TODO",
+  "owner": "dan",
+  "forbidden": [
+    "auto-merge",
+    "auto-publish",
+    "auto-admit",
+    "send secrets"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "who": "dan",
+  "did": "registered_source_document",
+  "this": "source.santo-andre-laboratory-pdf.v1",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "sha256:3dff193bd03c636888b32ad6c6c26f96985941ba91d21881c7c50f8d3b239ad8",
+  "if_ok": "treat PDF as preferred method source material, not direct canon",
+  "if_doubt": "derive conforming flat-nine Acts before admission",
+  "if_not": "do not admit nested example Acts as-is",
+  "status": "candidate",
+  "source": {
+    "kind": "pdf_source",
+    "sha256": "3dff193bd03c636888b32ad6c6c26f96985941ba91d21881c7c50f8d3b239ad8",
+    "title": "Santo André Laboratory — The Mechanics, the Method, and the Daily Routine",
+    "status": "material_source_not_canon"
+  }
+}

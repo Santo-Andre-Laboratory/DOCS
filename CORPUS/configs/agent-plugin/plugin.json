@@ -1,0 +1,8 @@
+{
+  "name": "santo-andre-lab",
+  "description": "Santo Andre Laboratory agent customizations: skills, MCP and safe research workflows.",
+  "version": "0.1.0",
+  "author": {"name": "Santo Andre Laboratory"},
+  "skills": "../../.agents/skills/",
+  "mcpServers": "../../mcp/lab.mcp.json"
+}

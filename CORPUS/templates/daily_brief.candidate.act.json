@@ -1,0 +1,23 @@
+{
+  "who": "reporter_agent",
+  "did": "briefed",
+  "this": "daily-brief.<date>",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "run:sha256:<hash>;verification:sha256:<hash>;critic:sha256:<hash>",
+  "if_ok": "Dan may admit, doubt, refuse, or redirect experiments",
+  "if_doubt": "request missing evidence before decision",
+  "if_not": "archive brief as incomplete",
+  "status": "candidate",
+  "brief": {
+    "kind": "daily_brief",
+    "experiments": [],
+    "decisions_needed": [],
+    "heatmap_update": {
+      "green": 0,
+      "yellow": 0,
+      "red": 0,
+      "gray": 0,
+      "blue": 0
+    }
+  }
+}

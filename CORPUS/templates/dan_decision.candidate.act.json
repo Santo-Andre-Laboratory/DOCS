@@ -1,0 +1,18 @@
+{
+  "who": "dan",
+  "did": "admitted",
+  "this": "finding.<id>",
+  "when": "2026-06-14T19:43:28Z",
+  "confirmed_by": "daily_brief:sha256:<hash>;verification:sha256:<hash>;critic:sha256:<hash>",
+  "if_ok": "create milestone update and next short-term action",
+  "if_doubt": "keep finding as candidate and request another cycle",
+  "if_not": "reject finding and preserve as failure case",
+  "status": "candidate",
+  "decision": {
+    "kind": "research_decision",
+    "experiment_hash": "sha256:<hash>",
+    "decision": "admitted_with_caveats|doubted|rejected|redirected",
+    "caveats": [],
+    "next_action": ""
+  }
+}

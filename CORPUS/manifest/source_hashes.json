@@ -1,0 +1,23 @@
+{
+  "generated_at_utc": "2026-06-14T19:43:28Z",
+  "sources": [
+    {
+      "name": "Santo André Laboratory.pdf",
+      "sha256": "3dff193bd03c636888b32ad6c6c26f96985941ba91d21881c7c50f8d3b239ad8",
+      "role": "preferred method doctrine source",
+      "path_hint": "/mnt/data/Santo André Laboratory.pdf"
+    },
+    {
+      "name": "international_registration_pack(1).zip",
+      "sha256": "a695ee4775d0fb406a5c7aaf2b6039923003ffb655d55239a135664043d22e8e",
+      "role": "external registration standards source",
+      "path_hint": "/mnt/data/international_registration_pack(1).zip"
+    },
+    {
+      "name": "santo andre bootstrap(2).zip",
+      "sha256": "16b8e609a891fd356c5bfbc0b25f74b5a6e9c526a62ca7f7b5ff9391fd9f655e",
+      "role": "bootstrap/runtime practice source",
+      "path_hint": "/mnt/data/santo andre bootstrap(2).zip"
+    }
+  ]
+}
