@@ -1,0 +1,4 @@
+{"event":"experiment_started","experiment_id":"EXP-001","started_at":"2026-06-22T02:08:35Z","fixture_count":13}
+{"event":"detection_completed","output_hash":"8d76a93f7073fa2734a8daec4031adc95e2cdf3973b9132b81693511b08aab79","replay_hash_match":true}
+{"event":"invariant_check_completed","completed_at":"2026-06-22T02:08:36Z"}
+{"event":"experiment_completed","completed_at":"2026-06-22T02:08:36Z","result_hash":"8d76a93f7073fa2734a8daec4031adc95e2cdf3973b9132b81693511b08aab79"}
