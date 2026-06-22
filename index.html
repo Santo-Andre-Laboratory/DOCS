@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Santo Andre Laboratory — War Room 2026-06-22</title>
+<style>
+  :root {
+    --bg: #0d1117; --surface: #161b22; --border: #30363d;
+    --text: #e6edf3; --muted: #8b949e; --accent: #58a6ff;
+    --red: #f85149; --orange: #d29922; --green: #3fb950;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.5; padding: 24px; max-width: 1200px; margin: 0 auto; }
+  h1 { font-size: 20px; margin-bottom: 4px; }
+  h2 { font-size: 16px; margin: 24px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 6px; color: var(--accent); }
+  h3 { font-size: 14px; margin: 16px 0 8px; }
+  .subtitle { color: var(--muted); font-size: 12px; margin-bottom: 20px; }
+  .projection-warning { background: #1c1206; border: 1px solid var(--orange); border-radius: 6px; padding: 10px 14px; margin-bottom: 20px; font-size: 12px; color: var(--orange); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px; }
+  .card-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); margin-bottom: 4px; }
+  .card-value { font-size: 24px; font-weight: 600; }
+  .card-detail { font-size: 11px; color: var(--muted); margin-top: 4px; }
+  .status-ok { color: var(--green); }
+  .status-warn { color: var(--orange); }
+  .status-crit { color: var(--red); }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+  th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--border); font-size: 13px; }
+  th { color: var(--muted); font-weight: 500; font-size: 11px; text-transform: uppercase; letter-spacing: 0.4px; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 11px; font-weight: 600; }
+  .badge-red { background: #3d1214; color: var(--red); }
+  .badge-orange { background: #2d1e05; color: var(--orange); }
+  .badge-green { background: #0d2818; color: var(--green); }
+  .badge-blue { background: #0d1d30; color: var(--accent); }
+  .badge-gray { background: #21262d; color: var(--muted); }
+  .decision-card { background: var(--surface); border-left: 3px solid var(--red); border-radius: 0 8px 8px 0; padding: 12px 16px; margin: 8px 0; }
+  .decision-card.warn { border-left-color: var(--orange); }
+  .ghost-card { background: var(--surface); border-left: 3px solid var(--muted); border-radius: 0 8px 8px 0; padding: 10px 16px; margin: 6px 0; font-size: 13px; }
+  .fleet-row { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+  .fleet-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+  .dot-green { background: var(--green); }
+  .dot-orange { background: var(--orange); }
+  .dot-red { background: var(--red); }
+  .fleet-name { font-weight: 600; min-width: 80px; }
+  .fleet-role { color: var(--muted); font-size: 12px; flex: 1; }
+  .fleet-status { font-size: 12px; text-align: right; }
+  code { background: #21262d; padding: 1px 5px; border-radius: 4px; font-size: 12px; }
+  .provenance { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 11px; }
+</style>
+</head>
+<body>
+
+<h1>Santo Andre Laboratory</h1>
+<p class="subtitle">War Room Projection &mdash; 2026-06-22 12:00 UTC &mdash; Session <code>devin-9a7d522fdc934325b21489976751fddd</code></p>
+
+<div class="projection-warning">
+  This is a <strong>projection</strong>, not truth. Rebuildable from <code>public.logline_acts</code> in Supabase project <code>ipfbjwhnhgbxoynqmfxz</code>. If this diverges from the ledger, the ledger wins.
+</div>
+
+<h2>Ledger</h2>
+<div class="grid">
+  <div class="card">
+    <div class="card-label">Total Acts</div>
+    <div class="card-value">735</div>
+    <div class="card-detail">Since 2026-06-10</div>
+  </div>
+  <div class="card">
+    <div class="card-label">Today (Jun 22)</div>
+    <div class="card-value">179</div>
+    <div class="card-detail">136 heartbeats, 43 substantive</div>
+  </div>
+  <div class="card">
+    <div class="card-label">Receipt Version</div>
+    <div class="card-value status-ok">v0</div>
+    <div class="card-detail">100% logline.receipt.v0</div>
+  </div>
+  <div class="card">
+    <div class="card-label">Integrity</div>
+    <div class="card-value status-ok">OK</div>
+    <div class="card-detail">0 duplicates, 0 missing hashes</div>
+  </div>
+</div>
+
+<h2>Fleet</h2>
+<div class="card" style="padding: 4px 14px;">
+  <div class="fleet-row">
+    <div class="fleet-dot dot-orange"></div>
+    <div class="fleet-name">LAB-256</div>
+    <div class="fleet-role">workstation / cockpit / local operator</div>
+    <div class="fleet-status">
+      <span class="badge badge-orange">HEARTBEAT STALE</span>
+      Last: 06:17 UTC (~5h43m ago) &mdash; box alive at 10:21
+    </div>
+  </div>
+  <div class="fleet-row">
+    <div class="fleet-dot dot-red"></div>
+    <div class="fleet-name">LAB-8GB</div>
+    <div class="fleet-role">orchestration / auth / control plane (P1)</div>
+    <div class="fleet-status">
+      <span class="badge badge-red">DARK</span>
+      1 act total &mdash; 0 heartbeats
+    </div>
+  </div>
+  <div class="fleet-row">
+    <div class="fleet-dot dot-red"></div>
+    <div class="fleet-name">LAB-512</div>
+    <div class="fleet-role">inference / model serving (P2)</div>
+    <div class="fleet-status">
+      <span class="badge badge-red">DARK</span>
+      1 act total &mdash; 0 heartbeats
+    </div>
+  </div>
+</div>
+
+<h2>Canon Validation</h2>
+<table>
+  <tr><th>Check</th><th>Result</th></tr>
+  <tr><td>All acts have 9 flat string slots</td><td><span class="badge badge-green">PASS</span></td></tr>
+  <tr><td>All acts have <code>content_hash</code> + <code>tuple_hash</code></td><td><span class="badge badge-green">PASS</span></td></tr>
+  <tr><td><code>receipt_version = logline.receipt.v0</code> on every row</td><td><span class="badge badge-green">PASS</span></td></tr>
+  <tr><td>0 duplicate <code>content_hash</code> (append-only integrity)</td><td><span class="badge badge-green">PASS</span></td></tr>
+  <tr><td>0 NULL/empty <code>who</code>, <code>did</code>, <code>this</code>, <code>status</code></td><td><span class="badge badge-green">PASS</span></td></tr>
+  <tr><td><code>envelope_hash</code> as DB column (schema note)</td><td><span class="badge badge-orange">NOTE</span> flattened for queries; canonical schema says Envelope-only</td></tr>
+</table>
+
+<h2>Status Distribution</h2>
+<table>
+  <tr><th>Status</th><th>Count</th><th>%</th></tr>
+  <tr><td>claimed</td><td>420</td><td>57.1</td></tr>
+  <tr><td>closed</td><td>204</td><td>27.8</td></tr>
+  <tr><td>down</td><td>26</td><td>3.5</td></tr>
+  <tr><td>candidate</td><td>24</td><td>3.3</td></tr>
+  <tr><td>confirmed</td><td>18</td><td>2.4</td></tr>
+  <tr><td>sent</td><td>12</td><td>1.6</td></tr>
+  <tr><td>registered</td><td>11</td><td>1.5</td></tr>
+  <tr><td>ok</td><td>8</td><td>1.1</td></tr>
+  <tr><td><em>other</em></td><td>12</td><td>1.6</td></tr>
+</table>
+
+<h2>Movement Since 09:00 UTC</h2>
+
+<h3>8 Constitution Rules Proposed (10:21 UTC)</h3>
+<table>
+  <tr><th>#</th><th>Rule</th><th>Status</th></tr>
+  <tr><td>1</td><td><code>rule:terminology/lab-current-root</code></td><td><span class="badge badge-blue">candidate</span></td></tr>
+  <tr><td>2</td><td><code>rule:constitution/current-custody-surface</code></td><td><span class="badge badge-blue">candidate</span></td></tr>
+  <tr><td>3</td><td><code>rule:constitution/status-lifecycle</code></td><td><span class="badge badge-blue">candidate</span></td></tr>
+  <tr><td>4</td><td><code>rule:constitution/rulemaking-procedure</code></td><td><span class="badge badge-blue">candidate</span></td></tr>
+  <tr><td>5</td><td><code>rule:constitution/active-law-projection</code></td><td><span class="badge badge-blue">candidate</span></td></tr>
+  <tr><td>6</td><td><code>rule:constitution/projection-code</code></td><td><span class="badge badge-blue">candidate</span></td></tr>
+  <tr><td>7</td><td><code>rule:constitution/process-contract-code</code></td><td><span class="badge badge-blue">candidate</span></td></tr>
+  <tr><td>8</td><td><code>rule:constitution/weekly-production-cycle</code></td><td><span class="badge badge-blue">candidate</span></td></tr>
+</table>
+
+<h2>Blockers</h2>
+
+<div class="decision-card">
+  <strong>CRITICAL: Manhattan heartbeat gap on LAB-256</strong><br>
+  Heartbeats stopped 06:17 UTC. Box alive at 10:21 (rule proposals). Manhattan launchd loops likely crashed during 06:00-07:00 rejuvenation window and did not restart.
+</div>
+
+<div class="decision-card">
+  <strong>CRITICAL: Judge service persistently down</strong><br>
+  26 consecutive <code>judge &rarr; down</code> records since 2026-06-21 17:45 UTC. No self-recovery observed.
+</div>
+
+<div class="decision-card">
+  <strong>CRITICAL: LAB-8GB and LAB-512 are dark</strong><br>
+  Control plane (P1) and inference plane (P2) have zero heartbeats. Only cross-box awaken test evidence exists.
+</div>
+
+<div class="decision-card warn">
+  <strong>L-29: Privacy permissions missing on LAB-256</strong><br>
+  Notification sent to <code>dan@minilab.work</code> at 02:26 UTC. Requires human action on the physical box.
+</div>
+
+<h2>Ghosts (Preserved Doubts)</h2>
+
+<div class="ghost-card">
+  <strong>Rule bundle not admitted.</strong> 8+1 candidate rules pending rulemaking review. Lab has no declared active law until resolved. <code>if_doubt: do_not_promote_without_rulemaking</code>
+</div>
+<div class="ghost-card">
+  <strong>EXP-001 evidence not closed.</strong> <code>run_experiment</code> and <code>submit_result_evidence</code> both <code>activatable</code> since 02:10 UTC. No closure, verification, or critique registered.
+</div>
+<div class="ghost-card">
+  <strong>Inference mode undefined.</strong> <code>inf-256</code> awaken refused (<code>mode-out-of-scope</code>). No evidence that inference mode is planned or documented.
+</div>
+<div class="ghost-card">
+  <strong>Heartbeat gap cause unknown.</strong> Rejuvenation window (06:00-07:00) or launchd failure? No evidence either way.
+</div>
+
+<h2>Decisions for Dan</h2>
+
+<div class="decision-card">
+  <strong>1. Admit or defer rule bundle</strong><br>
+  Hash: <code>09e08120...215c013e</code> &mdash; 8 constitution rules + 1 terminology rule, all <code>candidate</code>.<br>
+  <em>Risk:</em> Lab operates without declared active law until admitted.<br>
+  <em>Options:</em> (a) Review and admit via rulemaking, (b) Defer with documented reason, (c) Reject.
+</div>
+
+<div class="decision-card">
+  <strong>2. Close EXP-001 evidence</strong><br>
+  <code>experiment.exp-001.pre-ghost-detector</code> &mdash; both run and evidence are <code>activatable</code>.<br>
+  <em>Risk:</em> Experiment results decay without closure.<br>
+  <em>Options:</em> (a) Review and close, (b) Request additional artifacts, (c) Mark as Ghost.
+</div>
+
+<div class="decision-card">
+  <strong>3. Restore Manhattan loops on LAB-256</strong><br>
+  Heartbeats stopped 06:17 UTC, judge down since 17:45 Jun 21.<br>
+  <em>Risk:</em> No autonomous monitoring, no rejuvenation, no proof-of-life.<br>
+  <em>Options:</em> (a) SSH and restart launchd services, (b) Route to next Manhattan pass.
+</div>
+
+<div class="decision-card warn">
+  <strong>4. Bring LAB-8GB and LAB-512 online</strong><br>
+  1 act each, 0 heartbeats. LAB-8GB is P1 control plane per fleet canon.<br>
+  <em>Options:</em> (a) Install Manhattan + lab CLI per <code>07_MANHATTAN_FLEET_CANON.md</code>, (b) Defer to next cycle.
+</div>
+
+<div class="decision-card warn">
+  <strong>5. Fix L-29 privacy permissions</strong><br>
+  Notification sent 02:26 UTC. TCC grants needed for remote access.<br>
+  <em>Options:</em> (a) Physical access to box, (b) MDM profile push.
+</div>
+
+<div class="provenance">
+  <strong>Provenance</strong><br>
+  Source: <code>public.logline_acts</code> (Supabase <code>ipfbjwhnhgbxoynqmfxz</code>)<br>
+  Produced by: Devin session <code>devin-9a7d522fdc934325b21489976751fddd</code><br>
+  Playbook: Lab Morning War Room<br>
+  Timestamp: 2026-06-22T12:00:00Z<br>
+  <strong>This document is a projection.</strong> Not authority. Not truth.
+</div>
+
+</body>
+</html>
