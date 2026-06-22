@@ -1,0 +1,13 @@
+{
+  "experiment_content_hash": "0d1e9f49ac27537d8a01fdb35d4d5c0023329fe0d4e2d3ea4029ffc45c1737f5",
+  "experiment_tuple_hash": "7de8d4847bd47ea6b5affc760442461073215b0d1ef87aef077fceed80db6979",
+  "evidence_content_hash": "4ef75042a4c2c695adf405facad3e3dfdae07760db56d5d7317da439ca7dcbae",
+  "evidence_tuple_hash": "e502ec70428a2217f1d7eee97e6061a5c4c7dac4ef81dee42ec6f0bd74d94b1d",
+  "evidence_artifact_hashes": {
+    "score.json": "02216d7b5f0f60aeebd934a1d90315dfb18b640d0a1626fccb54e56fcbcccd63",
+    "detection_results.json": "8d76a93f7073fa2734a8daec4031adc95e2cdf3973b9132b81693511b08aab79",
+    "invariant_report.json": "6dc1a76376fbf111321402bce7e9e35b9bec002429b4e94e9d9a6bdb16ef60b6",
+    "replay_hash.txt": "1ae7156c294a3e0a06d2f1933ff92c3991641f63cf6511efe3f26d21bd6d7c90"
+  },
+  "replay_hash": "8d76a93f7073fa2734a8daec4031adc95e2cdf3973b9132b81693511b08aab79"
+}

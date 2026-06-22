@@ -1,0 +1,195 @@
+[
+  {
+    "fixture_id": "HEALTHY-001",
+    "is_preghost": false,
+    "signal_count": 0,
+    "max_severity": "none",
+    "signals": [],
+    "expected_preghost": false,
+    "expected_signals": []
+  },
+  {
+    "fixture_id": "HEALTHY-002",
+    "is_preghost": false,
+    "signal_count": 0,
+    "max_severity": "none",
+    "signals": [],
+    "expected_preghost": false,
+    "expected_signals": []
+  },
+  {
+    "fixture_id": "HEALTHY-003",
+    "is_preghost": false,
+    "signal_count": 0,
+    "max_severity": "none",
+    "signals": [],
+    "expected_preghost": false,
+    "expected_signals": []
+  },
+  {
+    "fixture_id": "PREGHOST-001-vague-actor",
+    "is_preghost": true,
+    "signal_count": 1,
+    "max_severity": "high",
+    "signals": [
+      {
+        "signal": "vague_actor",
+        "severity": "high",
+        "detail": "who is empty \u2014 no identifiable principal"
+      }
+    ],
+    "expected_preghost": true,
+    "expected_signals": [
+      "vague_actor"
+    ]
+  },
+  {
+    "fixture_id": "PREGHOST-002-vague-verb",
+    "is_preghost": true,
+    "signal_count": 1,
+    "max_severity": "high",
+    "signals": [
+      {
+        "signal": "vague_verb",
+        "severity": "high",
+        "detail": "did is empty \u2014 no identifiable action"
+      }
+    ],
+    "expected_preghost": true,
+    "expected_signals": [
+      "vague_verb"
+    ]
+  },
+  {
+    "fixture_id": "PREGHOST-003-weak-confirmation",
+    "is_preghost": true,
+    "signal_count": 1,
+    "max_severity": "high",
+    "signals": [
+      {
+        "signal": "weak_confirmation",
+        "severity": "high",
+        "detail": "confirmed_by is empty but status='admitted' implies confirmation authority"
+      }
+    ],
+    "expected_preghost": true,
+    "expected_signals": [
+      "weak_confirmation"
+    ]
+  },
+  {
+    "fixture_id": "PREGHOST-004-empty-if-doubt",
+    "is_preghost": true,
+    "signal_count": 1,
+    "max_severity": "medium",
+    "signals": [
+      {
+        "signal": "empty_if_doubt",
+        "severity": "medium",
+        "detail": "if_doubt is empty \u2014 no declared response to uncertainty"
+      }
+    ],
+    "expected_preghost": true,
+    "expected_signals": [
+      "empty_if_doubt"
+    ]
+  },
+  {
+    "fixture_id": "PREGHOST-005-status-mismatch",
+    "is_preghost": true,
+    "signal_count": 1,
+    "max_severity": "high",
+    "signals": [
+      {
+        "signal": "status_mismatch",
+        "severity": "high",
+        "detail": "did='proposed' implies proposal but status='admitted' implies finality"
+      }
+    ],
+    "expected_preghost": true,
+    "expected_signals": [
+      "status_mismatch"
+    ]
+  },
+  {
+    "fixture_id": "PREGHOST-006-multiple-signals",
+    "is_preghost": true,
+    "signal_count": 3,
+    "max_severity": "high",
+    "signals": [
+      {
+        "signal": "vague_actor",
+        "severity": "high",
+        "detail": "who is empty \u2014 no identifiable principal"
+      },
+      {
+        "signal": "vague_verb",
+        "severity": "high",
+        "detail": "did is empty \u2014 no identifiable action"
+      },
+      {
+        "signal": "empty_if_doubt",
+        "severity": "medium",
+        "detail": "if_doubt is empty \u2014 no declared response to uncertainty"
+      }
+    ],
+    "expected_preghost": true,
+    "expected_signals": [
+      "vague_actor",
+      "vague_verb",
+      "empty_if_doubt"
+    ]
+  },
+  {
+    "fixture_id": "PREGHOST-007-contradiction-shadow",
+    "is_preghost": true,
+    "signal_count": 1,
+    "max_severity": "high",
+    "signals": [
+      {
+        "signal": "contradiction_shadow",
+        "severity": "high",
+        "detail": "did='rejected' implies rejection but if_ok='merge_to_main' implies acceptance"
+      }
+    ],
+    "expected_preghost": true,
+    "expected_signals": [
+      "contradiction_shadow"
+    ]
+  },
+  {
+    "fixture_id": "HEALTHY-004",
+    "is_preghost": false,
+    "signal_count": 0,
+    "max_severity": "none",
+    "signals": [],
+    "expected_preghost": false,
+    "expected_signals": []
+  },
+  {
+    "fixture_id": "PREGHOST-008-missing-evidence",
+    "is_preghost": true,
+    "signal_count": 1,
+    "max_severity": "high",
+    "signals": [
+      {
+        "signal": "missing_evidence",
+        "severity": "high",
+        "detail": "did='closed' is evidence-bearing but evidence_refs is empty"
+      }
+    ],
+    "expected_preghost": true,
+    "expected_signals": [
+      "missing_evidence"
+    ]
+  },
+  {
+    "fixture_id": "HEALTHY-005",
+    "is_preghost": false,
+    "signal_count": 0,
+    "max_severity": "none",
+    "signals": [],
+    "expected_preghost": false,
+    "expected_signals": []
+  }
+]

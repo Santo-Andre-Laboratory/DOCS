@@ -1,0 +1,16 @@
+{
+  "pending": [
+    {
+      "type": "research-experiment",
+      "content_hash": "0d1e9f49ac27537d8a01fdb35d4d5c0023329fe0d4e2d3ea4029ffc45c1737f5",
+      "note": "Awaiting Dan review before admission"
+    },
+    {
+      "type": "evidence-closure",
+      "content_hash": "4ef75042a4c2c695adf405facad3e3dfdae07760db56d5d7317da439ca7dcbae",
+      "note": "Awaiting Dan review before admission"
+    }
+  ],
+  "admitted": [],
+  "rejected": []
+}

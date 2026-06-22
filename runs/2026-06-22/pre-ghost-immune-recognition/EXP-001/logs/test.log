@@ -1,0 +1,7 @@
+Invariant report written to /home/ubuntu/repos/DOCS/runs/2026-06-22/pre-ghost-immune-recognition/EXP-001/output/invariant_report.json
+{
+  "total_checks": 5,
+  "violations": [],
+  "violation_count": 0,
+  "passed": true
+}

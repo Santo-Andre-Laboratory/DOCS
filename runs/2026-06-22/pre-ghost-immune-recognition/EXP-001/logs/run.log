@@ -1,0 +1,17 @@
+Score written to /home/ubuntu/repos/DOCS/runs/2026-06-22/pre-ghost-immune-recognition/EXP-001/output/score.json
+Results written to /home/ubuntu/repos/DOCS/runs/2026-06-22/pre-ghost-immune-recognition/EXP-001/output/detection_results.json
+
+=== Pre-Ghost Detector v0 — Score ===
+Total Acts:       13
+True Positives:   8
+True Negatives:   5
+False Positives:  0
+False Negatives:  0
+Accuracy:         1.0
+Precision:        1.0
+Recall:           1.0
+F1 Score:         1.0
+Passes threshold: True
+
+Signal-level precision: 1.0
+Signal-level recall:    1.0
