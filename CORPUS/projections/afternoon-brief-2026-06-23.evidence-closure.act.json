@@ -1,0 +1,33 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin-session:devin-4abc21cdc65d49339e6f71848caacae7",
+  "did": "attach_evidence",
+  "this": "evidence:afternoon-brief-query-2026-06-23",
+  "when": "2026-06-23T13:01:00Z",
+  "confirmed_by": "none",
+  "if_ok": "evidence supports projection rebuild",
+  "if_doubt": "re-query ledger directly to verify war room data",
+  "if_not": "mark projection stale, produce new query",
+  "status": "candidate",
+  "aux": {
+    "process": "activate.evidence_closure.v1",
+    "process_class": "evidence",
+    "kind": "evidence",
+    "target_content": "projection:afternoon-brief-2026-06-23",
+    "evidence_sources": [
+      "war-room-2026-06-23 (PR #10, Supabase MCP full-table query at 12:01 UTC)",
+      "git log Santo-Andre-Laboratory/DOCS --since=24h",
+      "git log Santo-Andre-Laboratory/PROJECTIONS --all",
+      "git log Santo-Andre-Laboratory/AUTOMATION --all",
+      "git log Santo-Andre-Laboratory/ATLAS --all",
+      "gh pr list Santo-Andre-Laboratory/DOCS --state all"
+    ],
+    "ledger_rows_at_source": 735,
+    "ledger_rows_today": 0,
+    "ledger_last_act": "2026-06-22T10:21:00Z",
+    "evidence_freshness": "1h indirect (via war room), not independent",
+    "session_url": "https://app.devin.ai/sessions/4abc21cdc65d49339e6f71848caacae7",
+    "non_authoritative_until_admitted": true,
+    "review_required": true
+  }
+}
