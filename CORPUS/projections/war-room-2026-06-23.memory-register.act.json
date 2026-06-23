@@ -1,0 +1,25 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin-session:devin-593bcac0a6314a34a8b531c94344176c",
+  "did": "registered.war_room_projection.v1",
+  "this": "projection:war-room-2026-06-23",
+  "when": "2026-06-23T12:01:00Z",
+  "confirmed_by": "playbook:lab-morning-war-room",
+  "if_ok": "projection serves as daily read model for Dan",
+  "if_doubt": "compare against direct ledger queries",
+  "if_not": "discard projection and query ledger directly",
+  "status": "registered",
+  "source": "public.logline_acts (Supabase ipfbjwhnhgbxoynqmfxz)",
+  "total_acts_at_query_time": 735,
+  "last_act_timestamp": "2026-06-22T10:21:26Z",
+  "acts_today": 0,
+  "fleet_status": {
+    "lab-256": "stale ~26h",
+    "lab-8gb": "dark ~48h",
+    "lab-512": "dark ~48h"
+  },
+  "pending_candidates": 24,
+  "ghosts_surfaced": 6,
+  "decisions_for_dan": 5,
+  "NOTE": "This is a candidate file, not an admitted Act. Gate admission required."
+}

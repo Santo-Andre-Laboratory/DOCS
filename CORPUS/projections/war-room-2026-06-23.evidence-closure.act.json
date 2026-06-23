@@ -1,0 +1,24 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin-session:devin-593bcac0a6314a34a8b531c94344176c",
+  "did": "attach_evidence",
+  "this": "evidence:war-room-query-2026-06-23",
+  "when": "2026-06-23T12:01:00Z",
+  "confirmed_by": "supabase-mcp:read-only",
+  "if_ok": "evidence supports war room projection",
+  "if_doubt": "re-query ledger directly",
+  "if_not": "discard and rebuild",
+  "status": "registered",
+  "queries_executed": [
+    "SELECT * FROM public.logline_acts ORDER BY inserted_at DESC LIMIT 30",
+    "SELECT who, MAX(inserted_at) FROM logline_acts WHERE who IN ('lab-256','lab-512','lab-8gb') GROUP BY who",
+    "SELECT status, count(*) FROM logline_acts GROUP BY status",
+    "SELECT DISTINCT who FROM logline_acts",
+    "SELECT ... WHERE status = 'candidate'",
+    "SELECT ... WHERE inserted_at >= '2026-06-23T00:00:00Z'",
+    "SELECT count(*), count(who), count(did), ... (slot validation)",
+    "SELECT count(*) WHERE envelope_hash IS NOT NULL",
+    "SELECT receipt_version, count(*) GROUP BY receipt_version"
+  ],
+  "NOTE": "This is a candidate file, not an admitted Act. Gate admission required."
+}

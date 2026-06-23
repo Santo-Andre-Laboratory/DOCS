@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Santo Andre Laboratory — War Room 2026-06-23</title>
+<style>
+  :root {
+    --bg: #0d1117; --surface: #161b22; --border: #30363d;
+    --text: #e6edf3; --muted: #8b949e; --accent: #58a6ff;
+    --red: #f85149; --orange: #d29922; --green: #3fb950;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.5; padding: 24px; max-width: 1200px; margin: 0 auto; }
+  h1 { font-size: 20px; margin-bottom: 4px; }
+  h2 { font-size: 16px; margin: 24px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 6px; color: var(--accent); }
+  h3 { font-size: 14px; margin: 16px 0 8px; }
+  .subtitle { color: var(--muted); font-size: 12px; margin-bottom: 20px; }
+  .projection-warning { background: #1c1206; border: 1px solid var(--orange); border-radius: 6px; padding: 10px 14px; margin-bottom: 20px; font-size: 12px; color: var(--orange); }
+  .alert-banner { background: #3d1214; border: 1px solid var(--red); border-radius: 6px; padding: 10px 14px; margin-bottom: 20px; font-size: 13px; color: var(--red); font-weight: 600; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 14px; }
+  .card-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); margin-bottom: 4px; }
+  .card-value { font-size: 24px; font-weight: 600; }
+  .card-detail { font-size: 11px; color: var(--muted); margin-top: 4px; }
+  .status-ok { color: var(--green); }
+  .status-warn { color: var(--orange); }
+  .status-crit { color: var(--red); }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+  th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--border); font-size: 13px; }
+  th { color: var(--muted); font-weight: 500; font-size: 11px; text-transform: uppercase; letter-spacing: 0.4px; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 11px; font-weight: 600; }
+  .badge-red { background: #3d1214; color: var(--red); }
+  .badge-orange { background: #2d1e05; color: var(--orange); }
+  .badge-green { background: #0d2818; color: var(--green); }
+  .badge-blue { background: #0d1d30; color: var(--accent); }
+  .badge-gray { background: #21262d; color: var(--muted); }
+  .decision-card { background: var(--surface); border-left: 3px solid var(--red); border-radius: 0 8px 8px 0; padding: 12px 16px; margin: 8px 0; }
+  .decision-card.warn { border-left-color: var(--orange); }
+  .ghost-card { background: var(--surface); border-left: 3px solid var(--muted); border-radius: 0 8px 8px 0; padding: 10px 16px; margin: 6px 0; font-size: 13px; }
+  .fleet-row { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+  .fleet-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+  .dot-green { background: var(--green); }
+  .dot-orange { background: var(--orange); }
+  .dot-red { background: var(--red); }
+  .fleet-name { font-weight: 600; min-width: 80px; }
+  .fleet-role { color: var(--muted); font-size: 12px; flex: 1; }
+  .fleet-status { font-size: 12px; text-align: right; }
+  code { background: #21262d; padding: 1px 5px; border-radius: 4px; font-size: 12px; }
+  .provenance { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 11px; }
+</style>
+</head>
+<body>
+
+<h1>Santo Andre Laboratory</h1>
+<p class="subtitle">War Room Projection &mdash; 2026-06-23 12:01 UTC &mdash; Session <code>devin-593bcac0a6314a34a8b531c94344176c</code></p>
+
+<div class="alert-banner">
+  FLEET SILENT ~26 HOURS &mdash; 0 acts today. Last act: 2026-06-22 10:21 UTC. All 3 machines dark.
+</div>
+
+<div class="projection-warning">
+  This is a <strong>projection</strong>, not truth. Rebuildable from <code>public.logline_acts</code> in Supabase project <code>ipfbjwhnhgbxoynqmfxz</code>. If this diverges from the ledger, the ledger wins.
+</div>
+
+<h2>Ledger</h2>
+<div class="grid">
+  <div class="card">
+    <div class="card-label">Total Acts</div>
+    <div class="card-value">735</div>
+    <div class="card-detail">Since 2026-06-10</div>
+  </div>
+  <div class="card">
+    <div class="card-label">Today (Jun 23)</div>
+    <div class="card-value status-crit">0</div>
+    <div class="card-detail">Fleet completely silent</div>
+  </div>
+  <div class="card">
+    <div class="card-label">Receipt Version</div>
+    <div class="card-value status-ok">v0</div>
+    <div class="card-detail">100% logline.receipt.v0</div>
+  </div>
+  <div class="card">
+    <div class="card-label">Integrity</div>
+    <div class="card-value status-ok">OK</div>
+    <div class="card-detail">735 unique hashes, 0 missing slots</div>
+  </div>
+  <div class="card">
+    <div class="card-label">Hours Silent</div>
+    <div class="card-value status-crit">~26h</div>
+    <div class="card-detail">Since 2026-06-22 10:21</div>
+  </div>
+  <div class="card">
+    <div class="card-label">Pending Candidates</div>
+    <div class="card-value status-warn">24</div>
+    <div class="card-detail">9 rules + 15 founder acts</div>
+  </div>
+</div>
+
+<h2>Canon Validation</h2>
+<table>
+  <tr><th>Check</th><th>Result</th><th>Detail</th></tr>
+  <tr><td>9 flat string slots</td><td><span class="badge badge-green">PASS</span></td><td>735/735 rows have who, did, this, when, confirmed_by, if_ok, if_doubt, if_not, status</td></tr>
+  <tr><td>content_hash (PK)</td><td><span class="badge badge-green">PASS</span></td><td>735/735 valid SHA-256 hex, 0 duplicates</td></tr>
+  <tr><td>tuple_hash</td><td><span class="badge badge-green">PASS</span></td><td>735/735 valid SHA-256 hex</td></tr>
+  <tr><td>receipt_version</td><td><span class="badge badge-green">PASS</span></td><td>100% logline.receipt.v0</td></tr>
+  <tr><td>No tenth slot</td><td><span class="badge badge-green">PASS</span></td><td>aux is JSONB remainder, not a semantic slot</td></tr>
+  <tr><td>Envelope columns</td><td><span class="badge badge-green">PASS</span></td><td>354 acts with envelope_hash (nullable, known flattening)</td></tr>
+</table>
+
+<h2>Fleet</h2>
+
+<div class="fleet-row">
+  <div class="fleet-dot dot-red"></div>
+  <div class="fleet-name">LAB-256</div>
+  <div class="fleet-role">workstation / cockpit</div>
+  <div class="fleet-status"><span class="badge badge-red">STALE ~26h</span> Last: 2026-06-22 10:21 UTC</div>
+</div>
+<div class="fleet-row">
+  <div class="fleet-dot dot-red"></div>
+  <div class="fleet-name">LAB-8GB</div>
+  <div class="fleet-role">orchestration / control plane (P1)</div>
+  <div class="fleet-status"><span class="badge badge-red">DARK ~48h</span> Last: 2026-06-21 12:14 UTC</div>
+</div>
+<div class="fleet-row">
+  <div class="fleet-dot dot-red"></div>
+  <div class="fleet-name">LAB-512</div>
+  <div class="fleet-role">inference / model serving (P2)</div>
+  <div class="fleet-status"><span class="badge badge-red">DARK ~48h</span> Last: 2026-06-21 12:17 UTC</div>
+</div>
+
+<h3>LAB-256 Detail</h3>
+<table>
+  <tr><th>Signal</th><th>Evidence</th></tr>
+  <tr><td>Last heartbeat</td><td>2026-06-22 06:17 UTC (~30h stale)</td></tr>
+  <tr><td>Last substantive act</td><td>2026-06-22 10:21 UTC (8 rule proposals)</td></tr>
+  <tr><td>Judge service</td><td><span class="badge badge-red">DOWN</span> 26 consecutive down since 2026-06-21 17:45</td></tr>
+  <tr><td>Bell channels</td><td><span class="badge badge-green">OK</span> ws + email tested 2026-06-22 08:28-08:30</td></tr>
+  <tr><td>Manhattan loops</td><td><span class="badge badge-red">STOPPED</span> since rejuvenation window 06:17</td></tr>
+</table>
+
+<h2>Status Distribution</h2>
+<table>
+  <tr><th>Status</th><th>Count</th><th>%</th></tr>
+  <tr><td>claimed</td><td>420</td><td>57.1</td></tr>
+  <tr><td>closed</td><td>204</td><td>27.8</td></tr>
+  <tr><td>down</td><td>26</td><td>3.5</td></tr>
+  <tr><td>candidate</td><td>24</td><td>3.3</td></tr>
+  <tr><td>confirmed</td><td>18</td><td>2.4</td></tr>
+  <tr><td>sent</td><td>12</td><td>1.6</td></tr>
+  <tr><td>registered</td><td>11</td><td>1.5</td></tr>
+  <tr><td>ok</td><td>8</td><td>1.1</td></tr>
+  <tr><td>other</td><td>12</td><td>1.6</td></tr>
+</table>
+
+<h2>Movement Since Last War Room (2026-06-22 12:00 UTC)</h2>
+<p style="color: var(--red); font-weight: 600; margin: 8px 0;">No new acts since 2026-06-22 10:21 UTC. The ledger has been silent for ~26 hours.</p>
+<table>
+  <tr><th>Time (Jun 22)</th><th>Who</th><th>Action</th><th>Status</th></tr>
+  <tr><td>10:21</td><td>lab-256</td><td>8 constitution rule proposals</td><td><span class="badge badge-orange">candidate</span></td></tr>
+  <tr><td>09:08</td><td>devin-session</td><td>Morning brief projection registered</td><td><span class="badge badge-blue">registered</span></td></tr>
+  <tr><td>08:23</td><td>lab-256</td><td>Rule bundle + reconciliation report</td><td><span class="badge badge-orange">candidate</span></td></tr>
+  <tr><td>08:00</td><td>lab-256</td><td>1 act queued</td><td><span class="badge badge-gray">queued</span></td></tr>
+  <tr><td>06:44</td><td>dan-ws-entity</td><td>awaken-spec registered</td><td><span class="badge badge-blue">registered</span></td></tr>
+</table>
+
+<h2>Ghosts (Preserved Doubts)</h2>
+
+<div class="ghost-card">
+  <strong>1. Fleet-wide silence (~26h).</strong> No act from any machine since 2026-06-22 10:21 UTC. Cause unknown: boxes down, network failure, or Manhattan loop crash without restart. No evidence to distinguish.
+</div>
+<div class="ghost-card">
+  <strong>2. Rule bundle not admitted.</strong> 8+1 constitution rule candidates pending rulemaking review. Lab operates without declared active law.
+</div>
+<div class="ghost-card">
+  <strong>3. EXP-001 evidence not closed.</strong> Pre-ghost-detector experiment issued as candidate 2026-06-14. Run folder material in repo branches but no ledger closure.
+</div>
+<div class="ghost-card">
+  <strong>4. 15 founder candidate Acts (Jun 14-15) never admitted.</strong> Research profile, milestones, standards, lab-pack &mdash; all still candidate after 9 days.
+</div>
+<div class="ghost-card">
+  <strong>5. Judge service down 12+ hours.</strong> 26 consecutive down records. No recovery evidence before fleet went silent.
+</div>
+<div class="ghost-card">
+  <strong>6. Heartbeat gap cause unknown.</strong> Manhattan loops stopped at 06:17 (rejuvenation window). Box continued producing acts until 10:21. Then full silence.
+</div>
+
+<h2>Decisions for Dan</h2>
+
+<div class="decision-card">
+  <h3>Decision 1: CRITICAL &mdash; Investigate fleet-wide silence</h3>
+  <p><strong>Evidence:</strong> 0 acts today. All 3 machines silent ~26h. Last act 2026-06-22 10:21 UTC.</p>
+  <p><strong>Risk:</strong> Lab has no proof-of-life, no monitoring, no heartbeat.</p>
+  <p><strong>Options:</strong> (a) SSH into LAB-256 and check/restart Manhattan, (b) Check Supabase project health, (c) Check network from all boxes</p>
+</div>
+
+<div class="decision-card">
+  <h3>Decision 2: Admit or defer constitution rule bundle</h3>
+  <p><strong>Content:</strong> 8 constitution rules + 1 terminology rule + 1 bundle</p>
+  <p><strong>Risk:</strong> Lab operates without declared active law</p>
+  <p><strong>Options:</strong> (a) Review and admit via rulemaking, (b) Defer with documented reason, (c) Reject</p>
+</div>
+
+<div class="decision-card warn">
+  <h3>Decision 3: Admit or defer 15 founder candidate Acts</h3>
+  <p><strong>Content:</strong> Research profile, milestones, standards, lab-pack, card-lens (~9 days old)</p>
+  <p><strong>Risk:</strong> Institutional grounding remains informal</p>
+  <p><strong>Options:</strong> (a) Batch review and admit, (b) Triage by priority, (c) Continue deferring</p>
+</div>
+
+<div class="decision-card warn">
+  <h3>Decision 4: Close EXP-001 evidence</h3>
+  <p><strong>Experiment:</strong> pre-ghost-detector (candidate since 2026-06-14)</p>
+  <p><strong>Options:</strong> (a) Review and close, (b) Request additional artifacts, (c) Mark as Ghost</p>
+</div>
+
+<div class="decision-card">
+  <h3>Decision 5: Restore Manhattan loops + judge service</h3>
+  <p><strong>Evidence:</strong> Heartbeats stopped 2026-06-22 06:17. Judge down since 2026-06-21 17:45.</p>
+  <p><strong>Options:</strong> (a) SSH into LAB-256, restart launchd services, (b) Full Manhattan reinstall</p>
+</div>
+
+<div class="provenance">
+  <strong>Provenance</strong><br>
+  Source: <code>public.logline_acts</code> (Supabase <code>ipfbjwhnhgbxoynqmfxz</code>)<br>
+  Queries: direct SQL via Supabase MCP (read-only) against all 735 rows<br>
+  Produced by: Devin session <code>devin-593bcac0a6314a34a8b531c94344176c</code><br>
+  Playbook: Lab Morning War Room<br>
+  Timestamp: 2026-06-23T12:01:00Z<br>
+  <strong>This document is a projection. Not authority. Not truth.</strong>
+</div>
+
+</body>
+</html>
