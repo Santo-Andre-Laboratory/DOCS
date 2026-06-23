@@ -1,0 +1,31 @@
+{
+  "id": "9166a0916c4bd52778b1d649fac27bc98f4bb673061ac9aaae27a0edc5a1c7ab",
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-38c1f315d72c475691b604dc41bbbd48",
+  "did": "attach_evidence",
+  "this": "evidence:morning-brief-query-2026-06-23",
+  "when": "2026-06-23T09:01:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "mark_evidence_attached",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "hashes": {
+    "tuple_hash": "a98ef682180f91b72eb04daf0edaed14c284cf865b5a9afcc4c20f77824812f3",
+    "content_hash": "9166a0916c4bd52778b1d649fac27bc98f4bb673061ac9aaae27a0edc5a1c7ab",
+    "algorithm": "sha256"
+  },
+  "process": "activate.evidence_closure.v1",
+  "session": "devin-38c1f315d72c475691b604dc41bbbd48",
+  "subject_ref": "projection:morning-brief-2026-06-23",
+  "evidence_refs": [
+    "logline_acts_query_last_24h_2026-06-23",
+    "logline_acts_summary_by_did_status"
+  ],
+  "artifact_hashes": [],
+  "idempotency_key": "evidence-morning-brief-query-2026-06-23",
+  "query_window": "2026-06-22T09:01:00Z/2026-06-23T09:01:00Z",
+  "records_returned": 10,
+  "query_source": "supabase:ipfbjwhnhgbxoynqmfxz:public.logline_acts"
+}

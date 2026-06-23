@@ -1,0 +1,56 @@
+{
+  "id": "7f7a787ed06fcb7528f77bf15ae5d2410b717976cac93f08cb118c51ebf441b0",
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-38c1f315d72c475691b604dc41bbbd48",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-06-23",
+  "when": "2026-06-23T09:01:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "hashes": {
+    "tuple_hash": "c2f9d5329d7ea3cb18fbf58aa7046a6e32138f15bf1cf0180cb9d850c55d9b31",
+    "content_hash": "7f7a787ed06fcb7528f77bf15ae5d2410b717976cac93f08cb118c51ebf441b0",
+    "algorithm": "sha256"
+  },
+  "process": "activate.memory_register.v1",
+  "session": "devin-38c1f315d72c475691b604dc41bbbd48",
+  "playbook": "lab-morning-brief",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-06-23.md",
+  "observation_window": "2026-06-22T09:01:00Z/2026-06-23T09:01:00Z",
+  "total_records_observed": 10,
+  "cards_surfaced": 3,
+  "cards": [
+    "constitution-proposals-awaiting-rulemaking",
+    "judge-service-down-needs-investigation",
+    "morning-brief-continuity-established"
+  ],
+  "movement": [
+    "8-constitution-rule-proposals-registered",
+    "previous-morning-brief-projection-registered",
+    "previous-morning-brief-evidence-attached",
+    "legislative-reconciliation-rule-bundle-proposed",
+    "bell-e2e-tests-executed",
+    "manhattan-heartbeats-running"
+  ],
+  "blockers": [
+    "judge-service-status-down-across-multiple-cycles",
+    "8-constitution-proposals-pending-rulemaking-review"
+  ],
+  "ghosts": [
+    "constitution-proposals-not-admitted",
+    "rule-bundle-promotion-blocked-without-rulemaking",
+    "projection-source-rebuild-uncertainty"
+  ],
+  "decisions_for_dan": [
+    "admit-or-defer-8-constitution-rule-proposals",
+    "investigate-judge-service-down-status",
+    "review-rule-bundle-post-reconciliation"
+  ]
+}
