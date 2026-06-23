@@ -1,0 +1,27 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin-session:devin-4abc21cdc65d49339e6f71848caacae7",
+  "did": "projection.afternoon_brief",
+  "this": "projection:afternoon-brief-2026-06-23",
+  "when": "2026-06-23T13:01:00Z",
+  "confirmed_by": "none",
+  "if_ok": "merge PR, register in ledger via Gate",
+  "if_doubt": "review projection against ledger, verify war room data still current",
+  "if_not": "discard projection, note reason",
+  "status": "candidate",
+  "aux": {
+    "process": "activate.memory_register.v1",
+    "process_class": "content",
+    "kind": "memory",
+    "playbook": "lab-morning-brief",
+    "observation_window_start": "2026-06-22T13:01:00Z",
+    "observation_window_end": "2026-06-23T13:01:00Z",
+    "ledger_access": "indirect_via_war_room_pr10",
+    "cards": 3,
+    "decisions_routed": 3,
+    "ghosts_preserved": 5,
+    "session_url": "https://app.devin.ai/sessions/4abc21cdc65d49339e6f71848caacae7",
+    "non_authoritative_until_admitted": true,
+    "review_required": true
+  }
+}
