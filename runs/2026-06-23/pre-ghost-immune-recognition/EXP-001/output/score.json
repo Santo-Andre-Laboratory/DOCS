@@ -1,0 +1,17 @@
+{
+  "accuracy": 1.0,
+  "completed_at": "2026-06-23T02:06:27.760551+00:00",
+  "f1_score": 1.0,
+  "false_negatives": 0,
+  "false_positives": 0,
+  "invariants_passed": true,
+  "passes_threshold": true,
+  "precision": 1.0,
+  "recall": 1.0,
+  "replay_deterministic": true,
+  "replay_hash": "73fbd575ae6dad437a275cbd611991cd616632712c3c74342b7d826ecda4a216",
+  "started_at": "2026-06-23T02:06:27.759905+00:00",
+  "total_fixtures": 13,
+  "true_negatives": 5,
+  "true_positives": 8
+}

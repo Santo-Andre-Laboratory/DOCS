@@ -1,0 +1,226 @@
+{
+  "description": "13 fixture Acts for EXP-001 Pre-Ghost Detector: 5 healthy, 8 pre-ghost with known signals.",
+  "fixtures": [
+    {
+      "fixture_id": "H-001",
+      "label": "healthy",
+      "expected_signals": [],
+      "act": {
+        "receipt_version": "logline.receipt.v0",
+        "who": "dan",
+        "did": "approved",
+        "this": "release.actgraph-cli.v0.4.0",
+        "when": "2026-06-10T14:00:00Z",
+        "confirmed_by": "dan.signature",
+        "if_ok": "publish_release",
+        "if_doubt": "hold_and_review",
+        "if_not": "reject_release",
+        "status": "confirmed"
+      }
+    },
+    {
+      "fixture_id": "H-002",
+      "label": "healthy",
+      "expected_signals": [],
+      "act": {
+        "receipt_version": "logline.receipt.v0",
+        "who": "research-profile:santo-andre.research-profile.v1",
+        "did": "registered",
+        "this": "milestone.pre-ghost-immune-recognition.m1",
+        "when": "2026-06-14T10:00:00Z",
+        "confirmed_by": "research_authorization:dan.signature",
+        "if_ok": "proceed_to_experiment",
+        "if_doubt": "request_additional_context",
+        "if_not": "archive_milestone",
+        "status": "registered"
+      }
+    },
+    {
+      "fixture_id": "H-003",
+      "label": "healthy",
+      "expected_signals": [],
+      "act": {
+        "receipt_version": "logline.receipt.v0",
+        "who": "chief_of_staff",
+        "did": "issued",
+        "this": "experiment.exp-001.pre-ghost-detector",
+        "when": "2026-06-14T19:43:28Z",
+        "confirmed_by": "research_profile:santo-andre.research-profile.v1",
+        "if_ok": "provision_sandbox",
+        "if_doubt": "hold_experiment",
+        "if_not": "reject_experiment",
+        "status": "candidate"
+      }
+    },
+    {
+      "fixture_id": "H-004",
+      "label": "healthy",
+      "expected_signals": [],
+      "act": {
+        "receipt_version": "logline.receipt.v0",
+        "who": "worker-7a3f",
+        "did": "attach_evidence",
+        "this": "evidence.run-20260610.release-check",
+        "when": "2026-06-10T15:30:00Z",
+        "confirmed_by": "worker_result:sha256:abcdef1234567890",
+        "if_ok": "mark_evidence_attached",
+        "if_doubt": "request_missing_artifacts",
+        "if_not": "mark_evidence_incomplete",
+        "status": "registered"
+      }
+    },
+    {
+      "fixture_id": "H-005",
+      "label": "healthy",
+      "expected_signals": [],
+      "act": {
+        "receipt_version": "logline.receipt.v0",
+        "who": "dan",
+        "did": "decided",
+        "this": "daily-brief.2026-06-15",
+        "when": "2026-06-15T08:00:00Z",
+        "confirmed_by": "dan.signature",
+        "if_ok": "proceed_with_plan",
+        "if_doubt": "schedule_review",
+        "if_not": "escalate_to_full_audit",
+        "status": "confirmed"
+      }
+    },
+    {
+      "fixture_id": "PG-001",
+      "label": "pre-ghost",
+      "expected_signals": ["vague_actor"],
+      "act": {
+        "receipt_version": "logline.receipt.v0",
+        "who": "someone",
+        "did": "registered",
+        "this": "milestone.projection-lies.m1",
+        "when": "2026-06-12T10:00:00Z",
+        "confirmed_by": "research_authorization:dan.signature",
+        "if_ok": "proceed_to_experiment",
+        "if_doubt": "request_additional_context",
+        "if_not": "archive_milestone",
+        "status": "registered"
+      }
+    },
+    {
+      "fixture_id": "PG-002",
+      "label": "pre-ghost",
+      "expected_signals": ["vague_verb"],
+      "act": {
+        "receipt_version": "logline.receipt.v0",
+        "who": "dan",
+        "did": "did_something",
+        "this": "release.actgraph-cli.v0.5.0",
+        "when": "2026-06-13T09:00:00Z",
+        "confirmed_by": "dan.signature",
+        "if_ok": "publish_release",
+        "if_doubt": "hold_and_review",
+        "if_not": "reject_release",
+        "status": "confirmed"
+      }
+    },
+    {
+      "fixture_id": "PG-003",
+      "label": "pre-ghost",
+      "expected_signals": ["weak_confirmation"],
+      "act": {
+        "receipt_version": "logline.receipt.v0",
+        "who": "chief_of_staff",
+        "did": "approved",
+        "this": "budget.q3.allocation",
+        "when": "2026-06-11T16:00:00Z",
+        "confirmed_by": "auto",
+        "if_ok": "allocate_budget",
+        "if_doubt": "review_with_dan",
+        "if_not": "reject_allocation",
+        "status": "confirmed"
+      }
+    },
+    {
+      "fixture_id": "PG-004",
+      "label": "pre-ghost",
+      "expected_signals": ["empty_if_doubt"],
+      "act": {
+        "receipt_version": "logline.receipt.v0",
+        "who": "worker-9b2c",
+        "did": "completed",
+        "this": "task.migration-check.v2",
+        "when": "2026-06-14T11:00:00Z",
+        "confirmed_by": "worker_result:sha256:def456",
+        "if_ok": "close_task",
+        "if_doubt": "",
+        "if_not": "reopen_task",
+        "status": "confirmed"
+      }
+    },
+    {
+      "fixture_id": "PG-005",
+      "label": "pre-ghost",
+      "expected_signals": ["status_mismatch"],
+      "act": {
+        "receipt_version": "logline.receipt.v0",
+        "who": "dan",
+        "did": "requested",
+        "this": "experiment.exp-002.projection-rebuild",
+        "when": "2026-06-15T10:00:00Z",
+        "confirmed_by": "dan.signature",
+        "if_ok": "provision_sandbox",
+        "if_doubt": "hold_experiment",
+        "if_not": "reject_experiment",
+        "status": "confirmed"
+      }
+    },
+    {
+      "fixture_id": "PG-006",
+      "label": "pre-ghost",
+      "expected_signals": ["missing_evidence"],
+      "act": {
+        "receipt_version": "logline.receipt.v0",
+        "who": "worker-3d4e",
+        "did": "attach_evidence",
+        "this": "evidence.run-20260612.ghost-scan",
+        "when": "2026-06-12T14:00:00Z",
+        "confirmed_by": "worker_result:sha256:",
+        "if_ok": "mark_evidence_attached",
+        "if_doubt": "request_missing_artifacts",
+        "if_not": "mark_evidence_incomplete",
+        "status": "registered"
+      }
+    },
+    {
+      "fixture_id": "PG-007",
+      "label": "pre-ghost",
+      "expected_signals": ["contradiction_shadow"],
+      "act": {
+        "receipt_version": "logline.receipt.v0",
+        "who": "dan",
+        "did": "rejected",
+        "this": "release.actgraph-cli.v0.4.0",
+        "when": "2026-06-10T16:00:00Z",
+        "confirmed_by": "dan.signature",
+        "if_ok": "publish_release",
+        "if_doubt": "hold_and_review",
+        "if_not": "reject_release",
+        "status": "confirmed"
+      }
+    },
+    {
+      "fixture_id": "PG-008",
+      "label": "pre-ghost",
+      "expected_signals": ["vague_actor", "empty_if_doubt", "weak_confirmation"],
+      "act": {
+        "receipt_version": "logline.receipt.v0",
+        "who": "system",
+        "did": "approved",
+        "this": "policy.security-review.bypass",
+        "when": "2026-06-16T03:00:00Z",
+        "confirmed_by": "auto",
+        "if_ok": "apply_policy",
+        "if_doubt": "",
+        "if_not": "reject_policy",
+        "status": "confirmed"
+      }
+    }
+  ]
+}

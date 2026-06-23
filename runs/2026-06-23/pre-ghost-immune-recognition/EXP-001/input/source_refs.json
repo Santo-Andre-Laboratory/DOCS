@@ -1,0 +1,11 @@
+{
+  "experiment_content_hash": "0d1e9f49ac27537d8a01fdb35d4d5c0023329fe0d4e2d3ea4029ffc45c1737f5",
+  "experiment_card_repo_path": "10_research/fronts/pre-ghost-immune-recognition/EXP-001.candidate.act.json",
+  "research_profile_ref": "santo-andre.research-profile.v1",
+  "milestone_ref": "milestone.pre-ghost-immune-recognition.m1",
+  "short_term_action_ref": "action.build-pre-ghost-detector-v0",
+  "process_contract": "09_processes/lab/processes/research-experiment.v1.md",
+  "evidence_process": "09_processes/lab/processes/evidence-closure.v1.md",
+  "run_folder_standard": "CORPUS/run_folder_standard/RUN_FOLDER_STANDARD.md",
+  "ledger": "public.logline_acts @ supabase:ipfbjwhnhgbxoynqmfxz"
+}

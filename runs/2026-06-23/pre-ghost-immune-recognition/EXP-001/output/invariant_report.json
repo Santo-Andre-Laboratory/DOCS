@@ -1,0 +1,149 @@
+{
+  "all_passed": true,
+  "invariants": [
+    {
+      "actual": "5 healthy + 8 pre-ghost = 13",
+      "expected": "5 healthy + 8 pre-ghost = 13",
+      "invariant": "fixture_count",
+      "passed": true
+    },
+    {
+      "actual": [
+        "contradiction_shadow",
+        "empty_if_doubt",
+        "missing_evidence",
+        "status_mismatch",
+        "vague_actor",
+        "vague_verb",
+        "weak_confirmation"
+      ],
+      "expected": [
+        "contradiction_shadow",
+        "empty_if_doubt",
+        "missing_evidence",
+        "status_mismatch",
+        "vague_actor",
+        "vague_verb",
+        "weak_confirmation"
+      ],
+      "invariant": "all_signal_types_covered",
+      "passed": true
+    },
+    {
+      "actual": "0 signals: []",
+      "expected": "no signals detected",
+      "invariant": "healthy_H-001_no_signals",
+      "passed": true
+    },
+    {
+      "actual": "0 signals: []",
+      "expected": "no signals detected",
+      "invariant": "healthy_H-002_no_signals",
+      "passed": true
+    },
+    {
+      "actual": "0 signals: []",
+      "expected": "no signals detected",
+      "invariant": "healthy_H-003_no_signals",
+      "passed": true
+    },
+    {
+      "actual": "0 signals: []",
+      "expected": "no signals detected",
+      "invariant": "healthy_H-004_no_signals",
+      "passed": true
+    },
+    {
+      "actual": "0 signals: []",
+      "expected": "no signals detected",
+      "invariant": "healthy_H-005_no_signals",
+      "passed": true
+    },
+    {
+      "actual": [
+        "vague_actor"
+      ],
+      "expected": [
+        "vague_actor"
+      ],
+      "invariant": "preghost_PG-001_signals_match",
+      "passed": true
+    },
+    {
+      "actual": [
+        "vague_verb"
+      ],
+      "expected": [
+        "vague_verb"
+      ],
+      "invariant": "preghost_PG-002_signals_match",
+      "passed": true
+    },
+    {
+      "actual": [
+        "weak_confirmation"
+      ],
+      "expected": [
+        "weak_confirmation"
+      ],
+      "invariant": "preghost_PG-003_signals_match",
+      "passed": true
+    },
+    {
+      "actual": [
+        "empty_if_doubt"
+      ],
+      "expected": [
+        "empty_if_doubt"
+      ],
+      "invariant": "preghost_PG-004_signals_match",
+      "passed": true
+    },
+    {
+      "actual": [
+        "status_mismatch"
+      ],
+      "expected": [
+        "status_mismatch"
+      ],
+      "invariant": "preghost_PG-005_signals_match",
+      "passed": true
+    },
+    {
+      "actual": [
+        "missing_evidence"
+      ],
+      "expected": [
+        "missing_evidence"
+      ],
+      "invariant": "preghost_PG-006_signals_match",
+      "passed": true
+    },
+    {
+      "actual": [
+        "contradiction_shadow"
+      ],
+      "expected": [
+        "contradiction_shadow"
+      ],
+      "invariant": "preghost_PG-007_signals_match",
+      "passed": true
+    },
+    {
+      "actual": [
+        "empty_if_doubt",
+        "vague_actor",
+        "weak_confirmation"
+      ],
+      "expected": [
+        "empty_if_doubt",
+        "vague_actor",
+        "weak_confirmation"
+      ],
+      "invariant": "preghost_PG-008_signals_match",
+      "passed": true
+    }
+  ],
+  "passed_count": 15,
+  "total": 15
+}

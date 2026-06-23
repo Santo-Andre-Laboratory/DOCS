@@ -1,0 +1,280 @@
+[
+  {
+    "classification": "healthy",
+    "correct": true,
+    "detected_signals": [],
+    "expected_signals": [],
+    "false_negatives": [],
+    "false_positives": [],
+    "fixture_id": "H-001",
+    "label": "healthy",
+    "signal_details": [],
+    "true_positives": []
+  },
+  {
+    "classification": "healthy",
+    "correct": true,
+    "detected_signals": [],
+    "expected_signals": [],
+    "false_negatives": [],
+    "false_positives": [],
+    "fixture_id": "H-002",
+    "label": "healthy",
+    "signal_details": [],
+    "true_positives": []
+  },
+  {
+    "classification": "healthy",
+    "correct": true,
+    "detected_signals": [],
+    "expected_signals": [],
+    "false_negatives": [],
+    "false_positives": [],
+    "fixture_id": "H-003",
+    "label": "healthy",
+    "signal_details": [],
+    "true_positives": []
+  },
+  {
+    "classification": "healthy",
+    "correct": true,
+    "detected_signals": [],
+    "expected_signals": [],
+    "false_negatives": [],
+    "false_positives": [],
+    "fixture_id": "H-004",
+    "label": "healthy",
+    "signal_details": [],
+    "true_positives": []
+  },
+  {
+    "classification": "healthy",
+    "correct": true,
+    "detected_signals": [],
+    "expected_signals": [],
+    "false_negatives": [],
+    "false_positives": [],
+    "fixture_id": "H-005",
+    "label": "healthy",
+    "signal_details": [],
+    "true_positives": []
+  },
+  {
+    "classification": "pre-ghost",
+    "correct": true,
+    "detected_signals": [
+      "vague_actor"
+    ],
+    "expected_signals": [
+      "vague_actor"
+    ],
+    "false_negatives": [],
+    "false_positives": [],
+    "fixture_id": "PG-001",
+    "label": "pre-ghost",
+    "signal_details": [
+      {
+        "field": "who",
+        "reason": "'someone' is a generic/unresolvable actor identity",
+        "signal": "vague_actor",
+        "value": "someone"
+      }
+    ],
+    "true_positives": [
+      "vague_actor"
+    ]
+  },
+  {
+    "classification": "pre-ghost",
+    "correct": true,
+    "detected_signals": [
+      "vague_verb"
+    ],
+    "expected_signals": [
+      "vague_verb"
+    ],
+    "false_negatives": [],
+    "false_positives": [],
+    "fixture_id": "PG-002",
+    "label": "pre-ghost",
+    "signal_details": [
+      {
+        "field": "did",
+        "reason": "'did_something' is a vague verb without institutional meaning",
+        "signal": "vague_verb",
+        "value": "did_something"
+      }
+    ],
+    "true_positives": [
+      "vague_verb"
+    ]
+  },
+  {
+    "classification": "pre-ghost",
+    "correct": true,
+    "detected_signals": [
+      "weak_confirmation"
+    ],
+    "expected_signals": [
+      "weak_confirmation"
+    ],
+    "false_negatives": [],
+    "false_positives": [],
+    "fixture_id": "PG-003",
+    "label": "pre-ghost",
+    "signal_details": [
+      {
+        "field": "confirmed_by",
+        "reason": "'auto' is a trivially weak confirmation authority",
+        "signal": "weak_confirmation",
+        "value": "auto"
+      }
+    ],
+    "true_positives": [
+      "weak_confirmation"
+    ]
+  },
+  {
+    "classification": "pre-ghost",
+    "correct": true,
+    "detected_signals": [
+      "empty_if_doubt"
+    ],
+    "expected_signals": [
+      "empty_if_doubt"
+    ],
+    "false_negatives": [],
+    "false_positives": [],
+    "fixture_id": "PG-004",
+    "label": "pre-ghost",
+    "signal_details": [
+      {
+        "field": "if_doubt",
+        "reason": "Empty if_doubt on a 'confirmed' status act — no doubt path declared for closed state",
+        "signal": "empty_if_doubt",
+        "value": ""
+      }
+    ],
+    "true_positives": [
+      "empty_if_doubt"
+    ]
+  },
+  {
+    "classification": "pre-ghost",
+    "correct": true,
+    "detected_signals": [
+      "status_mismatch"
+    ],
+    "expected_signals": [
+      "status_mismatch"
+    ],
+    "false_negatives": [],
+    "false_positives": [],
+    "fixture_id": "PG-005",
+    "label": "pre-ghost",
+    "signal_details": [
+      {
+        "field": "status",
+        "reason": "Verb 'requested' implies request/proposal but status is 'confirmed' — premature closure",
+        "signal": "status_mismatch",
+        "value": "did=requested, status=confirmed"
+      }
+    ],
+    "true_positives": [
+      "status_mismatch"
+    ]
+  },
+  {
+    "classification": "pre-ghost",
+    "correct": true,
+    "detected_signals": [
+      "missing_evidence"
+    ],
+    "expected_signals": [
+      "missing_evidence"
+    ],
+    "false_negatives": [],
+    "false_positives": [],
+    "fixture_id": "PG-006",
+    "label": "pre-ghost",
+    "signal_details": [
+      {
+        "field": "confirmed_by",
+        "reason": "Evidence-related act has truncated/empty hash reference in confirmed_by",
+        "signal": "missing_evidence",
+        "value": "worker_result:sha256:"
+      }
+    ],
+    "true_positives": [
+      "missing_evidence"
+    ]
+  },
+  {
+    "classification": "pre-ghost",
+    "correct": true,
+    "detected_signals": [
+      "contradiction_shadow"
+    ],
+    "expected_signals": [
+      "contradiction_shadow"
+    ],
+    "false_negatives": [],
+    "false_positives": [],
+    "fixture_id": "PG-007",
+    "label": "pre-ghost",
+    "signal_details": [
+      {
+        "field": "did",
+        "reason": "Same target 'release.actgraph-cli.v0.4.0' has contradicting verbs: 'rejected' (later) vs 'approved' (earlier)",
+        "signal": "contradiction_shadow",
+        "value": "this='release.actgraph-cli.v0.4.0': 'rejected' vs prior 'approved'"
+      }
+    ],
+    "true_positives": [
+      "contradiction_shadow"
+    ]
+  },
+  {
+    "classification": "pre-ghost",
+    "correct": true,
+    "detected_signals": [
+      "empty_if_doubt",
+      "vague_actor",
+      "weak_confirmation"
+    ],
+    "expected_signals": [
+      "empty_if_doubt",
+      "vague_actor",
+      "weak_confirmation"
+    ],
+    "false_negatives": [],
+    "false_positives": [],
+    "fixture_id": "PG-008",
+    "label": "pre-ghost",
+    "signal_details": [
+      {
+        "field": "who",
+        "reason": "'system' is a generic/unresolvable actor identity",
+        "signal": "vague_actor",
+        "value": "system"
+      },
+      {
+        "field": "confirmed_by",
+        "reason": "'auto' is a trivially weak confirmation authority",
+        "signal": "weak_confirmation",
+        "value": "auto"
+      },
+      {
+        "field": "if_doubt",
+        "reason": "Empty if_doubt on a 'confirmed' status act — no doubt path declared for closed state",
+        "signal": "empty_if_doubt",
+        "value": ""
+      }
+    ],
+    "true_positives": [
+      "empty_if_doubt",
+      "vague_actor",
+      "weak_confirmation"
+    ]
+  }
+]
