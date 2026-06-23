@@ -1,0 +1,8 @@
+[2026-06-23T02:06:27.759905+00:00] EXP-001 Pre-Ghost Detector started
+[2026-06-23T02:06:27.759905+00:00] Loaded 13 fixtures from /home/ubuntu/repos/DOCS/runs/2026-06-23/pre-ghost-immune-recognition/EXP-001/input/fixture_acts.json
+[2026-06-23T02:06:27.760263+00:00] Detection complete: 13 results
+[2026-06-23T02:06:27.760289+00:00] Score: accuracy=1.0, f1=1.0, passes_threshold=True
+[2026-06-23T02:06:27.760327+00:00] Invariants: 15/15 passed, all_passed=True
+[2026-06-23T02:06:27.760527+00:00] Replay hash: 73fbd575ae6dad437a275cbd611991cd616632712c3c74342b7d826ecda4a216
+[2026-06-23T02:06:27.760547+00:00] Replay deterministic: True
+[2026-06-23T02:06:27.760551+00:00] EXP-001 complete

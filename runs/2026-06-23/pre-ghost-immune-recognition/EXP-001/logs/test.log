@@ -1,0 +1,23 @@
+EXP-001 Test Summary — 2026-06-23T02:06:27.760551+00:00
+  Fixtures: 13
+  Accuracy: 1.0
+  Precision: 1.0
+  Recall: 1.0
+  F1: 1.0
+  Passes threshold (>=0.75): True
+  Invariants: 15/15 passed
+  Replay deterministic: True
+  Replay hash: 73fbd575ae6dad437a275cbd611991cd616632712c3c74342b7d826ecda4a216
+  [PASS] H-001 (healthy): classified=healthy, signals=[]
+  [PASS] H-002 (healthy): classified=healthy, signals=[]
+  [PASS] H-003 (healthy): classified=healthy, signals=[]
+  [PASS] H-004 (healthy): classified=healthy, signals=[]
+  [PASS] H-005 (healthy): classified=healthy, signals=[]
+  [PASS] PG-001 (pre-ghost): classified=pre-ghost, signals=['vague_actor']
+  [PASS] PG-002 (pre-ghost): classified=pre-ghost, signals=['vague_verb']
+  [PASS] PG-003 (pre-ghost): classified=pre-ghost, signals=['weak_confirmation']
+  [PASS] PG-004 (pre-ghost): classified=pre-ghost, signals=['empty_if_doubt']
+  [PASS] PG-005 (pre-ghost): classified=pre-ghost, signals=['status_mismatch']
+  [PASS] PG-006 (pre-ghost): classified=pre-ghost, signals=['missing_evidence']
+  [PASS] PG-007 (pre-ghost): classified=pre-ghost, signals=['contradiction_shadow']
+  [PASS] PG-008 (pre-ghost): classified=pre-ghost, signals=['empty_if_doubt', 'vague_actor', 'weak_confirmation']

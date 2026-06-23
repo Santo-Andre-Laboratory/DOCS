@@ -1,0 +1,12 @@
+{
+  "pending": [
+    {
+      "candidate": "candidate_acts/evidence_closure.candidate.act.json",
+      "process": "activate.evidence_closure.v1",
+      "subject_ref": "0d1e9f49ac27537d8a01fdb35d4d5c0023329fe0d4e2d3ea4029ffc45c1737f5",
+      "reason": "Awaiting Dan review before ledger registration"
+    }
+  ],
+  "admitted": [],
+  "rejected": []
+}
