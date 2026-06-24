@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Santo Andr&eacute; Laboratory &mdash; War Room 2026-06-24</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #c9d1d9;
+      --text-muted: #8b949e;
+      --accent: #58a6ff;
+      --red: #f85149;
+      --orange: #d29922;
+      --green: #3fb950;
+      --purple: #bc8cff;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 2rem;
+      line-height: 1.5;
+    }
+    h1 { color: var(--accent); margin-bottom: 0.25rem; font-size: 1.5rem; }
+    .subtitle { color: var(--text-muted); font-size: 0.85rem; margin-bottom: 2rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin-bottom: 2rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+    }
+    .card h2 { font-size: 1rem; color: var(--accent); margin-bottom: 0.75rem; }
+    .card h3 { font-size: 0.85rem; color: var(--text-muted); margin: 0.75rem 0 0.5rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .stat { display: flex; justify-content: space-between; padding: 0.35rem 0; border-bottom: 1px solid var(--border); }
+    .stat:last-child { border-bottom: none; }
+    .stat .label { color: var(--text-muted); }
+    .stat .value { font-weight: 600; font-variant-numeric: tabular-nums; }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+    .badge-red { background: rgba(248,81,73,0.15); color: var(--red); }
+    .badge-orange { background: rgba(210,153,34,0.15); color: var(--orange); }
+    .badge-green { background: rgba(63,185,80,0.15); color: var(--green); }
+    .badge-purple { background: rgba(188,140,255,0.15); color: var(--purple); }
+    .fleet-node { display: flex; align-items: center; gap: 0.5rem; padding: 0.5rem 0; border-bottom: 1px solid var(--border); }
+    .fleet-node:last-child { border-bottom: none; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; }
+    .dot-red { background: var(--red); }
+    .dot-gray { background: var(--text-muted); }
+    .decision {
+      background: rgba(210,153,34,0.08);
+      border-left: 3px solid var(--orange);
+      padding: 0.75rem 1rem;
+      margin-bottom: 0.75rem;
+      border-radius: 0 4px 4px 0;
+    }
+    .decision:last-child { margin-bottom: 0; }
+    .decision strong { color: var(--orange); }
+    .decision p { color: var(--text-muted); font-size: 0.85rem; margin-top: 0.25rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+    th, td { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--border); }
+    th { color: var(--text-muted); font-weight: 500; }
+    .footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--text-muted); font-size: 0.75rem; }
+  </style>
+</head>
+<body>
+
+<h1>Santo Andr&eacute; Laboratory &mdash; War Room</h1>
+<p class="subtitle">Projection built 2026-06-24 12:00 UTC &middot; Session devin-697b165e4f1b4adfbc2d90b75a148f04 &middot; Not authority</p>
+
+<div class="grid">
+
+  <!-- Ledger Health -->
+  <div class="card">
+    <h2>Ledger Health</h2>
+    <div class="stat"><span class="label">Total Acts</span><span class="value">771</span></div>
+    <div class="stat"><span class="label">Last Activity</span><span class="value">09:07 UTC today</span></div>
+    <div class="stat"><span class="label">Canon Conformance</span><span class="value">769/771 <span class="badge badge-green">99.7%</span></span></div>
+    <div class="stat"><span class="label">Hash Integrity</span><span class="value"><span class="badge badge-green">PASS</span></span></div>
+    <div class="stat"><span class="label">Slot Completeness</span><span class="value"><span class="badge badge-green">100%</span></span></div>
+    <div class="stat"><span class="label">Duplicates</span><span class="value"><span class="badge badge-green">0</span></span></div>
+  </div>
+
+  <!-- Fleet Status -->
+  <div class="card">
+    <h2>Fleet Status <span class="badge badge-red">OFFLINE</span></h2>
+    <div class="fleet-node">
+      <span class="dot dot-red"></span>
+      <span><strong>LAB-256</strong> &mdash; last heartbeat 2026-06-22 06:17</span>
+    </div>
+    <div class="fleet-node">
+      <span class="dot dot-gray"></span>
+      <span><strong>LAB-8GB</strong> &mdash; no heartbeat ever (Ghost)</span>
+    </div>
+    <div class="fleet-node">
+      <span class="dot dot-gray"></span>
+      <span><strong>LAB-512</strong> &mdash; no heartbeat ever (Ghost)</span>
+    </div>
+    <h3>Implications</h3>
+    <p style="color: var(--text-muted); font-size: 0.85rem;">Manhattan convergence impossible. Rejuvenation cycle not running. Fleet is human-dependent until physical recovery.</p>
+  </div>
+
+  <!-- Active Pipeline -->
+  <div class="card">
+    <h2>Active Pipeline</h2>
+    <table>
+      <tr><th>Item</th><th>Status</th><th>Age</th></tr>
+      <tr><td>EXP-001 Ghost Detector</td><td><span class="badge badge-orange">DECISION GATE</span></td><td>~3h</td></tr>
+      <tr><td>Constitution Rules (9)</td><td><span class="badge badge-purple">CANDIDATE</span></td><td>~2d</td></tr>
+      <tr><td>Morning Brief Projection</td><td><span class="badge badge-purple">CANDIDATE</span></td><td>~3h</td></tr>
+      <tr><td>Fleet Awaken-specs (7)</td><td><span class="badge badge-green">REGISTERED</span></td><td>~3d</td></tr>
+    </table>
+  </div>
+
+  <!-- Status Breakdown -->
+  <div class="card">
+    <h2>Status Distribution</h2>
+    <div class="stat"><span class="label">claimed</span><span class="value">436</span></div>
+    <div class="stat"><span class="label">closed</span><span class="value">220</span></div>
+    <div class="stat"><span class="label">candidate</span><span class="value">27</span></div>
+    <div class="stat"><span class="label">down</span><span class="value">26</span></div>
+    <div class="stat"><span class="label">confirmed</span><span class="value">18</span></div>
+    <div class="stat"><span class="label">registered</span><span class="value">12</span></div>
+    <div class="stat"><span class="label">activatable</span><span class="value">2</span></div>
+  </div>
+
+</div>
+
+<!-- Decisions Section -->
+<div class="card" style="max-width: 720px;">
+  <h2>Decisions Awaiting Dan</h2>
+
+  <div class="decision">
+    <strong>D-1: Fleet Recovery</strong>
+    <p>All physical nodes silent &gt;48h. Physical check required on LAB-256/8GB/512 (power, network, SSH).</p>
+  </div>
+
+  <div class="decision">
+    <strong>D-2: EXP-001 Evidence Closure</strong>
+    <p>Pre-Ghost Detector result evidence ready. Admit, re-run, or Ghost?</p>
+  </div>
+
+  <div class="decision">
+    <strong>D-3: Constitution Rules</strong>
+    <p>9 proposed rules from lab-256 in candidate status since 2026-06-22. Batch admit, individual review, or defer?</p>
+  </div>
+
+  <div class="decision">
+    <strong>D-4: Receipt Version Drift</strong>
+    <p>2 acts use non-standard receipt_version (v1 variants). Normalize, formally adopt v1, or accept as Ghost?</p>
+  </div>
+</div>
+
+<div class="footer">
+  <p>This is a <strong>projection</strong> &mdash; a rebuildable function of <code>public.logline_acts</code>. It carries no authority. If it diverges from memory, this projection is wrong.</p>
+  <p>Supabase project: <code>ipfbjwhnhgbxoynqmfxz</code> &middot; Ledger: <code>public.logline_acts</code> &middot; Canonicalization: JCS RFC-8785</p>
+</div>
+
+</body>
+</html>
