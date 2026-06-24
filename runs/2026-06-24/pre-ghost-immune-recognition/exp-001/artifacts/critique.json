@@ -1,0 +1,60 @@
+{
+  "critique_type": "lab-critic",
+  "experiment_id": "exp-001",
+  "run_folder": "runs/2026-06-24/pre-ghost-immune-recognition/exp-001",
+  "findings": [
+    {
+      "id": "C-001",
+      "severity": "medium",
+      "category": "overfitting_risk",
+      "finding": "Perfect accuracy (1.0) on synthetic fixtures may not generalize. Detector and fixtures were co-designed in the same session.",
+      "evidence": "score.json shows accuracy=1.0, precision=1.0, recall=1.0 on 16 fixtures created by the same agent that built the detector",
+      "recommendation": "Next cycle: test against real logline_acts data or independently-authored fixtures",
+      "ghost_candidate": false
+    },
+    {
+      "id": "C-002",
+      "severity": "low",
+      "category": "threshold_sensitivity",
+      "finding": "Threshold 0.12 is tightly calibrated to the minimum single-signal weight (0.15). Small weight adjustments could flip classifications.",
+      "evidence": "final_state.json documents threshold lowered from 0.30 to 0.12 during calibration",
+      "recommendation": "Run sensitivity analysis with threshold sweep [0.05, 0.25] in next cycle",
+      "ghost_candidate": false
+    },
+    {
+      "id": "C-003",
+      "severity": "low",
+      "category": "signal_overlap",
+      "finding": "contradiction_shadow always co-occurs with status_mismatch for admitted+cancelled pairs, causing double-counting in score.",
+      "evidence": "FIX-008 and FIX-016 both show both signals detected; overlap noted in invariant_report.json",
+      "recommendation": "Consider whether contradiction_shadow should suppress status_mismatch or vice versa",
+      "ghost_candidate": false
+    },
+    {
+      "id": "C-004",
+      "severity": "low",
+      "category": "coverage_gap",
+      "finding": "No adversarial fixtures tested — Acts that look healthy but are subtly weak, or that contain misleading evidence references.",
+      "evidence": "All preghost fixtures have obvious single-signal defects; no boundary cases",
+      "recommendation": "Add adversarial fixtures in cycle 2: borderline actors, plausible but invalid timestamps, circular confirmation chains",
+      "ghost_candidate": false
+    },
+    {
+      "id": "C-005",
+      "severity": "info",
+      "category": "scope",
+      "finding": "Detector only covers structural/syntactic pre-ghost signals. Semantic pre-ghost signals (e.g., claims contradicting other admitted Acts) are out of scope.",
+      "evidence": "Hypothesis explicitly lists 7 signal types; all are field-level checks, none are cross-Act",
+      "recommendation": "Document as intentional scope boundary; cross-Act detection is a separate research question",
+      "ghost_candidate": false
+    }
+  ],
+  "unsupported_claims": [],
+  "projection_lies": [],
+  "scope_drift": [],
+  "fake_green": [],
+  "overall_severity": "medium",
+  "verdict": "PASS_WITH_CAVEATS",
+  "summary": "No unsupported claims, no fake green, no scope drift. Medium risk of overfitting due to co-designed fixtures. Results are valid for the stated scope (synthetic fixture detection) but should not be generalized to production data without independent validation.",
+  "stop_recommendation": "Do not stop. Findings are bounded. Proceed to brief Dan with caveats noted."
+}

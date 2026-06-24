@@ -1,0 +1,48 @@
+{
+  "experiment_id": "exp-001",
+  "front": "pre-ghost-immune-recognition",
+  "status": "completed",
+  "started_at": "2026-06-24T02:10:33Z",
+  "completed_at": "2026-06-24T02:10:33Z",
+  "cycle": 1,
+  "detector_version": "pre_ghost_detector.py v1",
+  "threshold": 0.12,
+  "scoring_model": "weighted_sum_capped",
+  "calibration_notes": [
+    "Initial threshold 0.30 caused 8 false negatives (single-signal acts scored ~0.13)",
+    "Root cause: normalization divided by sum of all possible weights (1.50)",
+    "Fix: removed normalization divisor, each signal contributes its weight directly (capped at 1.0)",
+    "Lowered threshold to 0.12 (below minimum single-signal weight of 0.15)",
+    "Cycle 1 calibration achieved 100% accuracy on 16 fixtures"
+  ],
+  "signals_tested": [
+    "vague_actor",
+    "vague_verb",
+    "weak_confirmation",
+    "empty_if_doubt",
+    "status_mismatch",
+    "missing_evidence",
+    "contradiction_shadow",
+    "missing_field"
+  ],
+  "fixture_summary": {
+    "total": 16,
+    "healthy": 5,
+    "preghost_single_signal": 8,
+    "preghost_multi_signal": 3
+  },
+  "acceptance_criteria": {
+    "replay_hash_matches": true,
+    "invariants_passed": true,
+    "score_minimum_075": true,
+    "actual_accuracy": 1.0
+  },
+  "replay_hash": "a7cf6107dd45ecc9b937bf7880868dc1c0495408bdd0b7b37b933f1b56462559",
+  "stop_next_decision": "proceed — score exceeds threshold, no verifier failures, no high-severity critic findings expected; brief Dan with results",
+  "unknowns": [
+    "Detector tested only on synthetic fixtures; real-world Acts may have patterns not covered",
+    "Threshold 0.12 is calibrated for this fixture set; may need adjustment for production data",
+    "contradiction_shadow detection overlaps with status_mismatch for admitted+cancelled pairs",
+    "No adversarial fixtures tested (intentionally misleading but technically valid Acts)"
+  ]
+}

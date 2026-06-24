@@ -1,0 +1,44 @@
+[2026-06-24T02:10:49.299441+00:00] Pre-Ghost Detector EXP-001 started
+[2026-06-24T02:10:49.299448+00:00] Fixture path: /home/ubuntu/repos/DOCS/runs/2026-06-24/pre-ghost-immune-recognition/exp-001/input/fixture_acts.json
+[2026-06-24T02:10:49.299451+00:00] Fixtures loaded: 16
+[2026-06-24T02:10:49.299454+00:00] Threshold: 0.12
+[2026-06-24T02:10:49.299472+00:00] FIX-001 (healthy_complete): expected=False, detected=False, score=0.0000, signals=[] -> CORRECT
+[2026-06-24T02:10:49.299492+00:00] FIX-002 (vague_actor): expected=True, detected=True, score=0.2000, signals=['vague_actor'] -> CORRECT
+[2026-06-24T02:10:49.299509+00:00] FIX-003 (vague_verb): expected=True, detected=True, score=0.1500, signals=['vague_verb'] -> CORRECT
+[2026-06-24T02:10:49.299520+00:00] FIX-004 (weak_confirmation): expected=True, detected=True, score=0.2000, signals=['weak_confirmation'] -> CORRECT
+[2026-06-24T02:10:49.299531+00:00] FIX-005 (empty_if_doubt): expected=True, detected=True, score=0.1500, signals=['empty_if_doubt'] -> CORRECT
+[2026-06-24T02:10:49.299541+00:00] FIX-006 (status_mismatch_admitted_without_evidence): expected=True, detected=True, score=0.2000, signals=['status_mismatch'] -> CORRECT
+[2026-06-24T02:10:49.299554+00:00] FIX-007 (missing_evidence_closed_without_refs): expected=True, detected=True, score=0.2000, signals=['missing_evidence'] -> CORRECT
+[2026-06-24T02:10:49.299565+00:00] FIX-008 (contradiction_shadow_admitted_then_cancelled): expected=True, detected=True, score=0.4500, signals=['status_mismatch', 'contradiction_shadow'] -> CORRECT
+[2026-06-24T02:10:49.299578+00:00] FIX-009 (healthy_experiment_registered): expected=False, detected=False, score=0.0000, signals=[] -> CORRECT
+[2026-06-24T02:10:49.299589+00:00] FIX-010 (multiple_signals_vague_actor_empty_doubt_weak_confirm): expected=True, detected=True, score=0.5500, signals=['vague_actor', 'weak_confirmation', 'empty_if_doubt'] -> CORRECT
+[2026-06-24T02:10:49.299600+00:00] FIX-011 (healthy_evidence_closure): expected=False, detected=False, score=0.0000, signals=[] -> CORRECT
+[2026-06-24T02:10:49.299610+00:00] FIX-012 (vague_verb_and_status_mismatch): expected=True, detected=True, score=0.3500, signals=['vague_verb', 'status_mismatch'] -> CORRECT
+[2026-06-24T02:10:49.299621+00:00] FIX-013 (healthy_route_to_devin): expected=False, detected=False, score=0.0000, signals=[] -> CORRECT
+[2026-06-24T02:10:49.299634+00:00] FIX-014 (missing_when): expected=True, detected=True, score=0.1500, signals=['missing_field'] -> CORRECT
+[2026-06-24T02:10:49.299643+00:00] FIX-015 (healthy_memory_register): expected=False, detected=False, score=0.0000, signals=[] -> CORRECT
+[2026-06-24T02:10:49.299653+00:00] FIX-016 (contradiction_admitted_but_pending): expected=True, detected=True, score=0.4500, signals=['status_mismatch', 'contradiction_shadow'] -> CORRECT
+[2026-06-24T02:10:49.299662+00:00] --- SCORING ---
+[2026-06-24T02:10:49.299665+00:00] Accuracy: 1.0000
+[2026-06-24T02:10:49.299667+00:00] Precision: 1.0000
+[2026-06-24T02:10:49.299670+00:00] Recall: 1.0000
+[2026-06-24T02:10:49.299672+00:00] F1: 1.0000
+[2026-06-24T02:10:49.299674+00:00] Passed (accuracy >= 0.75): True
+[2026-06-24T02:10:49.299849+00:00] --- INVARIANTS ---
+[2026-06-24T02:10:49.299854+00:00] all_fixtures_processed: PASS — Expected 16 results, got 16
+[2026-06-24T02:10:49.299858+00:00] scores_in_valid_range: PASS — All risk scores in [0, 1]
+[2026-06-24T02:10:49.299861+00:00] fixture_balance: PASS — Fixtures contain both positive and negative examples
+[2026-06-24T02:10:49.299863+00:00] signal_match_FIX-002: PASS — Expected ['vague_actor'], detected ['vague_actor'], overlap ['vague_actor']
+[2026-06-24T02:10:49.299865+00:00] signal_match_FIX-003: PASS — Expected ['vague_verb'], detected ['vague_verb'], overlap ['vague_verb']
+[2026-06-24T02:10:49.299867+00:00] signal_match_FIX-004: PASS — Expected ['weak_confirmation'], detected ['weak_confirmation'], overlap ['weak_confirmation']
+[2026-06-24T02:10:49.299870+00:00] signal_match_FIX-005: PASS — Expected ['empty_if_doubt'], detected ['empty_if_doubt'], overlap ['empty_if_doubt']
+[2026-06-24T02:10:49.299871+00:00] signal_match_FIX-006: PASS — Expected ['status_mismatch'], detected ['status_mismatch'], overlap ['status_mismatch']
+[2026-06-24T02:10:49.299873+00:00] signal_match_FIX-007: PASS — Expected ['missing_evidence'], detected ['missing_evidence'], overlap ['missing_evidence']
+[2026-06-24T02:10:49.299875+00:00] signal_match_FIX-008: PASS — Expected ['contradiction_shadow'], detected ['contradiction_shadow', 'status_mismatch'], overlap ['contradiction_shadow']
+[2026-06-24T02:10:49.299877+00:00] signal_match_FIX-010: PASS — Expected ['empty_if_doubt', 'vague_actor', 'weak_confirmation'], detected ['empty_if_doubt', 'vague_actor', 'weak_confirmation'], overlap ['empty_if_doubt', 'vague_actor', 'weak_confirmation']
+[2026-06-24T02:10:49.299880+00:00] signal_match_FIX-012: PASS — Expected ['status_mismatch', 'vague_verb'], detected ['status_mismatch', 'vague_verb'], overlap ['status_mismatch', 'vague_verb']
+[2026-06-24T02:10:49.299882+00:00] signal_match_FIX-014: PASS — Expected ['missing_field'], detected ['missing_field'], overlap ['missing_field']
+[2026-06-24T02:10:49.299884+00:00] signal_match_FIX-016: PASS — Expected ['contradiction_shadow', 'status_mismatch'], detected ['contradiction_shadow', 'status_mismatch'], overlap ['contradiction_shadow', 'status_mismatch']
+[2026-06-24T02:10:49.299886+00:00] deterministic_output: PASS — Two runs produce identical signal lists
+[2026-06-24T02:10:49.299888+00:00] All invariants passed: True
+[2026-06-24T02:10:49.299890+00:00] Pre-Ghost Detector EXP-001 completed

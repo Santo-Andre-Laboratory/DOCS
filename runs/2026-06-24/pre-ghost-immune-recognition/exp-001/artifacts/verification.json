@@ -1,0 +1,67 @@
+{
+  "verification_type": "lab-verify-run",
+  "experiment_id": "exp-001",
+  "run_folder": "runs/2026-06-24/pre-ghost-immune-recognition/exp-001",
+  "all_passed": true,
+  "total_checks": 10,
+  "passed_checks": 10,
+  "failed_checks": 0,
+  "checks": [
+    {
+      "check": "all_evidence_artifacts_exist",
+      "passed": true,
+      "detail": "All 13 files present"
+    },
+    {
+      "check": "replay_hash_matches",
+      "passed": true,
+      "detail": "Stored: a7cf6107dd45ecc9... Computed: a7cf6107dd45ecc9..."
+    },
+    {
+      "check": "accuracy_ge_075",
+      "passed": true,
+      "detail": "Accuracy: 1.0"
+    },
+    {
+      "check": "score_passed_flag",
+      "passed": true,
+      "detail": "score.json passed=True"
+    },
+    {
+      "check": "all_invariants_passed",
+      "passed": true,
+      "detail": "15/15 passed"
+    },
+    {
+      "check": "all_unit_tests_passed",
+      "passed": true,
+      "detail": "test.log confirms all tests passed"
+    },
+    {
+      "check": "experiment_card_aux_complete",
+      "passed": true,
+      "detail": "All required AUX present"
+    },
+    {
+      "check": "no_secrets_in_outputs",
+      "passed": true,
+      "detail": "No secret patterns found"
+    },
+    {
+      "check": "candidate_not_admitted",
+      "passed": true,
+      "detail": "status=candidate"
+    },
+    {
+      "check": "fixture_balance",
+      "passed": true,
+      "detail": "Positive: 11, Negative: 5"
+    }
+  ],
+  "verdict": "VERIFIED",
+  "unknowns": [
+    "Verification covers structural and hash correctness only",
+    "Semantic correctness of signal detection logic is tested by fixtures, not verified independently",
+    "No adversarial robustness testing performed"
+  ]
+}

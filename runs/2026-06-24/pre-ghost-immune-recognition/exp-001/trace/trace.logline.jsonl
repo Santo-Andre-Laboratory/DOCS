@@ -1,0 +1,8 @@
+{"seq":1,"type":"experiment_start","experiment_id":"exp-001","front":"pre-ghost-immune-recognition","when":"2026-06-24T02:10:33Z","detail":"Pre-Ghost Detector EXP-001 execution started"}
+{"seq":2,"type":"unit_tests","experiment_id":"exp-001","when":"2026-06-24T02:10:33Z","detail":"10 unit tests executed, 10 passed, 0 failed"}
+{"seq":3,"type":"fixture_load","experiment_id":"exp-001","when":"2026-06-24T02:10:33Z","detail":"Loaded 16 fixture acts from input/fixture_acts.json"}
+{"seq":4,"type":"detection_run","experiment_id":"exp-001","when":"2026-06-24T02:10:33Z","detail":"Signal detection completed over 16 fixtures, threshold=0.12"}
+{"seq":5,"type":"scoring","experiment_id":"exp-001","when":"2026-06-24T02:10:33Z","detail":"Accuracy=1.0, Precision=1.0, Recall=1.0, F1=1.0"}
+{"seq":6,"type":"invariant_check","experiment_id":"exp-001","when":"2026-06-24T02:10:33Z","detail":"15/15 invariants passed"}
+{"seq":7,"type":"replay_verification","experiment_id":"exp-001","when":"2026-06-24T02:10:33Z","detail":"Replay hash verified deterministic: a7cf6107dd45ecc9b937bf7880868dc1c0495408bdd0b7b37b933f1b56462559"}
+{"seq":8,"type":"experiment_complete","experiment_id":"exp-001","when":"2026-06-24T02:10:33Z","detail":"All acceptance criteria met. Experiment completed successfully."}

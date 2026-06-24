@@ -1,0 +1,230 @@
+{
+  "experiment_id": "exp-001",
+  "detector": "pre_ghost_detector.py",
+  "threshold": 0.12,
+  "total_fixtures": 16,
+  "true_positives": 11,
+  "true_negatives": 5,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "passed": true,
+  "results": [
+    {
+      "id": "FIX-001",
+      "label": "healthy_complete",
+      "expected_preghost": false,
+      "detected_preghost": false,
+      "risk_score": 0.0,
+      "detected_signals": [],
+      "expected_signals": [],
+      "correct": true
+    },
+    {
+      "id": "FIX-002",
+      "label": "vague_actor",
+      "expected_preghost": true,
+      "detected_preghost": true,
+      "risk_score": 0.2,
+      "detected_signals": [
+        "vague_actor"
+      ],
+      "expected_signals": [
+        "vague_actor"
+      ],
+      "correct": true
+    },
+    {
+      "id": "FIX-003",
+      "label": "vague_verb",
+      "expected_preghost": true,
+      "detected_preghost": true,
+      "risk_score": 0.15,
+      "detected_signals": [
+        "vague_verb"
+      ],
+      "expected_signals": [
+        "vague_verb"
+      ],
+      "correct": true
+    },
+    {
+      "id": "FIX-004",
+      "label": "weak_confirmation",
+      "expected_preghost": true,
+      "detected_preghost": true,
+      "risk_score": 0.2,
+      "detected_signals": [
+        "weak_confirmation"
+      ],
+      "expected_signals": [
+        "weak_confirmation"
+      ],
+      "correct": true
+    },
+    {
+      "id": "FIX-005",
+      "label": "empty_if_doubt",
+      "expected_preghost": true,
+      "detected_preghost": true,
+      "risk_score": 0.15,
+      "detected_signals": [
+        "empty_if_doubt"
+      ],
+      "expected_signals": [
+        "empty_if_doubt"
+      ],
+      "correct": true
+    },
+    {
+      "id": "FIX-006",
+      "label": "status_mismatch_admitted_without_evidence",
+      "expected_preghost": true,
+      "detected_preghost": true,
+      "risk_score": 0.2,
+      "detected_signals": [
+        "status_mismatch"
+      ],
+      "expected_signals": [
+        "status_mismatch"
+      ],
+      "correct": true
+    },
+    {
+      "id": "FIX-007",
+      "label": "missing_evidence_closed_without_refs",
+      "expected_preghost": true,
+      "detected_preghost": true,
+      "risk_score": 0.2,
+      "detected_signals": [
+        "missing_evidence"
+      ],
+      "expected_signals": [
+        "missing_evidence"
+      ],
+      "correct": true
+    },
+    {
+      "id": "FIX-008",
+      "label": "contradiction_shadow_admitted_then_cancelled",
+      "expected_preghost": true,
+      "detected_preghost": true,
+      "risk_score": 0.45,
+      "detected_signals": [
+        "contradiction_shadow",
+        "status_mismatch"
+      ],
+      "expected_signals": [
+        "contradiction_shadow"
+      ],
+      "correct": true
+    },
+    {
+      "id": "FIX-009",
+      "label": "healthy_experiment_registered",
+      "expected_preghost": false,
+      "detected_preghost": false,
+      "risk_score": 0.0,
+      "detected_signals": [],
+      "expected_signals": [],
+      "correct": true
+    },
+    {
+      "id": "FIX-010",
+      "label": "multiple_signals_vague_actor_empty_doubt_weak_confirm",
+      "expected_preghost": true,
+      "detected_preghost": true,
+      "risk_score": 0.55,
+      "detected_signals": [
+        "empty_if_doubt",
+        "vague_actor",
+        "weak_confirmation"
+      ],
+      "expected_signals": [
+        "empty_if_doubt",
+        "vague_actor",
+        "weak_confirmation"
+      ],
+      "correct": true
+    },
+    {
+      "id": "FIX-011",
+      "label": "healthy_evidence_closure",
+      "expected_preghost": false,
+      "detected_preghost": false,
+      "risk_score": 0.0,
+      "detected_signals": [],
+      "expected_signals": [],
+      "correct": true
+    },
+    {
+      "id": "FIX-012",
+      "label": "vague_verb_and_status_mismatch",
+      "expected_preghost": true,
+      "detected_preghost": true,
+      "risk_score": 0.35,
+      "detected_signals": [
+        "status_mismatch",
+        "vague_verb"
+      ],
+      "expected_signals": [
+        "status_mismatch",
+        "vague_verb"
+      ],
+      "correct": true
+    },
+    {
+      "id": "FIX-013",
+      "label": "healthy_route_to_devin",
+      "expected_preghost": false,
+      "detected_preghost": false,
+      "risk_score": 0.0,
+      "detected_signals": [],
+      "expected_signals": [],
+      "correct": true
+    },
+    {
+      "id": "FIX-014",
+      "label": "missing_when",
+      "expected_preghost": true,
+      "detected_preghost": true,
+      "risk_score": 0.15,
+      "detected_signals": [
+        "missing_field"
+      ],
+      "expected_signals": [
+        "missing_field"
+      ],
+      "correct": true
+    },
+    {
+      "id": "FIX-015",
+      "label": "healthy_memory_register",
+      "expected_preghost": false,
+      "detected_preghost": false,
+      "risk_score": 0.0,
+      "detected_signals": [],
+      "expected_signals": [],
+      "correct": true
+    },
+    {
+      "id": "FIX-016",
+      "label": "contradiction_admitted_but_pending",
+      "expected_preghost": true,
+      "detected_preghost": true,
+      "risk_score": 0.45,
+      "detected_signals": [
+        "contradiction_shadow",
+        "status_mismatch"
+      ],
+      "expected_signals": [
+        "contradiction_shadow",
+        "status_mismatch"
+      ],
+      "correct": true
+    }
+  ]
+}
