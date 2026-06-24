@@ -1,0 +1,39 @@
+{
+  "act": {
+    "who": "devin-5d2cd9f023214af7aadf64e0c9ea1d2c",
+    "did": "submit_result_evidence",
+    "this": "experiment.exp-001.pre-ghost-detector.result",
+    "when": "2026-06-24T02:10:33Z",
+    "confirmed_by": "replay_hash:a7cf6107dd45ecc9b937bf7880868dc1c0495408bdd0b7b37b933f1b56462559;invariant_report:15/15;score:accuracy=1.0",
+    "if_ok": "register_evidence_and_brief_dan",
+    "if_doubt": "flag_for_human_review",
+    "if_not": "reject_evidence_and_rerun",
+    "status": "candidate",
+    "process": "activate.evidence_closure.v1",
+    "experiment_id": "exp-001",
+    "front": "pre-ghost-immune-recognition",
+    "run_folder": "runs/2026-06-24/pre-ghost-immune-recognition/exp-001",
+    "target_content_hash": "7db40cd6532b1ae73b79a48b8f721a99f564e66165e9506ae787fa76e7fcbf25",
+    "evidence_artifacts": [
+      "output/score.json",
+      "output/invariant_report.json",
+      "output/replay_hash.txt",
+      "output/final_state.json",
+      "logs/run.log",
+      "logs/test.log",
+      "artifacts/report.md",
+      "input/fixture_acts.json"
+    ],
+    "acceptance_result": {
+      "replay_hash_matches": true,
+      "invariants_passed": true,
+      "score_minimum_075": true,
+      "actual_accuracy": 1.0
+    },
+    "idempotency_key": "evidence-closure:exp-001:2026-06-24:cycle-1",
+    "session_url": "https://app.devin.ai/sessions/5d2cd9f023214af7aadf64e0c9ea1d2c"
+  },
+  "tuple_hash": "881e08b7ad423c455939eb3e7c54593a1487d2ce1d10080a3ff4c96c3e23c13b",
+  "content_hash": "9f6600659fc147dd4d3014395a30ba5b7203f393fa481e1bab545ce66b0ab020",
+  "receipt_version": "logline.receipt.v1"
+}

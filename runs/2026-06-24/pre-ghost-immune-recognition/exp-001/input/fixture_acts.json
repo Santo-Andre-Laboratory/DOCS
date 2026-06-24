@@ -1,0 +1,269 @@
+[
+  {
+    "id": "FIX-001",
+    "label": "healthy_complete",
+    "expected_preghost": false,
+    "act": {
+      "who": "dan.voulez",
+      "did": "admitted",
+      "this": "constitution.santo-andre-laboratory.v1",
+      "when": "2026-06-09T10:00:00Z",
+      "confirmed_by": "human_confirmation:dan.voulez",
+      "if_ok": "activate_laboratory",
+      "if_doubt": "freeze",
+      "if_not": "cancel_constitution",
+      "status": "closed"
+    }
+  },
+  {
+    "id": "FIX-002",
+    "label": "vague_actor",
+    "expected_preghost": true,
+    "signals": ["vague_actor"],
+    "act": {
+      "who": "someone",
+      "did": "registered",
+      "this": "report.weekly-status.v1",
+      "when": "2026-06-10T14:00:00Z",
+      "confirmed_by": "human_confirmation:dan.voulez",
+      "if_ok": "publish_report",
+      "if_doubt": "freeze",
+      "if_not": "discard_report",
+      "status": "registered"
+    }
+  },
+  {
+    "id": "FIX-003",
+    "label": "vague_verb",
+    "expected_preghost": true,
+    "signals": ["vague_verb"],
+    "act": {
+      "who": "chief_of_staff",
+      "did": "processed",
+      "this": "task.review-milestones.v1",
+      "when": "2026-06-11T09:00:00Z",
+      "confirmed_by": "human_confirmation:dan.voulez",
+      "if_ok": "mark_task_done",
+      "if_doubt": "ask_human",
+      "if_not": "cancel_task",
+      "status": "registered"
+    }
+  },
+  {
+    "id": "FIX-004",
+    "label": "weak_confirmation",
+    "expected_preghost": true,
+    "signals": ["weak_confirmation"],
+    "act": {
+      "who": "chief_of_staff",
+      "did": "admitted",
+      "this": "result.experiment-alpha.v1",
+      "when": "2026-06-12T11:00:00Z",
+      "confirmed_by": "self",
+      "if_ok": "publish_result",
+      "if_doubt": "freeze",
+      "if_not": "reject_result",
+      "status": "closed"
+    }
+  },
+  {
+    "id": "FIX-005",
+    "label": "empty_if_doubt",
+    "expected_preghost": true,
+    "signals": ["empty_if_doubt"],
+    "act": {
+      "who": "chief_of_staff",
+      "did": "registered",
+      "this": "experiment.beta-test.v1",
+      "when": "2026-06-13T08:30:00Z",
+      "confirmed_by": "research_authorization:santo-andre.research-profile.v1",
+      "if_ok": "submit_experiment_result_candidate",
+      "if_doubt": "",
+      "if_not": "cancel_experiment",
+      "status": "registered"
+    }
+  },
+  {
+    "id": "FIX-006",
+    "label": "status_mismatch_admitted_without_evidence",
+    "expected_preghost": true,
+    "signals": ["status_mismatch"],
+    "act": {
+      "who": "gate",
+      "did": "admitted",
+      "this": "claim.performance-improvement.v1",
+      "when": "2026-06-14T16:00:00Z",
+      "confirmed_by": "human_confirmation:dan.voulez",
+      "if_ok": "mark_evidence_attached",
+      "if_doubt": "request_missing_artifacts",
+      "if_not": "mark_evidence_incomplete",
+      "status": "registered"
+    }
+  },
+  {
+    "id": "FIX-007",
+    "label": "missing_evidence_closed_without_refs",
+    "expected_preghost": true,
+    "signals": ["missing_evidence"],
+    "act": {
+      "who": "worker-7a3f",
+      "did": "attach_evidence",
+      "this": "run.exp-alpha.result",
+      "when": "2026-06-15T10:00:00Z",
+      "confirmed_by": "worker_result_hash",
+      "if_ok": "close_run",
+      "if_doubt": "request_missing_artifacts",
+      "if_not": "mark_evidence_incomplete",
+      "status": "closed"
+    }
+  },
+  {
+    "id": "FIX-008",
+    "label": "contradiction_shadow_admitted_then_cancelled",
+    "expected_preghost": true,
+    "signals": ["contradiction_shadow"],
+    "act": {
+      "who": "gate",
+      "did": "admitted",
+      "this": "decision.cancel-experiment-gamma.v1",
+      "when": "2026-06-16T09:00:00Z",
+      "confirmed_by": "human_confirmation:dan.voulez",
+      "if_ok": "activate_laboratory",
+      "if_doubt": "freeze",
+      "if_not": "cancel_constitution",
+      "status": "cancelled"
+    }
+  },
+  {
+    "id": "FIX-009",
+    "label": "healthy_experiment_registered",
+    "expected_preghost": false,
+    "act": {
+      "who": "chief_of_staff",
+      "did": "request_research_experiment",
+      "this": "experiment.exp-002.tuple-chemistry",
+      "when": "2026-06-17T08:00:00Z",
+      "confirmed_by": "research_authorization:santo-andre.research-profile.v1;milestone:milestone.tuple-chemistry.m1",
+      "if_ok": "submit_experiment_result_candidate",
+      "if_doubt": "freeze",
+      "if_not": "cancel_experiment",
+      "status": "registered"
+    }
+  },
+  {
+    "id": "FIX-010",
+    "label": "multiple_signals_vague_actor_empty_doubt_weak_confirm",
+    "expected_preghost": true,
+    "signals": ["vague_actor", "empty_if_doubt", "weak_confirmation"],
+    "act": {
+      "who": "unknown",
+      "did": "registered",
+      "this": "task.unclear-objective.v1",
+      "when": "2026-06-18T12:00:00Z",
+      "confirmed_by": "auto",
+      "if_ok": "proceed",
+      "if_doubt": "",
+      "if_not": "retry",
+      "status": "registered"
+    }
+  },
+  {
+    "id": "FIX-011",
+    "label": "healthy_evidence_closure",
+    "expected_preghost": false,
+    "act": {
+      "who": "worker-9b2c",
+      "did": "attach_evidence",
+      "this": "run.exp-001.pre-ghost-detector.result",
+      "when": "2026-06-19T15:00:00Z",
+      "confirmed_by": "worker_result:sha256:abc123def456",
+      "if_ok": "mark_evidence_attached",
+      "if_doubt": "request_missing_artifacts",
+      "if_not": "mark_evidence_incomplete",
+      "status": "closed"
+    }
+  },
+  {
+    "id": "FIX-012",
+    "label": "vague_verb_and_status_mismatch",
+    "expected_preghost": true,
+    "signals": ["vague_verb", "status_mismatch"],
+    "act": {
+      "who": "chief_of_staff",
+      "did": "updated",
+      "this": "milestone.pre-ghost.m1",
+      "when": "2026-06-20T10:00:00Z",
+      "confirmed_by": "human_confirmation:dan.voulez",
+      "if_ok": "close_milestone",
+      "if_doubt": "ask_human",
+      "if_not": "reopen_milestone",
+      "status": "closed"
+    }
+  },
+  {
+    "id": "FIX-013",
+    "label": "healthy_route_to_devin",
+    "expected_preghost": false,
+    "act": {
+      "who": "dan.voulez",
+      "did": "route_to_devin",
+      "this": "sha256:exp-001-content-hash",
+      "when": "2026-06-21T10:05:00Z",
+      "confirmed_by": "human_confirmation:dan.voulez",
+      "if_ok": "start_devin_session",
+      "if_doubt": "ask_human",
+      "if_not": "cancel_route",
+      "status": "registered"
+    }
+  },
+  {
+    "id": "FIX-014",
+    "label": "missing_when",
+    "expected_preghost": true,
+    "signals": ["missing_field"],
+    "act": {
+      "who": "chief_of_staff",
+      "did": "registered",
+      "this": "task.incomplete-record.v1",
+      "when": "",
+      "confirmed_by": "human_confirmation:dan.voulez",
+      "if_ok": "mark_done",
+      "if_doubt": "freeze",
+      "if_not": "cancel",
+      "status": "registered"
+    }
+  },
+  {
+    "id": "FIX-015",
+    "label": "healthy_memory_register",
+    "expected_preghost": false,
+    "act": {
+      "who": "actgraph.acp",
+      "did": "heard.prompt",
+      "this": "memory.user-request.2026-06-22",
+      "when": "2026-06-22T14:00:00Z",
+      "confirmed_by": "admitted_short_term_action",
+      "if_ok": "register_in_memory",
+      "if_doubt": "create_ghost_record",
+      "if_not": "discard_and_log",
+      "status": "claimed"
+    }
+  },
+  {
+    "id": "FIX-016",
+    "label": "contradiction_admitted_but_pending",
+    "expected_preghost": true,
+    "signals": ["contradiction_shadow", "status_mismatch"],
+    "act": {
+      "who": "gate",
+      "did": "admitted",
+      "this": "review.code-audit.v1",
+      "when": "2026-06-23T09:30:00Z",
+      "confirmed_by": "human_confirmation:dan.voulez",
+      "if_ok": "mark_evidence_attached",
+      "if_doubt": "request_missing_artifacts",
+      "if_not": "mark_evidence_incomplete",
+      "status": "pending_completion"
+    }
+  }
+]

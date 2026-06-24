@@ -1,0 +1,84 @@
+{
+  "experiment_id": "exp-001",
+  "all_passed": true,
+  "total_checks": 15,
+  "passed_checks": 15,
+  "failed_checks": 0,
+  "checks": [
+    {
+      "name": "all_fixtures_processed",
+      "passed": true,
+      "detail": "Expected 16 results, got 16"
+    },
+    {
+      "name": "scores_in_valid_range",
+      "passed": true,
+      "detail": "All risk scores in [0, 1]"
+    },
+    {
+      "name": "fixture_balance",
+      "passed": true,
+      "detail": "Fixtures contain both positive and negative examples"
+    },
+    {
+      "name": "signal_match_FIX-002",
+      "passed": true,
+      "detail": "Expected ['vague_actor'], detected ['vague_actor'], overlap ['vague_actor']"
+    },
+    {
+      "name": "signal_match_FIX-003",
+      "passed": true,
+      "detail": "Expected ['vague_verb'], detected ['vague_verb'], overlap ['vague_verb']"
+    },
+    {
+      "name": "signal_match_FIX-004",
+      "passed": true,
+      "detail": "Expected ['weak_confirmation'], detected ['weak_confirmation'], overlap ['weak_confirmation']"
+    },
+    {
+      "name": "signal_match_FIX-005",
+      "passed": true,
+      "detail": "Expected ['empty_if_doubt'], detected ['empty_if_doubt'], overlap ['empty_if_doubt']"
+    },
+    {
+      "name": "signal_match_FIX-006",
+      "passed": true,
+      "detail": "Expected ['status_mismatch'], detected ['status_mismatch'], overlap ['status_mismatch']"
+    },
+    {
+      "name": "signal_match_FIX-007",
+      "passed": true,
+      "detail": "Expected ['missing_evidence'], detected ['missing_evidence'], overlap ['missing_evidence']"
+    },
+    {
+      "name": "signal_match_FIX-008",
+      "passed": true,
+      "detail": "Expected ['contradiction_shadow'], detected ['contradiction_shadow', 'status_mismatch'], overlap ['contradiction_shadow']"
+    },
+    {
+      "name": "signal_match_FIX-010",
+      "passed": true,
+      "detail": "Expected ['empty_if_doubt', 'vague_actor', 'weak_confirmation'], detected ['empty_if_doubt', 'vague_actor', 'weak_confirmation'], overlap ['empty_if_doubt', 'vague_actor', 'weak_confirmation']"
+    },
+    {
+      "name": "signal_match_FIX-012",
+      "passed": true,
+      "detail": "Expected ['status_mismatch', 'vague_verb'], detected ['status_mismatch', 'vague_verb'], overlap ['status_mismatch', 'vague_verb']"
+    },
+    {
+      "name": "signal_match_FIX-014",
+      "passed": true,
+      "detail": "Expected ['missing_field'], detected ['missing_field'], overlap ['missing_field']"
+    },
+    {
+      "name": "signal_match_FIX-016",
+      "passed": true,
+      "detail": "Expected ['contradiction_shadow', 'status_mismatch'], detected ['contradiction_shadow', 'status_mismatch'], overlap ['contradiction_shadow', 'status_mismatch']"
+    },
+    {
+      "name": "deterministic_output",
+      "passed": true,
+      "detail": "Two runs produce identical signal lists"
+    }
+  ]
+}

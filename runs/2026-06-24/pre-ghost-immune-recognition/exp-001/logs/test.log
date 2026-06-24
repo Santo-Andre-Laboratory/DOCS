@@ -1,0 +1,14 @@
+[2026-06-24T02:10:49.298847+00:00] === PRE-GHOST DETECTOR UNIT TESTS ===
+  test_empty_act_missing_field: PASS
+  test_vague_actor_detected: PASS
+  test_healthy_act_no_signals: PASS
+  test_empty_if_doubt: PASS
+  test_contradiction_shadow: PASS
+  test_weak_confirmation: PASS
+  test_zero_score_no_signals: PASS
+  test_score_bounded: PASS (score=1.0)
+  test_classify_types: PASS
+  test_status_mismatch: PASS
+
+  === RESULTS: 10 passed, 0 failed, 10 total ===
+  All tests passed: True

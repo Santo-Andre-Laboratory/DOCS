@@ -1,0 +1,32 @@
+{
+  "who": "chief_of_staff",
+  "did": "request_research_experiment",
+  "this": "experiment.exp-001.pre-ghost-detector",
+  "when": "2026-06-24T02:04:38Z",
+  "confirmed_by": "research_authorization:santo-andre.research-profile.v1;milestone:milestone.pre-ghost-immune-recognition.m1",
+  "if_ok": "submit_experiment_result_candidate",
+  "if_doubt": "freeze",
+  "if_not": "cancel_experiment",
+  "status": "registered",
+  "process": "activate.research_experiment.v1",
+  "experiment_id": "exp-001",
+  "hypothesis": "Pre-Ghost risk can be detected from vague actor, vague verb, weak confirmation, empty if_doubt, status mismatch, missing evidence, and contradiction shadow.",
+  "inputs": "fixture_acts:runs/2026-06-24/pre-ghost-immune-recognition/exp-001/input/fixture_acts.json",
+  "method": "Run deterministic simulation over fixture Acts and classify pre-ghost signals; compare against verifier and critic findings.",
+  "acceptance_criteria": {
+    "replay_hash_matches": true,
+    "invariants_passed": true,
+    "score_minimum": 0.75
+  },
+  "evidence_expected": [
+    "run.log",
+    "test.log",
+    "score.json",
+    "invariant_report.json",
+    "replay_hash.txt",
+    "report.md",
+    "candidate_acts/"
+  ],
+  "idempotency_key": "exp-001-pre-ghost-detector-2026-06-24",
+  "run_folder": "runs/2026-06-24/pre-ghost-immune-recognition/exp-001"
+}
