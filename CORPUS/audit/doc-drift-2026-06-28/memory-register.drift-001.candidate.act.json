@@ -1,0 +1,28 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin-session.doc-drift-audit",
+  "did": "register_doc_drift",
+  "this": "13_DEVIN_WEB_LAB_INTEGRATION.md references deprecated lab_log as canonical ledger",
+  "when": "2026-06-28T23:01:00Z",
+  "confirmed_by": "grep_evidence + 00_STRUCTURE.md rule 10 + migrations/2026-06-21_drop_legacy_lab_log.sql",
+  "if_ok": "update_doc_references_to_logline_acts",
+  "if_doubt": "request_human_review_of_integration_doc",
+  "if_not": "mark_as_false_positive",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "lab_process_class": "content",
+    "kind": "memory",
+    "drift_id": "DRIFT-001",
+    "affected_file": "13_DEVIN_WEB_LAB_INTEGRATION.md",
+    "affected_lines": [10, 16, 21, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357],
+    "drift_type": "stale_reference",
+    "severity": "high",
+    "description": "Document references deprecated table lab_log as canonical ledger. The canonical ledger is public.logline_acts per 00_STRUCTURE.md rule 10. Document is self-contradictory (line 64 acknowledges migration).",
+    "evidence_refs": [
+      "00_STRUCTURE.md:138",
+      "migrations/2026-06-21_drop_legacy_lab_log.sql",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:64"
+    ]
+  }
+}

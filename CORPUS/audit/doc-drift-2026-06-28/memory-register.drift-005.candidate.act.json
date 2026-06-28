@@ -1,0 +1,27 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin-session.doc-drift-audit",
+  "did": "register_doc_drift",
+  "this": "devin-session.complete.md example shows deprecated process as activatable without warning",
+  "when": "2026-06-28T23:01:00Z",
+  "confirmed_by": "devin-session.v1.md deprecation notice + PROCESS_CATALOG.md deprecated section",
+  "if_ok": "add_deprecation_notice_or_redirect_to_route_to_devin_example",
+  "if_doubt": "request_human_review_of_example_retention",
+  "if_not": "mark_as_false_positive",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "lab_process_class": "content",
+    "kind": "memory",
+    "drift_id": "DRIFT-005",
+    "affected_file": "09_processes/lab/examples/devin-session.complete.md",
+    "affected_lines": [19, 21, 53],
+    "drift_type": "example_encourages_deprecated_process",
+    "severity": "medium",
+    "description": "Example demonstrates activate.devin_session.v1 with status: activatable, implying it is safe to activate. The process contract says 'Do not activate new records against' it. Example should carry deprecation notice.",
+    "evidence_refs": [
+      "09_processes/lab/processes/devin-session.v1.md:25",
+      "09_processes/lab/PROCESS_CATALOG.md:69-71"
+    ]
+  }
+}

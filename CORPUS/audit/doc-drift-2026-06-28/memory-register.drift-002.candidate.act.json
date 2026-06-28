@@ -1,0 +1,27 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin-session.doc-drift-audit",
+  "did": "register_doc_drift",
+  "this": "03_UNIVERSAL_INBOX_V3.md references deprecated lab_log as ledger table",
+  "when": "2026-06-28T23:01:00Z",
+  "confirmed_by": "grep_evidence + 00_STRUCTURE.md rule 10",
+  "if_ok": "update_ledger_reference_to_logline_acts",
+  "if_doubt": "request_human_review_of_inbox_v3_doc",
+  "if_not": "mark_as_false_positive",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "lab_process_class": "content",
+    "kind": "memory",
+    "drift_id": "DRIFT-002",
+    "affected_file": "03_UNIVERSAL_INBOX_V3.md",
+    "affected_lines": [7, 68],
+    "drift_type": "stale_reference",
+    "severity": "medium",
+    "description": "Document references public.lab_log as the ledger. The canonical ledger is public.logline_acts. Document was written before CLI migration.",
+    "evidence_refs": [
+      "00_STRUCTURE.md:138",
+      "migrations/2026-06-21_drop_legacy_lab_log.sql"
+    ]
+  }
+}

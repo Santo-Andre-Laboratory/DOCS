@@ -1,0 +1,27 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin-session.doc-drift-audit",
+  "did": "register_doc_drift",
+  "this": "research-experiment.route-to-devin.md example uses deprecated process in route-to-devin context",
+  "when": "2026-06-28T23:01:00Z",
+  "confirmed_by": "PROCESS_CATALOG.md + route-to-devin.v1.md existence as active envelope",
+  "if_ok": "update_example_to_use_route_to_devin_v1",
+  "if_doubt": "request_human_review_of_example",
+  "if_not": "mark_as_false_positive",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "lab_process_class": "content",
+    "kind": "memory",
+    "drift_id": "DRIFT-004",
+    "affected_file": "09_processes/lab/examples/research-experiment.route-to-devin.md",
+    "affected_lines": [63, 70],
+    "drift_type": "example_cites_deprecated_process",
+    "severity": "medium",
+    "description": "Example titled 'Route to Devin' uses AUX.process: activate.devin_session.v1 (deprecated). The active replacement activate.route_to_devin.v1 already exists as class: envelope. Line 70 says 'In a future version' but that future version already exists.",
+    "evidence_refs": [
+      "09_processes/lab/PROCESS_CATALOG.md:19-21",
+      "09_processes/lab/processes/route-to-devin.v1.md"
+    ]
+  }
+}

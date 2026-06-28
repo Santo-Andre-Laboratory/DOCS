@@ -1,0 +1,87 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin-session.doc-drift-audit",
+  "did": "submit_evidence_closure",
+  "this": "doc-drift-audit-2026-06-28: 5 confirmed drift items across active documentation",
+  "when": "2026-06-28T23:01:00Z",
+  "confirmed_by": "automated_grep_scan + manual_cross_reference + process_catalog_comparison",
+  "if_ok": "schedule_doc_corrections_per_drift_register",
+  "if_doubt": "request_human_review_of_audit_findings",
+  "if_not": "discard_false_positives",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.evidence_closure.v1",
+    "lab_process_class": "evidence",
+    "kind": "evidence",
+    "audit_id": "doc-drift-audit-2026-06-28",
+    "audit_scope": "All .md files in DOCS repo excluding _archive/",
+    "audit_method": "grep scan for ActGraph-era terms, deprecated process references, and stale table names; manual cross-reference against 00_STRUCTURE.md, 12_TERMINOLOGY_TRANSITION.md, PROCESS_CATALOG.md",
+    "findings_summary": {
+      "confirmed_drift": 5,
+      "borderline": 1,
+      "acceptable_provenance": 1,
+      "ghosts": 2
+    },
+    "confirmed_items": [
+      {
+        "id": "DRIFT-001",
+        "file": "13_DEVIN_WEB_LAB_INTEGRATION.md",
+        "type": "stale_reference",
+        "summary": "References deprecated lab_log as canonical ledger (13+ lines). Self-contradictory."
+      },
+      {
+        "id": "DRIFT-002",
+        "file": "03_UNIVERSAL_INBOX_V3.md",
+        "type": "stale_reference",
+        "summary": "References public.lab_log as ledger (2 lines). Pre-migration artifact."
+      },
+      {
+        "id": "DRIFT-003",
+        "file": "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md",
+        "type": "deprecated_process_listed_active",
+        "summary": "Lists activate.devin_session.v1 as active. PROCESS_CATALOG says deprecated."
+      },
+      {
+        "id": "DRIFT-004",
+        "file": "09_processes/lab/examples/research-experiment.route-to-devin.md",
+        "type": "example_cites_deprecated_process",
+        "summary": "Route-to-Devin example uses deprecated process. Active replacement already exists."
+      },
+      {
+        "id": "DRIFT-005",
+        "file": "09_processes/lab/examples/devin-session.complete.md",
+        "type": "example_encourages_deprecated_process",
+        "summary": "Shows deprecated process as activatable without deprecation warning."
+      }
+    ],
+    "ghosts": [
+      {
+        "id": "GHOST-001",
+        "description": "CORPUS/ECOSYSTEM.md claims [built] for Bell, Clock, Gate — no evidence confirming full operational status from this audit",
+        "status": "unknown"
+      },
+      {
+        "id": "GHOST-002",
+        "description": "13_DEVIN_WEB_LAB_INTEGRATION.md section 9 proposes 12 MCP tools. HANDOFF.md shows only 5 implemented. Remaining 7 may be invented wiring.",
+        "status": "unknown"
+      }
+    ],
+    "evidence_artifacts": [
+      "CORPUS/audit/doc-drift-2026-06-28/DRIFT_REPORT.md",
+      "CORPUS/audit/doc-drift-2026-06-28/memory-register.drift-001.candidate.act.json",
+      "CORPUS/audit/doc-drift-2026-06-28/memory-register.drift-002.candidate.act.json",
+      "CORPUS/audit/doc-drift-2026-06-28/memory-register.drift-003.candidate.act.json",
+      "CORPUS/audit/doc-drift-2026-06-28/memory-register.drift-004.candidate.act.json",
+      "CORPUS/audit/doc-drift-2026-06-28/memory-register.drift-005.candidate.act.json"
+    ],
+    "recommended_actions": [
+      "Replace all lab_log references with logline_acts in 13_DEVIN_WEB_LAB_INTEGRATION.md",
+      "Replace lab_log reference in 03_UNIVERSAL_INBOX_V3.md header",
+      "Regenerate CURRENT_RUNNABLE_PROCESSES.md with route_to_devin.v1 replacing devin_session.v1",
+      "Update research-experiment.route-to-devin.md example to use activate.route_to_devin.v1",
+      "Add deprecation banner to devin-session.complete.md example",
+      "Review ECOSYSTEM.md [built] claims against actual infrastructure status",
+      "Separate proposed MCP tools (section 9) from implemented MCP tools (HANDOFF.md)"
+    ]
+  }
+}
