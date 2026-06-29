@@ -1,0 +1,72 @@
+[
+  {
+    "ghost_id": "ghost-drift-001",
+    "type": "memory-register",
+    "status": "ghost",
+    "who": "devin",
+    "did": "flagged",
+    "this": "CURRENT_RUNNABLE_PROCESSES.md lists deprecated activate.devin_session.v1 as active and omits activate.route_to_devin.v1",
+    "when": "2026-06-29T17:00:00Z",
+    "if_doubt": "regenerate snapshot from PROCESS_CATALOG.md and infrastructure checks",
+    "evidence": "CURRENT_RUNNABLE_PROCESSES.md:17 vs PROCESS_CATALOG.md:65-71",
+    "severity": "high",
+    "category": "process_snapshot_drift",
+    "resolution": "pending_human_review"
+  },
+  {
+    "ghost_id": "ghost-drift-002",
+    "type": "memory-register",
+    "status": "ghost",
+    "who": "devin",
+    "did": "flagged",
+    "this": "ECOSYSTEM.md line 102 references repo name CORPUS but repo was renamed to DOCS. Also omits PROJECTIONS and AUTOMATION repos.",
+    "when": "2026-06-29T17:00:00Z",
+    "if_doubt": "verify with repo owner whether CORPUS->DOCS rename is permanent; update ECOSYSTEM.md accordingly",
+    "evidence": "gh repo list Santo-Andre-Laboratory shows DOCS, PROJECTIONS, AUTOMATION, ATLAS — no CORPUS",
+    "severity": "medium",
+    "category": "ecosystem_tag_stale",
+    "resolution": "pending_human_review"
+  },
+  {
+    "ghost_id": "ghost-drift-003",
+    "type": "memory-register",
+    "status": "ghost",
+    "who": "devin",
+    "did": "flagged",
+    "this": "52 references to deprecated table name lab_log across 9 non-archive docs. Canonical table is now logline_acts per migration 2026-06-21.",
+    "when": "2026-06-29T17:00:00Z",
+    "if_doubt": "decide whether to bulk-rename or add historical note; 13_DEVIN_WEB_LAB_INTEGRATION.md has 19 refs and is most affected",
+    "evidence": "migrations/2026-06-21_drop_legacy_lab_log.sql confirms rename; 00_STRUCTURE.md rule 10 confirms logline_acts is current",
+    "severity": "high",
+    "category": "deprecated_table_reference",
+    "resolution": "pending_human_review"
+  },
+  {
+    "ghost_id": "ghost-drift-004",
+    "type": "memory-register",
+    "status": "ghost",
+    "who": "devin",
+    "did": "flagged",
+    "this": "16_LAB_PRODUCTION_RUNBOOK.md references lab schedule --at command and activate.projection_build.v1 process as if available, but both are planned/draft, not built.",
+    "when": "2026-06-29T17:00:00Z",
+    "if_doubt": "mark runbook schedule examples as planned/future or implement the command and process",
+    "evidence": "HANDOFF.md:54 lists 'lab schedule --at' as suggested next step; PROCESS_CATALOG.md:59 marks projection-build.v1 as Draft",
+    "severity": "medium",
+    "category": "invented_wiring",
+    "resolution": "pending_human_review"
+  },
+  {
+    "ghost_id": "ghost-drift-005",
+    "type": "memory-register",
+    "status": "ghost",
+    "who": "devin",
+    "did": "flagged",
+    "this": "EXP-001.candidate.act.json differs between 10_research/ and CORPUS/research/ mirrors. CORPUS version has extra fields (lab_process, lab_process_class, composable).",
+    "when": "2026-06-29T17:00:00Z",
+    "if_doubt": "decide which copy is authoritative and sync; 00_STRUCTURE.md rule 3 says CORPUS/research is mirror of 10_research",
+    "evidence": "diff shows CORPUS version has 3 extra lines (lab_process, lab_process_class, composable fields)",
+    "severity": "low",
+    "category": "mirror_desync",
+    "resolution": "pending_human_review"
+  }
+]
