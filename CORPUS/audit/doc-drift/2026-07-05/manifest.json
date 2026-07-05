@@ -1,0 +1,51 @@
+{
+  "program": "!lab_doc_drift_audit",
+  "run_id": "doc-drift-2026-07-05",
+  "created_at": "2026-07-05T23:00:00Z",
+  "repo": "Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "producer": "devin.session:lab_doc_drift_audit",
+  "producer_authority": "material_candidate_not_truth",
+  "required_outputs": [
+    "DRIFT_REPORT.md",
+    "candidate_acts/"
+  ],
+  "findings": {
+    "DRIFT-001": "confirmed",
+    "DRIFT-002": "confirmed",
+    "DRIFT-003": "confirmed",
+    "DRIFT-004": "confirmed_in_repo_scope",
+    "DRIFT-005": "unverified_ghost"
+  },
+  "evidence_hashes": {
+    "13_DEVIN_WEB_LAB_INTEGRATION.md": "sha256:d668dd0173c48cfe6bba2f09bdf3c688d99710b8c76cf05f8b82a484f284bfe2",
+    "01_UNIVERSAL_INBOX_V1.md": "sha256:370e2bdcdc2ef379bae3f3aa5c0da0678639c8c592f5e78a04bbaad8af732580",
+    "02_UNIVERSAL_INBOX_V2.md": "sha256:ba60ab201ae993232fc0e2c848718b4dec084aef889708a96f3bcce1734c0e2a",
+    "03_UNIVERSAL_INBOX_V3.md": "sha256:119feaec0909ea6e185fbdf7fa31d7e5325b8db1aa37f48e0e5e4dc2f606107a",
+    "04_DYNAMIC_PROJECTIONS.md": "sha256:848975b3cfc4370fc670c62150066501cab4504dad28fa5a4033ab6e875be6ba",
+    "05_ATTENTION_FIELD.md": "sha256:5e493bbf89df269207f1053fc29f50ac33352dd1697729f27bde1146e42c3dab",
+    "06_CLI_FOUNDERS_GUIDE.md": "sha256:03b21c38627d97bf02f69ff86eda76e86ff214ddd37b8c0a464bee11418497c3",
+    "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md": "sha256:fd121ccd6682bea81bbc7e83c5311e2263f18efa1db6e5ab4a3654f28b1321a0",
+    "09_processes/lab/PROCESS_CATALOG.md": "sha256:452e142cbc690a56f713faa0de23e7b7c9acdc9d6f9677ed28b546b847812b7e",
+    "09_processes/lab/processes/route-to-devin.v1.md": "sha256:cb5baa2cff501ca12d5131cc68418a5ee8e1568c08a32cc56164ca354687e160",
+    "15_LAB_CLOCK.md": "sha256:5d23b94c7d6f45799122ec02870b9a474e0b27260037c7781b1ab8471a0e0f7e",
+    "HANDOFF.md": "sha256:3b78875ff2de3c5460b8f6de77f193a10475a018379aedc4d68c18af7b27a6c9",
+    "migrations/2026-06-21_drop_legacy_lab_log.sql": "sha256:3f7439343f8492d743d3e149e325aacbbd1bd3f361e008e19410e9d840ebed3b"
+  },
+  "admission_refs": {
+    "admitted": [],
+    "rejected": [],
+    "pending": [
+      "memory-register.DRIFT-001.candidate.act.json",
+      "memory-register.DRIFT-002.candidate.act.json",
+      "memory-register.DRIFT-003.candidate.act.json",
+      "memory-register.DRIFT-004.candidate.act.json",
+      "memory-register.DRIFT-005.ghost.candidate.act.json",
+      "evidence-closure.DRIFT-001.candidate.act.json",
+      "evidence-closure.DRIFT-002.candidate.act.json",
+      "evidence-closure.DRIFT-003.candidate.act.json",
+      "evidence-closure.DRIFT-004.candidate.act.json"
+    ]
+  },
+  "notes": "Candidates only. Ledger admission requires the lab CLI (public.logline_acts) and an authenticated Lab authority. No documentation was edited by this audit."
+}

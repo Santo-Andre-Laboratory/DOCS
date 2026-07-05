@@ -1,0 +1,49 @@
+{
+  "who": "devin.session:lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "doc-audit://meu-lab/drift/DRIFT-004",
+  "when": "2026-07-05T23:00:00Z",
+  "confirmed_by": "sha256:5d23b94c7d6f45799122ec02870b9a474e0b27260037c7781b1ab8471a0e0f7e",
+  "if_ok": "mark_evidence_attached",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "candidate",
+  "intended_process": "activate.evidence_closure.v1",
+  "process_class": "evidence",
+  "kind": "evidence",
+  "process": "activate.evidence_closure.v1",
+  "subject_ref": "15_LAB_CLOCK.md",
+  "idempotency_key": "doc-drift-2026-07-05-DRIFT-004",
+  "evidence_refs": [
+    "15_LAB_CLOCK.md:216-220",
+    "15_LAB_CLOCK.md:264",
+    "HANDOFF.md:9,17,24,29,45"
+  ],
+  "artifact_hashes": {
+    "15_LAB_CLOCK.md": "sha256:5d23b94c7d6f45799122ec02870b9a474e0b27260037c7781b1ab8471a0e0f7e",
+    "HANDOFF.md": "sha256:3b78875ff2de3c5460b8f6de77f193a10475a018379aedc4d68c18af7b27a6c9"
+  },
+  "evidence": {
+    "input_record_hash": "sha256:cd5d1effcb6c20fe5f346556ca3f9818f9b2a2cd6e37a675139aa6eb1db28299",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-07-05T23:00:00Z",
+    "completed_at": "2026-07-05T23:00:00Z",
+    "observed_at": "2026-07-05T23:00:00Z",
+    "result_status": "drift_confirmed_in_repo_scope",
+    "logs_or_trace": "CORPUS/audit/doc-drift/2026-07-05/DRIFT_REPORT.md",
+    "artifact_refs": [
+      "CORPUS/audit/doc-drift/2026-07-05/DRIFT_REPORT.md",
+      "CORPUS/audit/doc-drift/2026-07-05/candidate_acts/memory-register.DRIFT-004.candidate.act.json"
+    ]
+  },
+  "result_status": "drift_confirmed_in_repo_scope",
+  "closure_scope": "Confirms DRIFT-004 within this repo's docs: 15_LAB_CLOCK.md '## Files' describes a crates/lab-clock/ crate + cli/src/commands split that contradicts the same doc's '## Current implementation status' and HANDOFF.md (single clock module in cli/src/main.rs). Scope limited: the actual CLI source tree is not in this repo, so the finding is an internal doc contradiction, not a verified filesystem check.",
+  "activation_blocked_by": [
+    "who_not_authenticated_lab_authority",
+    "evidence_store_infra_availability_unconfirmed",
+    "cli_source_tree_not_in_repo_for_ground_truth_check",
+    "human_review_required_before_admission"
+  ],
+  "do_not_fix_silently": true,
+  "notes": "Candidate evidence-closure; not admitted here. Full ground-truth verification requires the lab CLI repository."
+}
