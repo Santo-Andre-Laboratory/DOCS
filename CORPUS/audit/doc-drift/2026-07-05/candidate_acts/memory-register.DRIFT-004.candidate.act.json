@@ -1,0 +1,34 @@
+{
+  "who": "devin.session:lab_doc_drift_audit",
+  "did": "registered_doc_drift_finding",
+  "this": "doc-audit://meu-lab/drift/DRIFT-004",
+  "when": "2026-07-05T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "candidate",
+  "intended_process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "request_type": "doc-audit",
+  "when_mode": "registered_at",
+  "registered_at": "2026-07-05T23:00:00Z",
+  "drift_id": "DRIFT-004",
+  "drift_class": "invented_wiring / planned_state_stated_as_actual",
+  "confidence": "confirmed",
+  "subject_ref": "15_LAB_CLOCK.md",
+  "subject_hash": "sha256:5d23b94c7d6f45799122ec02870b9a474e0b27260037c7781b1ab8471a0e0f7e",
+  "finding": "15_LAB_CLOCK.md '## Files' section describes the implementation as a crates/lab-clock/ crate (lib.rs, time.rs, ruler.rs) plus cli/src/commands/{clock,executor}.rs, but the actual implementation - per the same doc's '## Current implementation status' and HANDOFF.md - is a single 'clock' module inside cli/src/main.rs. No crates/lab-clock/ crate or cli/src/commands/ split exists. Planned module layout is stated as the file structure without a verified-vs-planned separation.",
+  "evidence_locations": [
+    "15_LAB_CLOCK.md:216-220 (crates/lab-clock/src/{lib,time,ruler}.rs; cli/src/commands/{clock,executor}.rs)",
+    "15_LAB_CLOCK.md:264 (Implemented in the lab CLI (cli/src/main.rs))"
+  ],
+  "contradicted_by": [
+    "HANDOFF.md:9,17,24,29,45 (all new code in cli/src/main.rs; clock module, budget, executor, MCP server)"
+  ],
+  "tags": ["doc-drift", "invented-wiring", "clock", "planned-vs-verified"],
+  "do_not_fix_silently": true,
+  "next_action": "Register into ledger via lab CLI; human review. Either relabel '## Files' as planned/target layout, or align it with the actual cli/src/main.rs layout. Verification of actual layout requires the lab CLI repo, not present in this DOCS repo. See evidence-closure.DRIFT-004.",
+  "notes": "Verified only against in-repo docs (15_LAB_CLOCK.md vs HANDOFF.md). The CLI source tree is not in this repo; the contradiction is internal to the docs."
+}

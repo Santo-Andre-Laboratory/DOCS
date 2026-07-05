@@ -1,0 +1,49 @@
+{
+  "who": "devin.session:lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "doc-audit://meu-lab/drift/DRIFT-003",
+  "when": "2026-07-05T23:00:00Z",
+  "confirmed_by": "sha256:fd121ccd6682bea81bbc7e83c5311e2263f18efa1db6e5ab4a3654f28b1321a0",
+  "if_ok": "mark_evidence_attached",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "candidate",
+  "intended_process": "activate.evidence_closure.v1",
+  "process_class": "evidence",
+  "kind": "evidence",
+  "process": "activate.evidence_closure.v1",
+  "subject_ref": "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md",
+  "idempotency_key": "doc-drift-2026-07-05-DRIFT-003",
+  "evidence_refs": [
+    "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:17",
+    "09_processes/lab/PROCESS_CATALOG.md:65-71",
+    "09_processes/lab/processes/route-to-devin.v1.md:137"
+  ],
+  "artifact_hashes": {
+    "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md": "sha256:fd121ccd6682bea81bbc7e83c5311e2263f18efa1db6e5ab4a3654f28b1321a0",
+    "09_processes/lab/PROCESS_CATALOG.md": "sha256:452e142cbc690a56f713faa0de23e7b7c9acdc9d6f9677ed28b546b847812b7e",
+    "09_processes/lab/processes/route-to-devin.v1.md": "sha256:cb5baa2cff501ca12d5131cc68418a5ee8e1568c08a32cc56164ca354687e160"
+  },
+  "evidence": {
+    "input_record_hash": "sha256:6382456b020975fef3010b3215f17d441baa6e1476a8bff3d813b02b2cc23b80",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-07-05T23:00:00Z",
+    "completed_at": "2026-07-05T23:00:00Z",
+    "observed_at": "2026-07-05T23:00:00Z",
+    "result_status": "drift_confirmed",
+    "logs_or_trace": "CORPUS/audit/doc-drift/2026-07-05/DRIFT_REPORT.md",
+    "artifact_refs": [
+      "CORPUS/audit/doc-drift/2026-07-05/DRIFT_REPORT.md",
+      "CORPUS/audit/doc-drift/2026-07-05/candidate_acts/memory-register.DRIFT-003.candidate.act.json"
+    ]
+  },
+  "result_status": "drift_confirmed",
+  "closure_scope": "Confirms DRIFT-003: CURRENT_RUNNABLE_PROCESSES.md lists deprecated activate.devin_session.v1 as active/runnable and omits its replacement route_to_devin. Scope: evidence of drift only; no regeneration performed.",
+  "activation_blocked_by": [
+    "who_not_authenticated_lab_authority",
+    "evidence_store_infra_availability_unconfirmed",
+    "human_review_required_before_admission"
+  ],
+  "do_not_fix_silently": true,
+  "notes": "Candidate evidence-closure; not admitted here. Regeneration must come from the generator over PROCESS_CATALOG source, not a manual edit."
+}

@@ -1,0 +1,51 @@
+{
+  "who": "devin.session:lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "doc-audit://meu-lab/drift/DRIFT-001",
+  "when": "2026-07-05T23:00:00Z",
+  "confirmed_by": "sha256:d668dd0173c48cfe6bba2f09bdf3c688d99710b8c76cf05f8b82a484f284bfe2",
+  "if_ok": "mark_evidence_attached",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "candidate",
+  "intended_process": "activate.evidence_closure.v1",
+  "process_class": "evidence",
+  "kind": "evidence",
+  "process": "activate.evidence_closure.v1",
+  "subject_ref": "13_DEVIN_WEB_LAB_INTEGRATION.md",
+  "idempotency_key": "doc-drift-2026-07-05-DRIFT-001",
+  "evidence_refs": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:10,16,21,62,348-357,383",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:64,487",
+    "00_STRUCTURE.md:138",
+    "06_CLI_FOUNDERS_GUIDE.md:282,288-298",
+    "migrations/2026-06-21_drop_legacy_lab_log.sql"
+  ],
+  "artifact_hashes": {
+    "13_DEVIN_WEB_LAB_INTEGRATION.md": "sha256:d668dd0173c48cfe6bba2f09bdf3c688d99710b8c76cf05f8b82a484f284bfe2",
+    "06_CLI_FOUNDERS_GUIDE.md": "sha256:03b21c38627d97bf02f69ff86eda76e86ff214ddd37b8c0a464bee11418497c3",
+    "migrations/2026-06-21_drop_legacy_lab_log.sql": "sha256:3f7439343f8492d743d3e149e325aacbbd1bd3f361e008e19410e9d840ebed3b"
+  },
+  "evidence": {
+    "input_record_hash": "sha256:44124fdd212eeb5429c5e5182fc7173d437d17d20b790a674a64389e0bf268ee",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-07-05T23:00:00Z",
+    "completed_at": "2026-07-05T23:00:00Z",
+    "observed_at": "2026-07-05T23:00:00Z",
+    "result_status": "drift_confirmed",
+    "logs_or_trace": "CORPUS/audit/doc-drift/2026-07-05/DRIFT_REPORT.md",
+    "artifact_refs": [
+      "CORPUS/audit/doc-drift/2026-07-05/DRIFT_REPORT.md",
+      "CORPUS/audit/doc-drift/2026-07-05/candidate_acts/memory-register.DRIFT-001.candidate.act.json"
+    ]
+  },
+  "result_status": "drift_confirmed",
+  "closure_scope": "Confirms DRIFT-001: doc 13 references deprecated public.lab_log as the single canonical ledger, contradicting current doctrine (public.logline_acts) stated in the same doc and elsewhere. Scope: evidence of drift only; does NOT admit a doc fix and does NOT close doc 13.",
+  "activation_blocked_by": [
+    "who_not_authenticated_lab_authority (Devin is a material/candidate producer, not semantic authority)",
+    "evidence_store_infra_availability_unconfirmed",
+    "human_review_required_before_admission"
+  ],
+  "do_not_fix_silently": true,
+  "notes": "Candidate evidence-closure. Admission/activation requires the lab CLI + an authenticated Lab authority + evidence_store. Not admitted here (see CORPUS/.devin/rules/no-fake-green.md, devin-boundary.md)."
+}

@@ -1,0 +1,51 @@
+{
+  "who": "devin.session:lab_doc_drift_audit",
+  "did": "registered_doc_drift_finding",
+  "this": "doc-audit://meu-lab/drift/DRIFT-002",
+  "when": "2026-07-05T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "candidate",
+  "intended_process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "request_type": "doc-audit",
+  "when_mode": "registered_at",
+  "registered_at": "2026-07-05T23:00:00Z",
+  "drift_id": "DRIFT-002",
+  "drift_class": "stale_doc / deprecated_ledger_referenced_as_canonical",
+  "confidence": "confirmed",
+  "subject_refs": [
+    "01_UNIVERSAL_INBOX_V1.md",
+    "02_UNIVERSAL_INBOX_V2.md",
+    "03_UNIVERSAL_INBOX_V3.md",
+    "04_DYNAMIC_PROJECTIONS.md",
+    "05_ATTENTION_FIELD.md"
+  ],
+  "subject_hashes": {
+    "01_UNIVERSAL_INBOX_V1.md": "sha256:370e2bdcdc2ef379bae3f3aa5c0da0678639c8c592f5e78a04bbaad8af732580",
+    "02_UNIVERSAL_INBOX_V2.md": "sha256:ba60ab201ae993232fc0e2c848718b4dec084aef889708a96f3bcce1734c0e2a",
+    "03_UNIVERSAL_INBOX_V3.md": "sha256:119feaec0909ea6e185fbdf7fa31d7e5325b8db1aa37f48e0e5e4dc2f606107a",
+    "04_DYNAMIC_PROJECTIONS.md": "sha256:848975b3cfc4370fc670c62150066501cab4504dad28fa5a4033ab6e875be6ba",
+    "05_ATTENTION_FIELD.md": "sha256:5e493bbf89df269207f1053fc29f50ac33352dd1697729f27bde1146e42c3dab"
+  },
+  "finding": "Active (non-archived) belief-layer docs 01-05 name the deprecated table public.lab_log as the ledger / 'single source of truth' / 'fleet's spine'. The table is deprecated and pending drop; canonical memory is public.logline_acts.",
+  "evidence_locations": [
+    "01_UNIVERSAL_INBOX_V1.md:75,87,91,107,108,223 (lab_log as bus/ledger/single source of truth)",
+    "02_UNIVERSAL_INBOX_V2.md:79,109,110,112,232 (lab_log as bus/ledger)",
+    "03_UNIVERSAL_INBOX_V3.md:7,68,69,98,144,224,231 (Ledger: public.lab_log; triggers on lab_log)",
+    "04_DYNAMIC_PROJECTIONS.md:7 (Ledger: Supabase lab_log)",
+    "05_ATTENTION_FIELD.md:7 (Ledger: Supabase lab_log)"
+  ],
+  "contradicted_by": [
+    "00_STRUCTURE.md:138 (single ledger is public.logline_acts; lab_log deprecated)",
+    "06_CLI_FOUNDERS_GUIDE.md:21,282 (public.logline_acts single source; lab_log deprecated)",
+    "migrations/2026-06-21_drop_legacy_lab_log.sql (pending drop of lab_log)"
+  ],
+  "tags": ["doc-drift", "lab_log", "deprecated-ledger", "stale-doc", "belief-layer"],
+  "do_not_fix_silently": true,
+  "next_action": "Register into ledger via lab CLI; human review. Decide per doc whether to update ledger references to logline_acts or move superseded inbox docs (V1/V2) to _archive/. See evidence-closure.DRIFT-002.",
+  "notes": "Not merely a terminology transition item: lab_log is a concrete DB table being dropped, not an ActGraph-era synonym. Docs are not in _archive/ and not marked legacy."
+}

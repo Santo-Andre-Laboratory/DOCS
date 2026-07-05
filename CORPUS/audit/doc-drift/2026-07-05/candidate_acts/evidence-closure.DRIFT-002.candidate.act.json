@@ -1,0 +1,55 @@
+{
+  "who": "devin.session:lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "doc-audit://meu-lab/drift/DRIFT-002",
+  "when": "2026-07-05T23:00:00Z",
+  "confirmed_by": "sha256:119feaec0909ea6e185fbdf7fa31d7e5325b8db1aa37f48e0e5e4dc2f606107a",
+  "if_ok": "mark_evidence_attached",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "candidate",
+  "intended_process": "activate.evidence_closure.v1",
+  "process_class": "evidence",
+  "kind": "evidence",
+  "process": "activate.evidence_closure.v1",
+  "subject_ref": "01_UNIVERSAL_INBOX_V1.md,02_UNIVERSAL_INBOX_V2.md,03_UNIVERSAL_INBOX_V3.md,04_DYNAMIC_PROJECTIONS.md,05_ATTENTION_FIELD.md",
+  "idempotency_key": "doc-drift-2026-07-05-DRIFT-002",
+  "evidence_refs": [
+    "01_UNIVERSAL_INBOX_V1.md:75,87,91,107,108,223",
+    "02_UNIVERSAL_INBOX_V2.md:79,109,110,112,232",
+    "03_UNIVERSAL_INBOX_V3.md:7,68,69,98,144,224,231",
+    "04_DYNAMIC_PROJECTIONS.md:7",
+    "05_ATTENTION_FIELD.md:7",
+    "00_STRUCTURE.md:138",
+    "06_CLI_FOUNDERS_GUIDE.md:21,282"
+  ],
+  "artifact_hashes": {
+    "01_UNIVERSAL_INBOX_V1.md": "sha256:370e2bdcdc2ef379bae3f3aa5c0da0678639c8c592f5e78a04bbaad8af732580",
+    "02_UNIVERSAL_INBOX_V2.md": "sha256:ba60ab201ae993232fc0e2c848718b4dec084aef889708a96f3bcce1734c0e2a",
+    "03_UNIVERSAL_INBOX_V3.md": "sha256:119feaec0909ea6e185fbdf7fa31d7e5325b8db1aa37f48e0e5e4dc2f606107a",
+    "04_DYNAMIC_PROJECTIONS.md": "sha256:848975b3cfc4370fc670c62150066501cab4504dad28fa5a4033ab6e875be6ba",
+    "05_ATTENTION_FIELD.md": "sha256:5e493bbf89df269207f1053fc29f50ac33352dd1697729f27bde1146e42c3dab"
+  },
+  "evidence": {
+    "input_record_hash": "sha256:ed1cf5e7ff7ffcf557a13dfd3b1bf8e328a715042bc1a1d57c428044adba15c7",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-07-05T23:00:00Z",
+    "completed_at": "2026-07-05T23:00:00Z",
+    "observed_at": "2026-07-05T23:00:00Z",
+    "result_status": "drift_confirmed",
+    "logs_or_trace": "CORPUS/audit/doc-drift/2026-07-05/DRIFT_REPORT.md",
+    "artifact_refs": [
+      "CORPUS/audit/doc-drift/2026-07-05/DRIFT_REPORT.md",
+      "CORPUS/audit/doc-drift/2026-07-05/candidate_acts/memory-register.DRIFT-002.candidate.act.json"
+    ]
+  },
+  "result_status": "drift_confirmed",
+  "closure_scope": "Confirms DRIFT-002: active belief-layer docs 01-05 name deprecated public.lab_log as the ledger/source of truth. Scope: evidence of drift only; no doc fix admitted.",
+  "activation_blocked_by": [
+    "who_not_authenticated_lab_authority",
+    "evidence_store_infra_availability_unconfirmed",
+    "human_review_required_before_admission"
+  ],
+  "do_not_fix_silently": true,
+  "notes": "Candidate evidence-closure; not admitted here. Remediation choice (rewrite references vs archive superseded V1/V2) is a human decision."
+}

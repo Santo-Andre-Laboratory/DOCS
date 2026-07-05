@@ -1,0 +1,43 @@
+{
+  "who": "devin.session:lab_doc_drift_audit",
+  "did": "registered_doc_drift_finding",
+  "this": "doc-audit://meu-lab/drift/DRIFT-001",
+  "when": "2026-07-05T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "candidate",
+  "intended_process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "request_type": "doc-audit",
+  "when_mode": "registered_at",
+  "registered_at": "2026-07-05T23:00:00Z",
+  "drift_id": "DRIFT-001",
+  "drift_class": "stale_doc / deprecated_ledger_referenced_as_canonical",
+  "confidence": "confirmed",
+  "subject_ref": "13_DEVIN_WEB_LAB_INTEGRATION.md",
+  "subject_hash": "sha256:d668dd0173c48cfe6bba2f09bdf3c688d99710b8c76cf05f8b82a484f284bfe2",
+  "finding": "13_DEVIN_WEB_LAB_INTEGRATION.md presents the deprecated table public.lab_log as the single canonical ledger / source of Lab memory, contradicting current doctrine that public.logline_acts is the single ledger and lab_log is deprecated and pending drop.",
+  "evidence_locations": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:10 (single ledger ... public.lab_log ... canonical memory)",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:16 (Supabase lab_log table remains the single source of Lab memory)",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:21 (consult lab_log ... write back to lab_log)",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:62 (section title: Single Ledger - Supabase lab_log)",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:348-357 (MCP tools table sources/sinks all reference lab_log)",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:383 (architecture diagram: public.lab_log (source of memory))"
+  ],
+  "contradicted_by": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:64 (canonical memory is public.logline_acts; lab_log deprecated)",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:487 (Supabase logline_acts table is the single ledger)",
+    "00_STRUCTURE.md:138 (single ledger is public.logline_acts; lab_log deprecated and will be removed)",
+    "06_CLI_FOUNDERS_GUIDE.md:282,288-298 (single-ledger rule; lab_log deprecated decision)",
+    "12_TERMINOLOGY_TRANSITION.md (ActGraph->Lab; register->activate era)",
+    "migrations/2026-06-21_drop_legacy_lab_log.sql (pending drop of lab_log)"
+  ],
+  "tags": ["doc-drift", "lab_log", "deprecated-ledger", "stale-doc", "internal-contradiction"],
+  "do_not_fix_silently": true,
+  "next_action": "Register into ledger via lab CLI (memory-register.v1); human review; do not edit doc 13 until finding is registered. See evidence-closure.DRIFT-001.",
+  "notes": "Devin output is candidate material, not admitted truth (see CORPUS/.devin/rules/devin-boundary.md). Ledger admission requires the lab CLI, which is not present in this repo/session."
+}
