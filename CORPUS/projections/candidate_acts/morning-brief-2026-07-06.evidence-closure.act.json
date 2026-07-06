@@ -1,0 +1,31 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-360595fc16a0477ca0d36b794d4885c2",
+  "did": "attach_evidence",
+  "this": "evidence:morning-brief-git-scan-2026-07-06",
+  "when": "2026-07-06T13:01:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "mark_evidence_attached",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "session": "devin-360595fc16a0477ca0d36b794d4885c2",
+  "subject_ref": "projection:morning-brief-2026-07-06",
+  "evidence_type": "git_activity_scan",
+  "evidence_refs": [
+    "git_log_all_repos",
+    "gh_api_pulls_state_open",
+    "gh_api_pulls_state_closed",
+    "gh_api_repo_list"
+  ],
+  "artifact_hashes": [],
+  "idempotency_key": "evidence-morning-brief-git-scan-2026-07-06",
+  "query_window": "2026-07-05T13:00:00Z/2026-07-06T13:00:00Z",
+  "records_returned": 3,
+  "query_source": "github_api:Santo-Andre-Laboratory/*",
+  "ledger_available": false,
+  "ci_available": false,
+  "limitation": "logline_acts not queried; git evidence only. No CI configured in any repo."
+}

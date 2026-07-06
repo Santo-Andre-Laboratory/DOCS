@@ -1,0 +1,64 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-360595fc16a0477ca0d36b794d4885c2",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-07-06",
+  "when": "2026-07-06T13:01:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-360595fc16a0477ca0d36b794d4885c2",
+  "playbook": "lab-morning-brief",
+  "skill": "lab-read-first",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-07-06.md",
+  "observation_window": "2026-07-05T13:00:00Z/2026-07-06T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "lab CLI and Supabase MCP not available in session",
+  "git_evidence_only": true,
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "total_commits_24h": 3,
+  "open_prs": 19,
+  "merged_prs": 0,
+  "closed_unmerged_prs": 0,
+  "backlog_change_vs_prior_brief": 3,
+  "ci_configured": false,
+  "cards_surfaced": 3,
+  "cards": [
+    "pr-backlog-now-growing-triage-required",
+    "doc-drift-findings-piling-up-unmerged",
+    "ledger-and-ci-observability-gap"
+  ],
+  "movement": [
+    "automation-cadence-resumed-3-sessions-in-24h",
+    "main-branch-unchanged-since-initial-commit",
+    "pr-backlog-grew-16-to-19",
+    "zero-activity-across-projections-automation-atlas"
+  ],
+  "blockers": [
+    "19-open-prs-zero-merged",
+    "no-ledger-access-this-session",
+    "no-ci-configured-any-repo"
+  ],
+  "ghosts": [
+    "ledger-state-unknown",
+    "pr-non-merge-deferral-or-bottleneck",
+    "doc-drift-findings-compounding-unremediated"
+  ],
+  "decisions_for_dan": [
+    "triage-19-open-prs",
+    "rule-on-doc-drift-remediation",
+    "provision-ledger-ci-observability-for-briefs"
+  ]
+}
