@@ -1,0 +1,69 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-f7895c2e915b4b93b509c8f26f157056",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-07-14",
+  "when": "2026-07-14T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-f7895c2e915b4b93b509c8f26f157056",
+  "playbook": "lab-morning-brief",
+  "skill": "lab-read-first",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-07-14.md",
+  "observation_window": "2026-07-13T13:00:00Z/2026-07-14T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "no lab CLI on PATH and no Supabase read credentials in session; project-lab.mjs only emits doc-surface projections offline",
+  "git_evidence_only": true,
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "404 — corpus lives in DOCS/CORPUS/, not a standalone repo",
+  "total_commits_24h": 1,
+  "open_prs": 24,
+  "merged_prs": 0,
+  "closed_unmerged_prs": 0,
+  "backlog_change_vs_prior_brief": 1,
+  "ci_configured": false,
+  "consecutive_ledger_blind_cycles": 3,
+  "cards_surfaced": 3,
+  "cards": [
+    "pr-backlog-grew-23-to-24-triage-overdue",
+    "brief-automation-self-referential-confirm-keep-running",
+    "ledger-and-ci-observability-gap-3rd-blind-cycle"
+  ],
+  "movement": [
+    "only-window-movement-was-the-brief-writing-about-itself-pr24",
+    "pr-backlog-grew-23-to-24",
+    "about-24h-near-total-git-silence-across-all-repos",
+    "main-branch-unchanged-since-initial-commit",
+    "zero-activity-across-projections-automation-atlas",
+    "cadence-now-daily-but-self-referential"
+  ],
+  "blockers": [
+    "24-open-prs-zero-merged-zero-closed",
+    "no-ledger-access-third-consecutive-cycle",
+    "no-ci-configured-any-repo"
+  ],
+  "ghosts": [
+    "ledger-state-unknown",
+    "brief-automation-value-vs-self-reference",
+    "pr-non-merge-deferral-or-bottleneck",
+    "doc-drift-findings-compounding-unremediated"
+  ],
+  "decisions_for_dan": [
+    "triage-24-open-prs",
+    "decide-fate-of-daily-brief-loop-while-merge-channel-closed",
+    "provision-ledger-ci-observability-for-briefs"
+  ]
+}
