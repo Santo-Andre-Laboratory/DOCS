@@ -1,0 +1,74 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-0124e09711004e87b47dbfd1debb5dcb",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-07-19",
+  "when": "2026-07-19T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-0124e09711004e87b47dbfd1debb5dcb",
+  "playbook": "lab-morning-brief",
+  "skill": "lab-read-first",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-07-19.md",
+  "observation_window": "2026-07-18T13:00:00Z/2026-07-19T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "no lab CLI on PATH and no Supabase read credentials in session; project-lab.mjs only emits doc-surface projections offline",
+  "git_evidence_only": true,
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "404 — corpus lives in DOCS/CORPUS/, not a standalone repo",
+  "repo_read_access_restored": true,
+  "total_commits_24h": 0,
+  "last_activity_anywhere": "6317412 @ 2026-07-14T13:06Z (07-14 brief)",
+  "open_prs": 25,
+  "draft_prs": 1,
+  "merged_prs": 0,
+  "closed_unmerged_prs": 0,
+  "backlog_change_in_window": 0,
+  "missed_brief_cycles_since_last": 4,
+  "missed_brief_dates": ["2026-07-15", "2026-07-16", "2026-07-17", "2026-07-18"],
+  "ci_configured": false,
+  "cards_surfaced": 3,
+  "cards": [
+    "brief-cadence-broke-4-days-confirm-schedule-health",
+    "pr-backlog-steady-at-25-triage-overdue",
+    "ledger-and-ci-observability-gap"
+  ],
+  "movement": [
+    "repo-read-access-restored-first-observable-cycle-since-07-14",
+    "zero-git-movement-in-window-across-all-repos",
+    "pr-backlog-holds-at-25-unchanged-since-07-14",
+    "main-branch-unchanged-since-initial-commit",
+    "zero-activity-across-projections-automation-atlas",
+    "brief-cadence-broke-4-days-then-resumed"
+  ],
+  "blockers": [
+    "25-open-prs-zero-merged-zero-closed",
+    "brief-cadence-gap-07-15-to-07-18",
+    "no-ledger-access-this-cycle",
+    "no-ci-configured-any-repo"
+  ],
+  "ghosts": [
+    "ledger-state-unknown",
+    "why-07-15-to-07-18-briefs-did-not-land",
+    "pr-non-merge-deferral-or-bottleneck",
+    "doc-drift-findings-compounding-unremediated"
+  ],
+  "decisions_for_dan": [
+    "confirm-brief-schedule-health-and-repair-if-faulted",
+    "triage-25-open-prs",
+    "provision-ledger-ci-observability-for-briefs"
+  ]
+}
