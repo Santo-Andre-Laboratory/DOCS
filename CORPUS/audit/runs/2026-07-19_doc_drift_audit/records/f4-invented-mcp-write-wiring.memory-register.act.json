@@ -1,0 +1,46 @@
+{
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "13_DEVIN_WEB_LAB_INTEGRATION.md MCP tool table describes write/effect tools that do not exist",
+  "when": {
+    "registered_at": "2026-07-19T23:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "kind": "memory",
+    "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab-doc-audit)",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "high",
+      "confirmed"
+    ],
+    "doc_audit": {
+      "request": "doc-audit",
+      "finding_slug": "f4-invented-mcp-write-wiring",
+      "drift_type": "invented_wiring / fake_green / claim-without-evidence",
+      "severity": "high",
+      "expected": "MCP_TOOLS.md is explicitly 'a design draft, not a running specification' and lists only read/inspection tools plus register_anything as proposed. HANDOFF.md states the actual `lab mcp --read-only` server exposes 5 read tools (lab.read, lab.tail, lab.clock_now, lab.budget, lab.queue) with 'no write tools yet'.",
+      "found": "The tool table presents write/effect wiring as fact: `lab.register_anything` 'Inserts row into lab_log', `lab.submit_evidence`, `lab.schedule_target`, `lab.projection_build`, `lab.github_check` 'Inserts lab_log row + calls GitHub API', `lab.notification` 'calls notifier'.",
+      "evidence_refs": [
+        "13_DEVIN_WEB_LAB_INTEGRATION.md:347-357"
+      ],
+      "counter_evidence_refs": [
+        "09_processes/lab/MCP_TOOLS.md:3",
+        "09_processes/lab/MCP_TOOLS.md:64-68",
+        "HANDOFF.md:29-37",
+        "HANDOFF.md:50"
+      ],
+      "confirmed": true,
+      "note": "Also compounds F1: the invented tools target the deprecated `lab_log` table.",
+      "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+    }
+  },
+  "content_hash": "sha256:8a7ca6255bdbe4081fa0b599d85abb6887e6d042d3221ed8282f140e67696de7",
+  "id": "sha256:8a7ca6255bdbe4081fa0b599d85abb6887e6d042d3221ed8282f140e67696de7"
+}

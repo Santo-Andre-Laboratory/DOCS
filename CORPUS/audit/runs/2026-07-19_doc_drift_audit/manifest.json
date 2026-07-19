@@ -1,0 +1,80 @@
+{
+  "run_id": "2026-07-19_doc_drift_audit",
+  "created_at": "2026-07-19T23:00:00Z",
+  "repo": "Santo-Andre-Laboratory/DOCS",
+  "commit": "958b9ec",
+  "skill": "lab-doc-audit",
+  "playbook": "!lab-doc-audit",
+  "content_hash_method": "sha256(JCS(record without content_hash/id)); JCS = json sort_keys, separators (',',':'), utf-8",
+  "note": "Run folder = operational evidence, NOT the ledger. No record here is admitted.",
+  "findings": [
+    {
+      "finding": "f1-lab_log-canonical-ledger-drift",
+      "memory_register": {
+        "file": "records/f1-lab_log-canonical-ledger-drift.memory-register.act.json",
+        "content_hash": "sha256:65e803f871691ba4d786d64e96d9e0f7f68005a9ab683d9a0fcdf2237e925fc8"
+      },
+      "confirmed": true,
+      "severity": "high",
+      "evidence_closure": {
+        "file": "records/f1-lab_log-canonical-ledger-drift.evidence-closure.act.json",
+        "content_hash": "sha256:e33c3ab97bb55ec2121607acdd2c1b952895b932d4447a941a9eab73bd8c8fe2"
+      }
+    },
+    {
+      "finding": "f2-current-runnable-processes-deprecated-active",
+      "memory_register": {
+        "file": "records/f2-current-runnable-processes-deprecated-active.memory-register.act.json",
+        "content_hash": "sha256:329368974e5e873a37645c2250c77980344c96cb40e2591436fb5de97798e031"
+      },
+      "confirmed": true,
+      "severity": "high",
+      "evidence_closure": {
+        "file": "records/f2-current-runnable-processes-deprecated-active.evidence-closure.act.json",
+        "content_hash": "sha256:b000411127bc7f7ad267dba6363c543cdf3fe1768f2dc0a2ac96c4ca0f925ee1"
+      }
+    },
+    {
+      "finding": "f3-devin-session-frontmatter-status-active",
+      "memory_register": {
+        "file": "records/f3-devin-session-frontmatter-status-active.memory-register.act.json",
+        "content_hash": "sha256:d5a61aa8a8862f5362c7ee31f0bb0a8539919fb8923a9cf20328829292a79a0c"
+      },
+      "confirmed": true,
+      "severity": "medium",
+      "evidence_closure": {
+        "file": "records/f3-devin-session-frontmatter-status-active.evidence-closure.act.json",
+        "content_hash": "sha256:ec615d0a5dd5cef1332fd028393dc983024a4993451b1d8868f818433c531c26"
+      }
+    },
+    {
+      "finding": "f4-invented-mcp-write-wiring",
+      "memory_register": {
+        "file": "records/f4-invented-mcp-write-wiring.memory-register.act.json",
+        "content_hash": "sha256:8a7ca6255bdbe4081fa0b599d85abb6887e6d042d3221ed8282f140e67696de7"
+      },
+      "confirmed": true,
+      "severity": "high",
+      "evidence_closure": {
+        "file": "records/f4-invented-mcp-write-wiring.evidence-closure.act.json",
+        "content_hash": "sha256:43201a8920c300b4c4955673d73af17e77ca75e3fe533496fde73bb7be320fb8"
+      }
+    },
+    {
+      "finding": "f5-unverifiable-source-line-citations",
+      "memory_register": {
+        "file": "records/f5-unverifiable-source-line-citations.memory-register.act.json",
+        "content_hash": "sha256:8bb12a534c2140c53998b08154a0d91859408e96010feeb7a68fa0dd025f952a"
+      },
+      "confirmed": false,
+      "severity": "low"
+    }
+  ],
+  "counts": {
+    "findings": 5,
+    "confirmed": 4,
+    "ghost": 1,
+    "memory_register_records": 5,
+    "evidence_closure_records": 4
+  }
+}
