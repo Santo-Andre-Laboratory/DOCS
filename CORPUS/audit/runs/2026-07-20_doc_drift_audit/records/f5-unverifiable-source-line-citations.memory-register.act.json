@@ -1,0 +1,47 @@
+{
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "Source-code line citations (src/main.rs, crates/lab-clock/*) cannot be verified from this repo",
+  "when": {
+    "registered_at": "2026-07-20T17:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "create_ghost_record",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "kind": "memory",
+    "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab-doc-audit)",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "low",
+      "ghost"
+    ],
+    "doc_audit": {
+      "request": "doc-audit",
+      "finding_slug": "f5-unverifiable-source-line-citations",
+      "drift_type": "claim-without-in-repo-evidence / ghost",
+      "severity": "low",
+      "expected": "Claims of exact code locations should be verifiable, or explicitly marked as external references.",
+      "found": "Active docs cite exact code lines that do not exist in this DOCS repo (no src/ or crates/ present): e.g. `store_object, src/main.rs:255`; main.rs:1673/184-336/1656/1828/1894; crates/lab-clock/src/time.rs.",
+      "evidence_refs": [
+        "04_DYNAMIC_PROJECTIONS.md:7",
+        "03_UNIVERSAL_INBOX_V3.md:67-68",
+        "02_UNIVERSAL_INBOX_V2.md:109-113",
+        "15_LAB_CLOCK.md:216-218",
+        "15_LAB_CLOCK.md:274"
+      ],
+      "counter_evidence_refs": [
+        "(no src/ or crates/ directory exists in Santo-Andre-Laboratory/DOCS at 958b9ec)"
+      ],
+      "confirmed": false,
+      "note": "NOT confirmed drift. The `lab` CLI source is in a separate repo not available in this session, so these citations may be accurate there. Preserved as a Ghost: uncertainty, not falsehood. No evidence in this repo to confirm or refute. Do not close. Carried over from 2026-07-19; still open.",
+      "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+    }
+  },
+  "content_hash": "sha256:672b15f5aeeee3737216140f888687cec0b3f1c161d10ba59ab2a1ef97454318",
+  "id": "sha256:672b15f5aeeee3737216140f888687cec0b3f1c161d10ba59ab2a1ef97454318"
+}

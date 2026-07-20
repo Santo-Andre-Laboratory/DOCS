@@ -1,0 +1,44 @@
+{
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "devin-session.v1.md frontmatter `status: active` contradicts its Deprecated body and catalog classification",
+  "when": {
+    "registered_at": "2026-07-20T17:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "kind": "memory",
+    "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab-doc-audit)",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "medium",
+      "confirmed"
+    ],
+    "doc_audit": {
+      "request": "doc-audit",
+      "finding_slug": "f3-devin-session-frontmatter-status-active",
+      "drift_type": "internal_contradiction / metadata-vs-body",
+      "severity": "medium",
+      "expected": "A deprecated process contract should not carry `status: active` in frontmatter; PROCESS_CATALOG.md classifies it as Deprecated and its own body is titled 'Start Devin Session (Deprecated)'.",
+      "found": "Frontmatter declares `status: active` (S4) while the body (S19-25) says Deprecated / superseded.",
+      "evidence_refs": [
+        "09_processes/lab/processes/devin-session.v1.md:4",
+        "09_processes/lab/processes/devin-session.v1.md:19-25"
+      ],
+      "counter_evidence_refs": [
+        "09_processes/lab/PROCESS_CATALOG.md:65-71"
+      ],
+      "confirmed": true,
+      "note": "This drift is the likely upstream cause of F2: a snapshot generator reading frontmatter `status: active` would classify a deprecated process as runnable. Unchanged since 2026-07-19.",
+      "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+    }
+  },
+  "content_hash": "sha256:8d48d6aa33a2a38c2f64b3e489abf8698ec7bb0763189a18dde3041c0386e647",
+  "id": "sha256:8d48d6aa33a2a38c2f64b3e489abf8698ec7bb0763189a18dde3041c0386e647"
+}
