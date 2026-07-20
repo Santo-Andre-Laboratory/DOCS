@@ -1,0 +1,78 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-c077082ee3134ac4ba3d265017ecfc8e",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-07-20",
+  "when": "2026-07-20T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-c077082ee3134ac4ba3d265017ecfc8e",
+  "playbook": "lab-morning-brief",
+  "skill": "lab-read-first",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-07-20.md",
+  "observation_window": "2026-07-19T13:00:00Z/2026-07-20T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "no lab CLI on PATH and no Supabase read credentials in session",
+  "git_evidence_only": true,
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "404 — corpus lives in DOCS/CORPUS/, not a standalone repo",
+  "total_commits_24h": 3,
+  "in_window_commits": [
+    "58e6bd5 @ 2026-07-19T13:05Z morning-brief-2026-07-19 (PR #26, window-start edge)",
+    "3a3b311 @ 2026-07-19T23:06Z doc-drift-audit (PR #27)",
+    "910cc80 @ 2026-07-20T09:06Z weekly-research-synthesis (PR #28)"
+  ],
+  "commits_repo": "all in Santo-Andre-Laboratory/DOCS on devin/* branches",
+  "open_prs": 28,
+  "draft_prs": 1,
+  "merged_prs": 0,
+  "closed_unmerged_prs": 0,
+  "backlog_change_in_window": 3,
+  "backlog_prev_cycle": 25,
+  "main_branch_head": "958b9ec (initial commit, 2026-06-21) — unchanged",
+  "days_since_last_admission": "~29 (none ever)",
+  "ci_configured": false,
+  "run_folder_new_this_cycle": false,
+  "cards_surfaced": 3,
+  "cards": [
+    "movement-scheduled-automation-produced-candidates-on-cadence",
+    "blocker-candidate-pileup-zero-admissions-29-days",
+    "ghost-ledger-state-and-gate-intent-unobserved"
+  ],
+  "movement": [
+    "doc-drift-audit-27-and-weekly-synthesis-28-fired-in-window",
+    "brief-audit-synthesis-cadence-held-after-prior-4day-gap",
+    "pr-backlog-25-to-28-all-own-candidates",
+    "main-unchanged-since-initial-commit",
+    "no-in-window-activity-projections-automation-atlas"
+  ],
+  "blockers": [
+    "28-open-prs-zero-merged-zero-closed",
+    "no-ledger-access-this-cycle",
+    "no-ci-configured-any-repo"
+  ],
+  "ghosts": [
+    "ledger-state-unknown",
+    "pr-non-merge-deferral-or-stuck-gate",
+    "doc-drift-findings-compounding-unremediated",
+    "audit-and-synthesis-content-not-verified-only-that-they-fired"
+  ],
+  "decisions_for_dan": [
+    "set-gate-backlog-policy-admit-or-register-only-or-triage",
+    "provision-read-only-ledger-access",
+    "decide-whether-ci-is-in-scope-for-these-repos"
+  ]
+}
