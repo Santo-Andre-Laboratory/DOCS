@@ -1,0 +1,43 @@
+{
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "sha256:8d48d6aa33a2a38c2f64b3e489abf8698ec7bb0763189a18dde3041c0386e647",
+  "when": {
+    "observed_at": "2026-07-20T17:00:00Z",
+    "completed_at": "2026-07-20T17:00:00Z"
+  },
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.evidence_closure.v1",
+    "kind": "evidence",
+    "subject_ref": "sha256:8d48d6aa33a2a38c2f64b3e489abf8698ec7bb0763189a18dde3041c0386e647",
+    "evidence_refs": [
+      "09_processes/lab/processes/devin-session.v1.md:4",
+      "09_processes/lab/processes/devin-session.v1.md:19-25",
+      "09_processes/lab/PROCESS_CATALOG.md:65-71"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "sha256:8d48d6aa33a2a38c2f64b3e489abf8698ec7bb0763189a18dde3041c0386e647"
+    },
+    "idempotency_key": "evclose-2026-07-20-f3-devin-session-frontmatter-status-active",
+    "evidence": {
+      "input_record_hash": "sha256:8d48d6aa33a2a38c2f64b3e489abf8698ec7bb0763189a18dde3041c0386e647",
+      "process_id": "activate.evidence_closure.v1",
+      "started_at": "2026-07-20T17:00:00Z",
+      "completed_at": "2026-07-20T17:00:00Z",
+      "result_status": "confirmed_drift",
+      "logs_or_trace": "logs/audit_commands.md (ripgrep + GitHub API evidence) + README.md",
+      "artifact_refs": [
+        "records/f3-devin-session-frontmatter-status-active.memory-register.act.json"
+      ],
+      "verification_basis": "Internal to Santo-Andre-Laboratory/DOCS@958b9ec: frontmatter `status: active` contradicts the body and the catalog in the same repo."
+    },
+    "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists."
+  },
+  "content_hash": "sha256:9b6c64c5b713ce8c212a8d6470f843160e1d4c38b24a66a11beba4081793af56",
+  "id": "sha256:9b6c64c5b713ce8c212a8d6470f843160e1d4c38b24a66a11beba4081793af56"
+}
