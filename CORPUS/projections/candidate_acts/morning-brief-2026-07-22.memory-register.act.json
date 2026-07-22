@@ -1,0 +1,99 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-951b835edc4e42ffa5168924ee8fe714",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-07-22",
+  "when": "2026-07-22T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-951b835edc4e42ffa5168924ee8fe714",
+  "playbook": "lab-morning-brief",
+  "skill": "lab-read-first",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-07-22.md",
+  "observation_window": "2026-07-21T13:00:00Z/2026-07-22T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "no lab CLI on PATH and no Supabase read credentials in session; only on-disk snapshot is a month-old 06-21 backup in PROJECTIONS/ledger-backups",
+  "git_evidence_only": true,
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "404 — corpus lives in DOCS/CORPUS/, not a standalone repo",
+  "total_commits_24h": 1,
+  "in_window_commits": [
+    "0e2c535 @ 2026-07-21T13:05Z morning-brief-2026-07-21 (PR #31, window-start edge)"
+  ],
+  "commits_repo": "the single in-window commit is in Santo-Andre-Laboratory/DOCS on a devin/* branch",
+  "second_half_window_activity": "none — zero new commits/PRs 2026-07-21T13:06Z..2026-07-22T13:00Z across all 4 repos before this brief",
+  "weekly_audit_fired_in_window": false,
+  "weekly_audit_last_run": "2026-07-20T17:06Z as PR #30 (pre-window)",
+  "weekly_synthesis_fired_in_window": false,
+  "weekly_synthesis_last_run": "2026-07-20T09:07Z as PR #28 (pre-window)",
+  "open_prs": 31,
+  "draft_prs": 1,
+  "merged_prs": 0,
+  "closed_unmerged_prs": 0,
+  "backlog_change_in_window": 1,
+  "backlog_prev_cycle": 30,
+  "backlog_addition_note": "the +1 is PR #31, the prior brief's own candidate",
+  "main_branch_head": "958b9ec (initial commit, 2026-06-21) — unchanged",
+  "days_since_last_admission": "~31 (none ever)",
+  "ci_configured": false,
+  "run_folder_new_this_cycle": false,
+  "run_folder_note": "no new run folder produced in-window; no qualified worker run, audit run, or experiment run this cycle",
+  "doc_drift_findings_note": "no audit ran in-window; F1-F6 states below are carried/quoted from the 2026-07-20 audit run folder, not re-verified this cycle",
+  "doc_drift_findings": {
+    "F1_lab_log_still_canonical_ledger": "high, confirmed, carried, open",
+    "F2_current_runnable_processes_lists_deprecated_devin_session": "high, confirmed, carried, open",
+    "F3_devin_session_frontmatter_status_active": "medium, confirmed, carried, open",
+    "F4_invented_mcp_write_wiring": "high, confirmed, carried, open",
+    "F5_unverifiable_code_line_citations": "low, ghost, carried, open",
+    "F6_ecosystem_status_tag_names_dead_corpus_repo": "medium, confirmed, carried, open"
+  },
+  "cards_surfaced": 3,
+  "cards": [
+    "movement-effectively-none-only-prior-brief-in-window",
+    "blocker-recurring-decisions-never-decided-loop-not-closing",
+    "ghost-ledger-state-and-gate-intent-unobserved"
+  ],
+  "movement": [
+    "only-in-window-event-prior-morning-brief-31-at-window-start-edge",
+    "zero-new-commits-prs-all-repos-after-window-start-edge",
+    "weekly-doc-drift-audit-did-not-fire-this-window",
+    "weekly-synthesis-did-not-fire-this-window",
+    "no-new-run-folder-in-window",
+    "pr-backlog-30-to-31-addition-is-own-prior-brief-candidate",
+    "main-unchanged-since-initial-commit-~31-days",
+    "no-in-window-activity-projections-automation-atlas"
+  ],
+  "blockers": [
+    "recurring-3-decisions-surfaced-repeatedly-with-no-recorded-decision",
+    "31-open-prs-zero-merged-zero-closed",
+    "confirmed-doc-drift-f1-f4-still-unremediated",
+    "no-ledger-access-this-cycle",
+    "no-ci-configured-any-repo"
+  ],
+  "ghosts": [
+    "ledger-state-unknown-only-stale-06-21-backup-on-disk",
+    "pr-non-merge-deferral-or-stuck-gate",
+    "dan-may-have-decided-but-decision-not-recorded-where-brief-can-observe",
+    "doc-drift-statuses-quoted-not-reverified-this-cycle",
+    "f5-unverifiable-code-line-citations"
+  ],
+  "decisions_for_dan": [
+    "decide-and-record-remediation-path-for-confirmed-doc-drift-f1-f4-and-f6",
+    "set-and-record-gate-backlog-policy-admit-or-register-only-or-triage",
+    "provision-read-only-ledger-access"
+  ],
+  "decisions_note": "all three have recurred across multiple consecutive briefs with no recorded decision; re-surfaced, not new"
+}
