@@ -1,0 +1,41 @@
+{
+  "who": "devin_session_41915c91fe16448892a7c6d550a985ae",
+  "did": "observed",
+  "this": "doc-audit finding F04: 00_STRUCTURE.md inventory is stale: 309 vs 313 files, test_hello.txt present, 17_LAB_FOUNDERS_GUIDE.md and HANDOFF.md missing from the tree",
+  "when": {
+    "registered_at": "2026-07-26T23:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc-audit run doc-drift-audit/DA-001",
+    "subject_ref": "repo://Santo-Andre-Laboratory/DOCS@958b9ec",
+    "finding": {
+      "id": "F04",
+      "severity": "medium",
+      "class": "stale_doc",
+      "state": "confirmed",
+      "documents": [
+        "00_STRUCTURE.md"
+      ],
+      "claim_in_doc": "309 arquivos uteis. Sem .DS_Store. Sem lixo. Tree lists root docs up to 16.",
+      "observed": "313 tracked files; test_hello.txt present with content 'hello'; 17_LAB_FOUNDERS_GUIDE.md and HANDOFF.md absent from the tree; Belief Layer header says (00-08, 11) while listing 12-16",
+      "evidence": [
+        "git ls-files | wc -l -> 313",
+        "test_hello.txt"
+      ]
+    },
+    "tags": [
+      "doc-audit",
+      "drift",
+      "stale_doc",
+      "medium",
+      "confirmed"
+    ],
+    "notes": "Registered material only. Not admitted truth. No document was edited by this run."
+  }
+}

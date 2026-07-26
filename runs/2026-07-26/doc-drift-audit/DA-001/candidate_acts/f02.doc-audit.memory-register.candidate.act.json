@@ -1,0 +1,42 @@
+{
+  "who": "devin_session_41915c91fe16448892a7c6d550a985ae",
+  "did": "observed",
+  "this": "doc-audit finding F02: 13_DEVIN_WEB_LAB_INTEGRATION.md declares public.lab_log as the single ledger, contradicting public.logline_acts",
+  "when": {
+    "registered_at": "2026-07-26T23:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc-audit run doc-drift-audit/DA-001",
+    "subject_ref": "repo://Santo-Andre-Laboratory/DOCS@958b9ec",
+    "finding": {
+      "id": "F02",
+      "severity": "high",
+      "class": "contradiction",
+      "state": "confirmed",
+      "documents": [
+        "13_DEVIN_WEB_LAB_INTEGRATION.md"
+      ],
+      "claim_in_doc": "single ledger is public.lab_log (sections 1, 9, 10)",
+      "current_process_layer": "single ledger is public.logline_acts (00_STRUCTURE.md rule 10, 13_* section 2.5 and 14, 06_CLI_FOUNDERS_GUIDE.md)",
+      "evidence": [
+        "00_STRUCTURE.md:138",
+        "13_DEVIN_WEB_LAB_INTEGRATION.md:10",
+        "13_DEVIN_WEB_LAB_INTEGRATION.md:64"
+      ]
+    },
+    "tags": [
+      "doc-audit",
+      "drift",
+      "contradiction",
+      "high",
+      "confirmed"
+    ],
+    "notes": "Registered material only. Not admitted truth. No document was edited by this run."
+  }
+}

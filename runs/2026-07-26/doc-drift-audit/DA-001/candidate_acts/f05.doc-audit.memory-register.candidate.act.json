@@ -1,0 +1,40 @@
+{
+  "who": "devin_session_41915c91fe16448892a7c6d550a985ae",
+  "did": "observed",
+  "this": "doc-audit finding F05: 12_TERMINOLOGY_TRANSITION.md scopes current root doctrine to docs 00-11 while root doctrine spans 00-17",
+  "when": {
+    "registered_at": "2026-07-26T23:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc-audit run doc-drift-audit/DA-001",
+    "subject_ref": "repo://Santo-Andre-Laboratory/DOCS@958b9ec",
+    "finding": {
+      "id": "F05",
+      "severity": "medium",
+      "class": "stale_doc",
+      "state": "confirmed",
+      "documents": [
+        "12_TERMINOLOGY_TRANSITION.md"
+      ],
+      "claim_in_doc": "Current root doctrine lives in Root docs (00-11)",
+      "observed": "root doctrine now spans 00-17",
+      "evidence": [
+        "ls of repository root"
+      ]
+    },
+    "tags": [
+      "doc-audit",
+      "drift",
+      "stale_doc",
+      "medium",
+      "confirmed"
+    ],
+    "notes": "Registered material only. Not admitted truth. No document was edited by this run."
+  }
+}

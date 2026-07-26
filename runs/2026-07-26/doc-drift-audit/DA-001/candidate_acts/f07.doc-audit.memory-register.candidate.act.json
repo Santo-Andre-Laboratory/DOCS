@@ -1,0 +1,45 @@
+{
+  "who": "devin_session_41915c91fe16448892a7c6d550a985ae",
+  "did": "observed",
+  "this": "doc-audit finding F07: Single ledger project ipfbjwhnhgbxoynqmfxz is INACTIVE; live-ledger and drop-migration claims are unverified",
+  "when": {
+    "registered_at": "2026-07-26T23:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc-audit run doc-drift-audit/DA-001",
+    "subject_ref": "repo://Santo-Andre-Laboratory/DOCS@958b9ec",
+    "finding": {
+      "id": "F07",
+      "severity": "high",
+      "class": "claim_without_evidence",
+      "state": "ghost",
+      "documents": [
+        "00_STRUCTURE.md",
+        "06_CLI_FOUNDERS_GUIDE.md",
+        "13_DEVIN_WEB_LAB_INTEGRATION.md",
+        "17_LAB_FOUNDERS_GUIDE.md",
+        "migrations/2026-06-21_drop_legacy_lab_log.sql"
+      ],
+      "claim_in_doc": "public.logline_acts in project ipfbjwhnhgbxoynqmfxz is the live single ledger; legacy lab_log deprecated and will be removed",
+      "observed": "project ipfbjwhnhgbxoynqmfxz reports status INACTIVE; two SQL probes failed with connection timeout; table existence and migration application cannot be verified",
+      "evidence": [
+        "supabase get_project -> {\"status\":\"INACTIVE\"}",
+        "supabase execute_sql -> connection timeout (x2)"
+      ]
+    },
+    "tags": [
+      "doc-audit",
+      "drift",
+      "claim_without_evidence",
+      "high",
+      "ghost"
+    ],
+    "notes": "Registered material only. Not admitted truth. No document was edited by this run."
+  }
+}

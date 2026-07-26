@@ -1,0 +1,107 @@
+{
+  "run_id": "doc-drift-audit/DA-001",
+  "subject": "repo://Santo-Andre-Laboratory/DOCS@958b9ec",
+  "audited_at": "2026-07-26T23:00:00Z",
+  "baseline": [
+    "00_STRUCTURE.md",
+    "12_TERMINOLOGY_TRANSITION.md",
+    "09_processes/lab/PROCESS_CATALOG.md"
+  ],
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "high",
+      "class": "stale_doc",
+      "state": "confirmed",
+      "documents": ["09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md"],
+      "claim_in_doc": "activate.devin_session.v1 is runnable now",
+      "current_process_layer": "activate.devin_session.v1 is deprecated and superseded by activate.route_to_devin.v1; route_to_devin is absent from the snapshot",
+      "evidence": ["09_processes/lab/PROCESS_CATALOG.md#deprecated", "09_processes/lab/processes/route-to-devin.v1.md"]
+    },
+    {
+      "id": "F02",
+      "severity": "high",
+      "class": "contradiction",
+      "state": "confirmed",
+      "documents": ["13_DEVIN_WEB_LAB_INTEGRATION.md"],
+      "claim_in_doc": "single ledger is public.lab_log (sections 1, 9, 10)",
+      "current_process_layer": "single ledger is public.logline_acts (00_STRUCTURE.md rule 10, 13_* section 2.5 and 14, 06_CLI_FOUNDERS_GUIDE.md)",
+      "evidence": ["00_STRUCTURE.md:138", "13_DEVIN_WEB_LAB_INTEGRATION.md:10", "13_DEVIN_WEB_LAB_INTEGRATION.md:64"]
+    },
+    {
+      "id": "F03",
+      "severity": "high",
+      "class": "invented_wiring",
+      "state": "confirmed",
+      "documents": ["13_DEVIN_WEB_LAB_INTEGRATION.md", "14_LAB_ACP_AGENT_PLAN.md", "16_LAB_PRODUCTION_RUNBOOK.md", "17_LAB_FOUNDERS_GUIDE.md"],
+      "claim_in_doc": "automations trigger on repository Santo-Andre-Laboratory/Meu-Lab",
+      "observed": "GitHub API returns 404 for Santo-Andre-Laboratory/Meu-Lab; org repositories are DOCS, PROJECTIONS, AUTOMATION, ATLAS",
+      "evidence": ["gh api repos/Santo-Andre-Laboratory/Meu-Lab -> 404", "gh repo list Santo-Andre-Laboratory"]
+    },
+    {
+      "id": "F04",
+      "severity": "medium",
+      "class": "stale_doc",
+      "state": "confirmed",
+      "documents": ["00_STRUCTURE.md"],
+      "claim_in_doc": "309 arquivos uteis. Sem .DS_Store. Sem lixo. Tree lists root docs up to 16.",
+      "observed": "313 tracked files; test_hello.txt present with content 'hello'; 17_LAB_FOUNDERS_GUIDE.md and HANDOFF.md absent from the tree; Belief Layer header says (00-08, 11) while listing 12-16",
+      "evidence": ["git ls-files | wc -l -> 313", "test_hello.txt"]
+    },
+    {
+      "id": "F05",
+      "severity": "medium",
+      "class": "stale_doc",
+      "state": "confirmed",
+      "documents": ["12_TERMINOLOGY_TRANSITION.md"],
+      "claim_in_doc": "Current root doctrine lives in Root docs (00-11)",
+      "observed": "root doctrine now spans 00-17",
+      "evidence": ["ls of repository root"]
+    },
+    {
+      "id": "F06",
+      "severity": "medium",
+      "class": "claim_without_evidence",
+      "state": "partially_confirmed",
+      "documents": ["13_DEVIN_WEB_LAB_INTEGRATION.md"],
+      "claim_in_doc": "16 Lab-era playbooks, 16 knowledge notes and 5 schedules created (section 12); 19 knowledge notes exist, mostly ActGraph-era (sections 2.4 and 8)",
+      "observed": "24 knowledge notes exist: 16 Lab-era plus 8 auto-generated repo indices, so the '19 ActGraph-era notes' statement is stale; playbook, schedule and automation listings return HTTP 403 for this identity, so those completion claims are unverifiable",
+      "evidence": ["knowledge note listing", "devin_playbook_manage list -> 403", "devin_schedule_manage list -> 403", "devin_automation_manage list -> 403"]
+    },
+    {
+      "id": "F07",
+      "severity": "high",
+      "class": "claim_without_evidence",
+      "state": "ghost",
+      "documents": ["00_STRUCTURE.md", "06_CLI_FOUNDERS_GUIDE.md", "13_DEVIN_WEB_LAB_INTEGRATION.md", "17_LAB_FOUNDERS_GUIDE.md", "migrations/2026-06-21_drop_legacy_lab_log.sql"],
+      "claim_in_doc": "public.logline_acts in project ipfbjwhnhgbxoynqmfxz is the live single ledger; legacy lab_log deprecated and will be removed",
+      "observed": "project ipfbjwhnhgbxoynqmfxz reports status INACTIVE; two SQL probes failed with connection timeout; table existence and migration application cannot be verified",
+      "evidence": ["supabase get_project -> {\"status\":\"INACTIVE\"}", "supabase execute_sql -> connection timeout (x2)"]
+    },
+    {
+      "id": "F08",
+      "severity": "medium",
+      "class": "drift",
+      "state": "confirmed",
+      "documents": ["HANDOFF.md", "15_LAB_CLOCK.md"],
+      "claim_in_doc": "clock, executor, budget and MCP server implemented in cli/src/main.rs; files touched cli/src/main.rs",
+      "observed": "this repository contains no cli/ tree; 06_CLI_FOUNDERS_GUIDE.md places the CLI source at ~/cli outside the repo, so the implementation status is unverifiable from the documentation repository",
+      "evidence": ["repository listing", "06_CLI_FOUNDERS_GUIDE.md"]
+    },
+    {
+      "id": "F09",
+      "severity": "low",
+      "class": "stale_doc",
+      "state": "confirmed",
+      "documents": ["09_processes/lab/examples/devin-session.complete.md", "09_processes/lab/examples/devin-session.missing-evidence.md", "09_processes/lab/README.md"],
+      "claim_in_doc": "devin-session examples show status activatable with no deprecation banner; README file table omits MCP_TOOLS.md",
+      "current_process_layer": "activate.devin_session.v1 is deprecated: do not activate new records against it",
+      "evidence": ["09_processes/lab/PROCESS_CATALOG.md#deprecated"]
+    }
+  ],
+  "unknowns": [
+    "Devin Web playbooks, schedules and automations state (403 on platform API).",
+    "Existence of public.lab_log and application of the drop migration (ledger project paused).",
+    "Actual lab CLI implementation state (source outside this repository)."
+  ]
+}

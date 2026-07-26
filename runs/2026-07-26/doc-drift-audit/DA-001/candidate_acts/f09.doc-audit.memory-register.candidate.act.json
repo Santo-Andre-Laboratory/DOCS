@@ -1,0 +1,42 @@
+{
+  "who": "devin_session_41915c91fe16448892a7c6d550a985ae",
+  "did": "observed",
+  "this": "doc-audit finding F09: Deprecated devin-session examples carry no deprecation banner and README omits MCP_TOOLS.md",
+  "when": {
+    "registered_at": "2026-07-26T23:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc-audit run doc-drift-audit/DA-001",
+    "subject_ref": "repo://Santo-Andre-Laboratory/DOCS@958b9ec",
+    "finding": {
+      "id": "F09",
+      "severity": "low",
+      "class": "stale_doc",
+      "state": "confirmed",
+      "documents": [
+        "09_processes/lab/examples/devin-session.complete.md",
+        "09_processes/lab/examples/devin-session.missing-evidence.md",
+        "09_processes/lab/README.md"
+      ],
+      "claim_in_doc": "devin-session examples show status activatable with no deprecation banner; README file table omits MCP_TOOLS.md",
+      "current_process_layer": "activate.devin_session.v1 is deprecated: do not activate new records against it",
+      "evidence": [
+        "09_processes/lab/PROCESS_CATALOG.md#deprecated"
+      ]
+    },
+    "tags": [
+      "doc-audit",
+      "drift",
+      "stale_doc",
+      "low",
+      "confirmed"
+    ],
+    "notes": "Registered material only. Not admitted truth. No document was edited by this run."
+  }
+}

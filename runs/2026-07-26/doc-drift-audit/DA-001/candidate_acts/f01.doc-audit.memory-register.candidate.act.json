@@ -1,0 +1,41 @@
+{
+  "who": "devin_session_41915c91fe16448892a7c6d550a985ae",
+  "did": "observed",
+  "this": "doc-audit finding F01: CURRENT_RUNNABLE_PROCESSES.md lists deprecated activate.devin_session.v1 as runnable and omits activate.route_to_devin.v1",
+  "when": {
+    "registered_at": "2026-07-26T23:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc-audit run doc-drift-audit/DA-001",
+    "subject_ref": "repo://Santo-Andre-Laboratory/DOCS@958b9ec",
+    "finding": {
+      "id": "F01",
+      "severity": "high",
+      "class": "stale_doc",
+      "state": "confirmed",
+      "documents": [
+        "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md"
+      ],
+      "claim_in_doc": "activate.devin_session.v1 is runnable now",
+      "current_process_layer": "activate.devin_session.v1 is deprecated and superseded by activate.route_to_devin.v1; route_to_devin is absent from the snapshot",
+      "evidence": [
+        "09_processes/lab/PROCESS_CATALOG.md#deprecated",
+        "09_processes/lab/processes/route-to-devin.v1.md"
+      ]
+    },
+    "tags": [
+      "doc-audit",
+      "drift",
+      "stale_doc",
+      "high",
+      "confirmed"
+    ],
+    "notes": "Registered material only. Not admitted truth. No document was edited by this run."
+  }
+}
