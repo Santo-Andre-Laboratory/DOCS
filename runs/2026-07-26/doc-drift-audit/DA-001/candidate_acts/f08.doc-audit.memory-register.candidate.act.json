@@ -1,0 +1,42 @@
+{
+  "who": "devin_session_41915c91fe16448892a7c6d550a985ae",
+  "did": "observed",
+  "this": "doc-audit finding F08: HANDOFF.md documents cli/src/main.rs work that has no source in this repository",
+  "when": {
+    "registered_at": "2026-07-26T23:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc-audit run doc-drift-audit/DA-001",
+    "subject_ref": "repo://Santo-Andre-Laboratory/DOCS@958b9ec",
+    "finding": {
+      "id": "F08",
+      "severity": "medium",
+      "class": "drift",
+      "state": "confirmed",
+      "documents": [
+        "HANDOFF.md",
+        "15_LAB_CLOCK.md"
+      ],
+      "claim_in_doc": "clock, executor, budget and MCP server implemented in cli/src/main.rs; files touched cli/src/main.rs",
+      "observed": "this repository contains no cli/ tree; 06_CLI_FOUNDERS_GUIDE.md places the CLI source at ~/cli outside the repo, so the implementation status is unverifiable from the documentation repository",
+      "evidence": [
+        "repository listing",
+        "06_CLI_FOUNDERS_GUIDE.md"
+      ]
+    },
+    "tags": [
+      "doc-audit",
+      "drift",
+      "drift",
+      "medium",
+      "confirmed"
+    ],
+    "notes": "Registered material only. Not admitted truth. No document was edited by this run."
+  }
+}

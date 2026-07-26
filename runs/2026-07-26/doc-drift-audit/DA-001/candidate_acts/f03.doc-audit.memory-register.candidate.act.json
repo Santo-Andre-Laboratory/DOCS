@@ -1,0 +1,44 @@
+{
+  "who": "devin_session_41915c91fe16448892a7c6d550a985ae",
+  "did": "observed",
+  "this": "doc-audit finding F03: Docs wire automations to repository Santo-Andre-Laboratory/Meu-Lab, which does not exist",
+  "when": {
+    "registered_at": "2026-07-26T23:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc-audit run doc-drift-audit/DA-001",
+    "subject_ref": "repo://Santo-Andre-Laboratory/DOCS@958b9ec",
+    "finding": {
+      "id": "F03",
+      "severity": "high",
+      "class": "invented_wiring",
+      "state": "confirmed",
+      "documents": [
+        "13_DEVIN_WEB_LAB_INTEGRATION.md",
+        "14_LAB_ACP_AGENT_PLAN.md",
+        "16_LAB_PRODUCTION_RUNBOOK.md",
+        "17_LAB_FOUNDERS_GUIDE.md"
+      ],
+      "claim_in_doc": "automations trigger on repository Santo-Andre-Laboratory/Meu-Lab",
+      "observed": "GitHub API returns 404 for Santo-Andre-Laboratory/Meu-Lab; org repositories are DOCS, PROJECTIONS, AUTOMATION, ATLAS",
+      "evidence": [
+        "gh api repos/Santo-Andre-Laboratory/Meu-Lab -> 404",
+        "gh repo list Santo-Andre-Laboratory"
+      ]
+    },
+    "tags": [
+      "doc-audit",
+      "drift",
+      "invented_wiring",
+      "high",
+      "confirmed"
+    ],
+    "notes": "Registered material only. Not admitted truth. No document was edited by this run."
+  }
+}
