@@ -1,0 +1,111 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-1c217eff2ddb45859d353024c3586220",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-07-26",
+  "when": "2026-07-26T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-1c217eff2ddb45859d353024c3586220",
+  "playbook": "lab-morning-brief",
+  "skill": "lab-read-first",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-07-26.md",
+  "observation_window": "2026-07-25T13:00:00Z/2026-07-26T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "no lab CLI on PATH and no Supabase read credentials in session; only on-disk snapshot is the 2026-06-21 backup in PROJECTIONS/ledger-backups",
+  "git_evidence_only": true,
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "404 — corpus lives in DOCS/CORPUS/, not a standalone repo",
+  "total_commits_24h": 0,
+  "in_window_commits": [],
+  "rest_of_window_activity": "none — zero commits and zero PRs 2026-07-25T13:00Z..2026-07-26T13:00Z across all 4 repos; first window in this series containing not even a brief",
+  "last_artifact_anywhere": "df7ad7c @ 2026-07-23T13:05Z morning-brief-2026-07-23 (PR #33)",
+  "days_of_git_silence": "~3",
+  "brief_cadence_gap": [
+    "2026-07-24 morning brief absent",
+    "2026-07-25 morning brief absent"
+  ],
+  "brief_cadence_gap_note": "second observed gap in the daily brief series (first was 2026-07-15..2026-07-18); cannot distinguish schedule-not-fired vs fired-and-failed vs fired-and-recorded-nothing",
+  "weekly_audit_fired_in_window": false,
+  "weekly_audit_last_run": "2026-07-20T17:06Z as PR #30",
+  "weekly_synthesis_fired_in_window": false,
+  "weekly_synthesis_last_run": "2026-07-20T09:06Z as PR #28",
+  "weekly_jobs_possibly_overdue": "unconfirmed — both weeklies last ran ~6 days ago",
+  "open_prs": 33,
+  "merged_prs": 0,
+  "closed_unmerged_prs": 0,
+  "backlog_change_in_window": 0,
+  "backlog_prev_cycle": 33,
+  "backlog_note": "flat because nothing was produced in-window",
+  "main_branch_head": "958b9ec (initial commit, 2026-06-21) — unchanged",
+  "repo_tips": {
+    "DOCS": "958b9ec @ 2026-06-21",
+    "PROJECTIONS": "e12f6cb @ 2026-06-22",
+    "AUTOMATION": "9b16775 @ 2026-06-21",
+    "ATLAS": "d3e1e57 @ 2026-06-17"
+  },
+  "days_since_last_admission": "~35 (none ever)",
+  "ci_configured": false,
+  "run_folder_new_this_cycle": false,
+  "run_folder_note": "no new run folder in-window; no worker run, audit run, or experiment run",
+  "doc_drift_findings_note": "no audit ran in-window; F1-F6 states are carried/quoted from the 2026-07-20 audit run folder, not re-verified this cycle",
+  "doc_drift_findings": {
+    "F1_lab_log_still_canonical_ledger": "high, confirmed, carried, open",
+    "F2_current_runnable_processes_lists_deprecated_devin_session": "high, confirmed, carried, open",
+    "F3_devin_session_frontmatter_status_active": "medium, confirmed, carried, open",
+    "F4_invented_mcp_write_wiring": "high, confirmed, carried, open",
+    "F5_unverifiable_code_line_citations": "low, ghost, carried, open",
+    "F6_ecosystem_status_tag_names_dead_corpus_repo": "medium, confirmed, carried, open"
+  },
+  "cards_surfaced": 3,
+  "cards": [
+    "movement-zero-empty-window-includes-the-brief-itself",
+    "blocker-ghost-brief-cadence-gap-0724-0725-observer-gap-not-lab-gap",
+    "blocker-33-candidates-zero-admitted-35-days-decision-loop-not-closing"
+  ],
+  "movement": [
+    "zero-in-window-commits-and-prs-all-4-repos",
+    "last-artifact-anywhere-pr-33-2026-07-23",
+    "no-brief-produced-0724-or-0725",
+    "weekly-audit-and-synthesis-not-run-since-0720",
+    "no-new-run-folder-in-window",
+    "pr-backlog-flat-at-33-zero-merged-zero-closed",
+    "main-unchanged-since-initial-commit-~35-days"
+  ],
+  "blockers": [
+    "brief-automation-cadence-intermittent-0724-0725-missing",
+    "weekly-jobs-appear-overdue-since-0720-unconfirmed",
+    "33-open-prs-zero-admitted-~35-days",
+    "confirmed-doc-drift-f1-f4-f6-still-unremediated",
+    "no-ledger-read-path",
+    "no-ci-configured-any-repo"
+  ],
+  "ghosts": [
+    "ledger-state-unknown-only-stale-06-21-backup-on-disk",
+    "observer-gap-may-be-misread-as-lab-gap",
+    "schedule-fire-vs-failure-vs-empty-output-indistinguishable",
+    "pr-non-merge-deferral-or-stuck-gate",
+    "dan-may-have-decided-but-decision-not-recorded-where-brief-can-observe",
+    "doc-drift-statuses-quoted-not-reverified-this-cycle",
+    "f5-unverifiable-code-line-citations"
+  ],
+  "decisions_for_dan": [
+    "decide-whether-missing-0724-0725-briefs-and-overdue-weeklies-indicate-broken-schedule-and-make-fire-log-observable",
+    "set-and-record-gate-backlog-policy-admit-or-register-only-or-triage",
+    "provision-read-only-ledger-access"
+  ],
+  "decisions_note": "decision 1 is new this cycle; 2 and 3 are re-surfaced with no recorded decision. Doc-drift remediation remains open and is carried, deliberately not counted as a 4th decision."
+}
