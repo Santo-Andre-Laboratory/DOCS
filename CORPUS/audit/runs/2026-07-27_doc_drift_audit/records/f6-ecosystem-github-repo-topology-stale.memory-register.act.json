@@ -1,0 +1,45 @@
+{
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "ECOSYSTEM.md tags GitHub source home as `[built]` (CORPUS, ATLAS), but the org has no CORPUS repo and omits DOCS/AUTOMATION/PROJECTIONS",
+  "when": {
+    "registered_at": "2026-07-27T17:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "kind": "memory",
+    "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab-doc-audit)",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "medium",
+      "confirmed"
+    ],
+    "doc_audit": {
+      "request": "doc-audit",
+      "finding_slug": "f6-ecosystem-github-repo-topology-stale",
+      "drift_type": "stale_status_tag / repo-reality-drift / superseded_reference",
+      "severity": "medium",
+      "expected": "A `[built]` ('runs today') status tag on the GitHub source/material home should match the actual Santo-Andre-Laboratory org repositories.",
+      "found": "ECOSYSTEM.md:102 lists the source/material home as `Santo-Andre-Laboratory` (CORPUS, ATLAS) [built]. The authenticated org repo listing on 2026-07-27 returns exactly ATLAS, AUTOMATION, DOCS, PROJECTIONS; GET /repos/Santo-Andre-Laboratory/CORPUS returns HTTP 404. This DOCS repo itself is the former CORPUS corpus (it carries a top-level CORPUS/ directory holding LAB_PACK.md, ECOSYSTEM.md, the rules, skills, and playbooks). So the doc names a repo that is no longer reachable and omits three repos that exist, including the one it now lives in.",
+      "evidence_refs": [
+        "CORPUS/ECOSYSTEM.md:102"
+      ],
+      "counter_evidence_refs": [
+        "logs/audit_commands.md (authenticated GitHub org listing 2026-07-27: ATLAS, AUTOMATION, DOCS, PROJECTIONS)",
+        "logs/audit_commands.md (GET /repos/Santo-Andre-Laboratory/CORPUS => HTTP 404)",
+        "repo layout: Santo-Andre-Laboratory/DOCS@958b9ec contains CORPUS/ as a subdirectory"
+      ],
+      "confirmed": true,
+      "note": "This resolves last week's blocked-audit Ghost (GHOST-2026-07-13-01, 'CORPUS repository not accessible'): the CORPUS corpus was consolidated into Santo-Andre-Laboratory/DOCS as a CORPUS/ subdirectory, which is why the standalone repo 404s. Residual unknown: whether CORPUS was deleted, renamed (redirect) into DOCS, or made inaccessible to this token — the token IS an org member and sees the three private peers, so absence is meaningful but not a formal deletion receipt. ECOSYSTEM.md self-labels 'Material, not authority — a map', so this is a map/status drift, not a canon violation. Register-only; do not edit the doc silently.",
+      "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+    }
+  },
+  "content_hash": "sha256:d22cab4a04859703b212339b105df6fd08a084592c6238086f985010936f7668",
+  "id": "sha256:d22cab4a04859703b212339b105df6fd08a084592c6238086f985010936f7668"
+}
