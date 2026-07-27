@@ -1,0 +1,54 @@
+{
+  "who": "devin:ee8db87b3b5d48a78e387e261f4c9735",
+  "did": "projected",
+  "this": "santo-andre.weekly-research-synthesis.2026-07-27",
+  "when": "2026-07-27T09:01:00Z",
+  "confirmed_by": "repo:Santo-Andre-Laboratory/DOCS@958b9ec;files:10_research/01_RESEARCH_PROFILE.act.json,10_research/02_RESEARCH_MILESTONES.act.json,10_research/03_SHORT_TERM_ACTIONS.act.json,10_research/fronts/*;ledger:public.logline_acts@ipfbjwhnhgbxoynqmfxz=UNREADABLE",
+  "if_ok": "may be rebuilt and compared once the ledger window is readable",
+  "if_doubt": "treat the 7-day ledger window as unknown, not empty; keep ghost.ledger-window-unreadable open",
+  "if_not": "discard as a projection built on an unreadable source",
+  "status": "candidate",
+  "projection": {
+    "kind": "weekly_research_synthesis",
+    "version": "0.1.0",
+    "window": {
+      "from": "2026-07-20T00:00:00Z",
+      "to": "2026-07-27T00:00:00Z"
+    },
+    "document": "10_research/Synthesis.md",
+    "sources": {
+      "ledger": {
+        "table": "public.logline_acts",
+        "project": "ipfbjwhnhgbxoynqmfxz",
+        "result": "no evidence",
+        "reason": "project status INACTIVE; query returned connection timeout on two attempts"
+      },
+      "repo_commits_in_window": 0
+    },
+    "fronts_total": 10,
+    "milestones_met": 0,
+    "fronts_with_experiment_card": [
+      "pre-ghost-immune-recognition"
+    ],
+    "blockers": [
+      "ledger unreachable (supabase project paused)",
+      "research profile has no admitted-Act hash",
+      "no run folders exist",
+      "priority-A actions ST02, ST03 unstarted"
+    ],
+    "ghosts": [
+      "ghost.ledger-window-unreadable.2026-07-27",
+      "ghost.profile-admission-hash-missing",
+      "ghost.exp-001-readiness-unverified",
+      "ghost.repo-ledger-divergence",
+      "ghost.silent-week"
+    ],
+    "claim_ladder": "observed",
+    "authority": "none; projection is not authority and has not been registered in logline_acts"
+  },
+  "research": {
+    "profile_ref": "santo-andre.research-profile.v1",
+    "milestone_ref": "santo-andre.research-milestones.v1",
+    "short_term_action_ref": "santo-andre.short-term-actions.v1"
+  }
+}
