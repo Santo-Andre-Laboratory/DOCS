@@ -1,0 +1,45 @@
+{
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "sha256:6cbaebcdd905e0e37120ea8e79487906a2d33060319d1b71f851aeb3b45dcefc",
+  "when": {
+    "observed_at": "2026-07-27T17:00:00Z",
+    "completed_at": "2026-07-27T17:00:00Z"
+  },
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.evidence_closure.v1",
+    "kind": "evidence",
+    "subject_ref": "sha256:6cbaebcdd905e0e37120ea8e79487906a2d33060319d1b71f851aeb3b45dcefc",
+    "evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:347-357",
+      "09_processes/lab/MCP_TOOLS.md:3",
+      "09_processes/lab/MCP_TOOLS.md:64-68",
+      "HANDOFF.md:29-37",
+      "HANDOFF.md:50"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "sha256:6cbaebcdd905e0e37120ea8e79487906a2d33060319d1b71f851aeb3b45dcefc"
+    },
+    "idempotency_key": "evclose-2026-07-27-f4-invented-mcp-write-wiring",
+    "evidence": {
+      "input_record_hash": "sha256:6cbaebcdd905e0e37120ea8e79487906a2d33060319d1b71f851aeb3b45dcefc",
+      "process_id": "activate.evidence_closure.v1",
+      "started_at": "2026-07-27T17:00:00Z",
+      "completed_at": "2026-07-27T17:00:00Z",
+      "result_status": "confirmed_drift",
+      "logs_or_trace": "logs/audit_commands.md (ripgrep + GitHub API evidence) + README.md",
+      "artifact_refs": [
+        "records/f4-invented-mcp-write-wiring.memory-register.act.json"
+      ],
+      "verification_basis": "Internal to Santo-Andre-Laboratory/DOCS@958b9ec: the tool table asserts write wiring that the cited design-draft and HANDOFF disclaimers in the same repo contradict."
+    },
+    "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists."
+  },
+  "content_hash": "sha256:435b5b7c1a741b5711ed94927659583f13aee0669ff0eb0937c22669088c36ef",
+  "id": "sha256:435b5b7c1a741b5711ed94927659583f13aee0669ff0eb0937c22669088c36ef"
+}
