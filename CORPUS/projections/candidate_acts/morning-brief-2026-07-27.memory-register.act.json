@@ -1,0 +1,132 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-2cad92c4aef641e69c5ddec95942fce0",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-07-27",
+  "when": "2026-07-27T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-2cad92c4aef641e69c5ddec95942fce0",
+  "playbook": "lab-morning-brief",
+  "skill": "lab-read-first",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-07-27.md",
+  "observation_window": "2026-07-26T13:00:00Z/2026-07-27T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "no lab CLI on PATH and no Supabase read credentials in session; additionally DA-001 (F07) and the 2026-07-27 weekly synthesis both report the ledger project ipfbjwhnhgbxoynqmfxz as INACTIVE (paused) with SQL connection timeouts",
+  "ledger_project_status_reported": "INACTIVE (quoted from DA-001 F07 and synthesis 2026-07-27; not re-verified this cycle)",
+  "git_evidence_only": true,
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "404 — corpus lives in DOCS/CORPUS/, not a standalone repo",
+  "total_commits_24h": 3,
+  "in_window_commits": [
+    "f1078dd @ 2026-07-26T13:03:26Z morning brief projection 2026-07-26 (PR #34)",
+    "0bf0bcf @ 2026-07-26T23:06:25Z register doc drift audit DA-001 (PR #35)",
+    "38510d7 @ 2026-07-27T09:04:29Z weekly research synthesis 2026-07-27 (PR #36)"
+  ],
+  "movement_resumed_after": "~3 days of git silence (last prior artifact df7ad7c / PR #33 @ 2026-07-23T13:05Z)",
+  "brief_cadence": "held this cycle (07-26 and 07-27 produced); 07-24 and 07-25 remain absent",
+  "weekly_audit_fired_in_window": true,
+  "weekly_audit_run": "runs/2026-07-26/doc-drift-audit/DA-001 @ 2026-07-26T23:06Z (PR #35)",
+  "weekly_synthesis_fired_in_window": true,
+  "weekly_synthesis_run": "10_research/Synthesis.md @ 2026-07-27T09:04Z (PR #36)",
+  "open_prs": 36,
+  "merged_prs": 0,
+  "closed_unmerged_prs": 0,
+  "backlog_prev_cycle": 33,
+  "backlog_change_in_window": 3,
+  "main_branch_head": "958b9ec (initial commit, 2026-06-21) — unchanged",
+  "repo_tips": {
+    "DOCS": "958b9ec @ 2026-06-21",
+    "PROJECTIONS": "e12f6cb @ 2026-06-22",
+    "AUTOMATION": "9b16775 @ 2026-06-21",
+    "ATLAS": "d3e1e57 @ 2026-06-17"
+  },
+  "days_since_last_admission": "~36 (none ever)",
+  "ci_configured": false,
+  "run_folder_new_this_cycle": true,
+  "run_folder_path": "runs/2026-07-26/doc-drift-audit/DA-001",
+  "run_folder_contents": "README.md, output/findings.json, candidate_acts/ (9 doc-audit memory-register + 1 evidence-closure)",
+  "run_folder_standard_gaps": [
+    "experiment_card.act.json absent",
+    "agent_assignment.act.json absent",
+    "sandbox_provision.act.json absent",
+    "input/ absent",
+    "logs/ absent",
+    "trace/trace.logline.jsonl absent",
+    "artifacts/ absent",
+    "admission/ absent"
+  ],
+  "run_folder_verification_note": "artifact existence checked via git show; hashes, idempotency and evidence obligations were NOT re-verified this cycle",
+  "doc_drift_findings_note": "DA-001 supersedes the 2026-07-20 F1-F6 set with a re-derived F01-F09 set; both remain unadmitted and are mutually inconsistent in numbering",
+  "doc_drift_findings": {
+    "F01_current_runnable_processes_lists_deprecated_devin_session": "high, confirmed, open",
+    "F02_lab_log_vs_logline_acts_contradiction_in_13_devin_web": "high, confirmed, open",
+    "F03_automations_wired_to_nonexistent_Meu-Lab_repo": "high, confirmed, open",
+    "F04_00_structure_inventory_stale_309_vs_313_files": "medium, confirmed, open",
+    "F05_terminology_transition_scopes_root_docs_00_11_not_00_17": "medium, confirmed, open",
+    "F06_playbook_schedule_rebuild_marked_done_unverifiable_403": "medium, partially confirmed, open",
+    "F07_ledger_project_inactive_live_ledger_claims_unverifiable": "high, ghost, open",
+    "F08_handoff_cites_cli_src_main_rs_absent_from_repo": "medium, confirmed, open",
+    "F09_deprecated_devin_session_examples_show_activatable": "low, confirmed, open"
+  },
+  "weekly_synthesis_summary": {
+    "milestones_met_by_repo_evidence": "0 of 10",
+    "fronts_with_material_beyond_seed": [
+      "pre-ghost-immune-recognition (EXP-001)",
+      "human-ai-relay-as-actstream (card-lens.v0)"
+    ],
+    "ledger_section": "no evidence — unreadable, not empty"
+  },
+  "cards_surfaced": 3,
+  "cards": [
+    "movement-production-restarted-all-three-loops-fired-first-run-folder-lands",
+    "blocker-diagnosed-ledger-project-paused-so-no-loop-can-close",
+    "ghost-production-accelerates-while-admission-stays-zero-backlog-self-contradicting"
+  ],
+  "movement": [
+    "three-in-window-commits-and-prs-34-35-36-all-docs",
+    "first-run-folder-in-repo-da-001-doc-drift-audit",
+    "weekly-synthesis-0720-0727-produced-0-of-10-milestones-met",
+    "doc-drift-set-refreshed-f01-f09-replacing-carried-f1-f6",
+    "brief-cadence-held-0726-and-0727",
+    "pr-backlog-33-to-36-zero-merged-zero-closed",
+    "main-unchanged-since-initial-commit-~36-days"
+  ],
+  "blockers": [
+    "ledger-supabase-project-inactive-paused-no-registration-or-admission-possible",
+    "36-open-prs-zero-admitted-~36-days",
+    "f01-f09-doc-drift-unremediated-including-5-high",
+    "da-001-run-folder-partial-against-run-folder-standard",
+    "research-profile-not-admitted-holds-all-milestones-transitively",
+    "no-ledger-read-path-in-session-and-no-ci-in-any-repo"
+  ],
+  "ghosts": [
+    "ledger-window-unreadable-2026-07-27-state-unknown-not-empty",
+    "two-incompatible-doc-drift-finding-sets-in-the-unadmitted-backlog",
+    "00-structure-is-itself-drifted-f04-yet-is-a-baseline-input-to-this-brief",
+    "lab-log-existence-and-drop-migration-state-unverifiable",
+    "devin-playbook-schedule-wiring-unverifiable-403",
+    "absent-ci-is-not-passing-ci-and-partial-run-folder-is-not-a-verified-run",
+    "dan-may-have-decided-gate-policy-but-decision-recorded-nowhere-observable",
+    "cause-of-the-0724-0725-silence-remains-unobserved"
+  ],
+  "decisions_for_dan": [
+    "resume-or-formally-retire-the-ledger-supabase-project-ipfbjwhnhgbxoynqmfxz",
+    "set-and-record-gate-backlog-policy-for-36-open-prs",
+    "rule-on-da-001-high-severity-findings-f01-f02-f03-before-doc-repair"
+  ],
+  "decisions_note": "decision 1 is a sharpened version of the recurring ledger-access ask, now with an observed root cause (project paused). Decision 2 recurs unactioned. Decision 3 is new this cycle and is DA-001's own blocked next action."
+}
