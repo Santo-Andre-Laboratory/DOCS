@@ -1,0 +1,137 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-26e62e8a35054fe1b94a46e779e578e7",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-07-29",
+  "when": "2026-07-29T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-26e62e8a35054fe1b94a46e779e578e7",
+  "playbook": "lab-morning-brief",
+  "skill": "lab-read-first",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-07-29.md",
+  "observation_window": "2026-07-28T13:00:00Z/2026-07-29T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "no lab CLI on PATH and no Supabase/ledger read credentials in session",
+  "ledger_project_status_reported": "INACTIVE/paused (carried from DA-001 F07 and synthesis 2026-07-27; NOT re-verified for the 3rd consecutive cycle)",
+  "git_evidence_only": false,
+  "evidence_surfaces": [
+    "git",
+    "github_api",
+    "devin_automation_manage"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "clone of standalone Santo-Andre-Laboratory/CORPUS failed (not found); corpus lives in DOCS/CORPUS/ — reconfirmed this session",
+  "lab_bootstrap_repo_status": "clone of Santo-Andre-Laboratory/lab-bootstrap failed (not found); org lists exactly ATLAS, AUTOMATION, DOCS, PROJECTIONS",
+  "total_commits_24h": 1,
+  "in_window_commits": [
+    "decc1fc @ 2026-07-28T13:05:05Z morning brief projection 2026-07-28 (PR #39), 3 files, +354/-0"
+  ],
+  "brief_cadence": "held this cycle (07-28 and 07-29 produced)",
+  "weekly_audit_fired_in_window": false,
+  "weekly_audit_last_invocation": "2026-07-27T17:00:17Z (succeeded) — automation auto-ea47f2ec2cbe4c83aa4c2253956ac634, rrule FREQ=WEEKLY;BYDAY=MO;BYHOUR=17, cap 1 per 604800s",
+  "weekly_synthesis_fired_in_window": false,
+  "open_prs": 39,
+  "merged_prs": 0,
+  "closed_unmerged_prs": 0,
+  "backlog_prev_cycle": 38,
+  "backlog_change_in_window": 1,
+  "pr_reviews_all_time": "0 reviews on DOCS PRs #1 through #39 (gh api pulls/N/reviews, N=1..39)",
+  "pr_39_state": "mergeable_state clean, +354/-0 across 3 files, 1 comment (Devin bot boilerplate), 0 review comments",
+  "main_branch_head": "958b9ec (initial commit, 2026-06-21) — unchanged",
+  "repo_tips": {
+    "DOCS": "958b9ec @ 2026-06-21",
+    "PROJECTIONS": "e12f6cb @ 2026-06-22",
+    "AUTOMATION": "9b16775 @ 2026-06-21",
+    "ATLAS": "d3e1e57 @ 2026-06-17"
+  },
+  "days_since_last_admission": "~38 (none ever)",
+  "commit_authorship_all_time": "25 Devin AI, 8 unknown, 6 Devin, 1 danvoulez",
+  "ci_configured": false,
+  "ci_status_observed": "commit status for decc1fc = pending with 0 statuses; no .github/workflows in any repo",
+  "run_folder_new_this_cycle": false,
+  "run_folder_inventory_all_branches": [
+    "CORPUS/audit/runs/2026-07-19_doc_drift_audit",
+    "CORPUS/audit/runs/2026-07-20_doc_drift_audit",
+    "CORPUS/audit/runs/2026-07-27_doc_drift_audit",
+    "runs/2026-06-22/pre-ghost-immune-recognition/EXP-001",
+    "runs/2026-06-23/pre-ghost-immune-recognition/EXP-001",
+    "runs/2026-06-24/pre-ghost-immune-recognition/exp-001",
+    "runs/2026-07-26/doc-drift-audit/DA-001"
+  ],
+  "da_001_reverification": {
+    "path": "runs/2026-07-26/doc-drift-audit/DA-001 (branch devin/1785107182-doc-drift-audit-da-001)",
+    "files": 12,
+    "files_carrying_hashes": 0,
+    "hash_fields_searched": [
+      "content_hash",
+      "tuple_hash",
+      "json_canonicalization"
+    ],
+    "candidate_acts": "9 memory-register + 1 evidence-closure",
+    "findings": "9 (F01-F09): 4 high, 4 medium, 1 low; F07 state=ghost, F06 partially_confirmed",
+    "declared_unknowns": 3,
+    "absent_vs_standard": [
+      "manifest.json",
+      "logs/",
+      "trace/trace.logline.jsonl",
+      "artifacts/",
+      "admission/",
+      "experiment_card",
+      "agent_assignment",
+      "sandbox_provision",
+      "scorecard",
+      "verifier_output",
+      "critic_output"
+    ],
+    "conclusion": "conforms on folder convention (standard path + candidate_acts/ + output/findings.json) but carries no hashes, so its Acts are unverifiable and not ledger-shaped per Lab Doctrine"
+  },
+  "automation_inventory": {
+    "count_enabled": 6,
+    "all_created_by": "danvoulez",
+    "mcp_servers_attached": "none on any of the 6",
+    "mis_targeted_at_nonexistent_repo": [
+      "auto-c702967bb2f84525b5bbd008c05ef4bc CORPUS - PR Opened -> Verification (github:pull_request, repository.full_name == Santo-Andre-Laboratory/CORPUS; last invocation 2026-06-16T04:10:08Z, the day it was created)",
+      "auto-81f4d9313f634a21a07678a78ff8fbc8 CORPUS - CI Failure Investigation (github:check_run, same filter; no invocation recorded)",
+      "auto-cb85040954fa496f8e2d15e752c15601 CORPUS - Release Tag -> Evidence Bundle (github:push refs/tags/, same filter; no invocation recorded)",
+      "auto-8b82c1aa14ad46738db75766eb47eb85 Santo Andre - Lab Pulse (every 6h) (prompt clones nonexistent lab-bootstrap; last invocation 2026-07-29T12:00:33Z succeeded; cap 4/day, <=5 ACU)"
+    ],
+    "correctly_firing": [
+      "auto-0ab89ae8e202422aa600b9b66d0a222b CORPUS - Morning Brief (daily 13:00Z), last invocation 2026-07-29T13:00:50Z succeeded, cap 1/day <=10 ACU",
+      "auto-ea47f2ec2cbe4c83aa4c2253956ac634 CORPUS - Weekly Doc Drift Audit (Mon 17:00Z), last invocation 2026-07-27T17:00:17Z succeeded, cap 1/week <=15 ACU"
+    ]
+  },
+  "cards": [
+    "Card 1 - Blocker: 3 GitHub-triggered automations filter on the nonexistent repo Santo-Andre-Laboratory/CORPUS and Lab Pulse clones the nonexistent lab-bootstrap; PR verification has not fired since 2026-06-16 and all 39 DOCS PRs carry 0 reviews",
+    "Card 2 - Risk/fake green: Lab Pulse reports platform 'succeeded' up to 4x/day with zero registered artifact in any repo; unobservable further because org.sessions.view is 403",
+    "Card 3 - Ghost/decision: the two audit lineages are complementary, not redundant - DA-001 has the standard layout but no hashes; the 07-27 run has hashes and a manifest but a nonstandard layout; DA-001's origin remains a Ghost since the weekly automation fired exactly once (07-27)"
+  ],
+  "decisions_for_dan": [
+    "Repoint or disable the 4 mis-targeted automations (3x repository.full_name CORPUS -> DOCS; fix or pause Lab Pulse); cheapest act with the largest effect, and note none of the 6 has MCP servers attached",
+    "Resume or formally retire ledger project ipfbjwhnhgbxoynqmfxz and give sessions a read path; granting org.sessions.view would also close the DA-001-origin and Lab-Pulse ghosts",
+    "Set a Gate/backlog policy for the 39 open PRs and merge the two audit conventions into one (standard path + candidate_acts/ from DA-001 plus manifest.json with per-record hashes and deterministic generator from the 07-27 run)"
+  ],
+  "ghosts": [
+    "ghost.da-001-origin.2026-07-26 - the weekly automation fired once (07-27T17:00:17Z, cap 1/week), so DA-001 (07-26T23:00Z) came from another surface; which one is unknown (session search 403)",
+    "ghost.lab-pulse-invisible-work.2026-06-to-07 - ~28 'succeeded' invocations/week with no observable artifact; useful work vs silent failure vs no-op is unknown",
+    "ghost.ledger-window-unreadable.2026-07-29 - in-window Act movement unknown, not zero",
+    "DA-001 F07 (high) and its 3 declared unknowns still stand"
+  ],
+  "external_consequences_created": "none",
+  "admission_claimed": false,
+  "no_docs_edited": true,
+  "AUX_notes": "Projection candidate produced under playbook lab-morning-brief with skill lab-read-first. Automation configuration and last-invocation times are platform metadata, not Lab admission; 'succeeded' means a session ran, not that the Lab is healthy. Only the LAST invocation per automation is exposed, so earlier in-window fires are inferred from the recurrence rule rather than observed. Nothing here is admitted truth."
+}
