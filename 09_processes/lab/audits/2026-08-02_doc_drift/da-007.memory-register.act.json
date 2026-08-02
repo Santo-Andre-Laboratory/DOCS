@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin:b94fab30ac44474d9fafabec80b96faa",
+  "did": "registered_doc_audit_finding",
+  "this": "HANDOFF.md asserts test success and delivered capabilities with no attached evidence",
+  "when": "2026-08-02T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "audit_id": "doc-drift-2026-08-02",
+  "finding_id": "DA-007",
+  "drift_class": "claim_without_evidence",
+  "severity": "medium",
+  "observed": "HANDOFF.md:37 states 'Tested: initialize, tools/list, lab.clock_now all respond correctly' and the document asserts clock, executor, budget and MCP server delivery. No run folder, log, trace, artifact hash or evidence-closure record is cited anywhere in the repo for these claims.",
+  "expected_by_current_doctrine": "no-fake-green: never claim success without evidence; verified state must be separated from planned state, and missing evidence must produce a Ghost candidate or an explicit 'no evidence'.",
+  "verification_method": "repo-wide search for evidence artifacts or evidence-closure records referencing the HANDOFF claims; none found",
+  "subject_refs": [
+    "HANDOFF.md"
+  ],
+  "artifact_hashes": [
+    {
+      "path": "HANDOFF.md",
+      "sha256": "3b78875ff2de3c5460b8f6de77f193a10475a018379aedc4d68c18af7b27a6c9"
+    }
+  ],
+  "repo": "github.com/Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "source": "devin_session_doc_drift_audit",
+  "registered_at": "2026-08-02T23:00:00Z",
+  "session": "https://app.devin.ai/sessions/b94fab30ac44474d9fafabec80b96faa",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "claim_without_evidence"
+  ],
+  "notes": "Registered only. No documentation was modified by this audit.",
+  "hashes": {
+    "tuple_hash": "3fea78590ffafc67630d981f674ebdd65d24c407329d47536b95f9894eae1aa5",
+    "content_hash": "073e8c597de998b8441ef5b1652d79effabe8c45478c623c842f7c6e11f39a9c",
+    "algorithm": "sha256"
+  },
+  "id": "073e8c597de998b8441ef5b1652d79effabe8c45478c623c842f7c6e11f39a9c"
+}

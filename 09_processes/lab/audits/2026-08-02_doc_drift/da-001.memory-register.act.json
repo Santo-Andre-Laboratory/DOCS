@@ -1,0 +1,53 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin:b94fab30ac44474d9fafabec80b96faa",
+  "did": "registered_doc_audit_finding",
+  "this": "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md lists deprecated activate.devin_session.v1 as Runnable Now and omits active activate.route_to_devin.v1",
+  "when": "2026-08-02T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "audit_id": "doc-drift-2026-08-02",
+  "finding_id": "DA-001",
+  "drift_class": "removed_or_deprecated_process_referenced_as_active",
+  "severity": "high",
+  "observed": "Snapshot table 'Runnable Now' contains `activate.devin_session.v1` (Start Devin Session, status active). `activate.route_to_devin.v1` appears nowhere in the file. Snapshot header claims 'Generated at 2026-06-21T17:00:00Z' and 'Runtime: local / lab-8gb / devin / github'; no generator script exists in the repo.",
+  "expected_by_current_doctrine": "PROCESS_CATALOG.md lists activate.devin_session.v1 under Deprecated ('Do not activate new records against these') and activate.route_to_devin.v1 under Active. 12_TERMINOLOGY_TRANSITION.md maps 'Devin Session' -> 'route-to-devin'.",
+  "verification_method": "in-repo textual comparison of snapshot vs catalog at commit 958b9ec",
+  "subject_refs": [
+    "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md",
+    "09_processes/lab/PROCESS_CATALOG.md"
+  ],
+  "artifact_hashes": [
+    {
+      "path": "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md",
+      "sha256": "fd121ccd6682bea81bbc7e83c5311e2263f18efa1db6e5ab4a3654f28b1321a0"
+    },
+    {
+      "path": "09_processes/lab/PROCESS_CATALOG.md",
+      "sha256": "452e142cbc690a56f713faa0de23e7b7c9acdc9d6f9677ed28b546b847812b7e"
+    }
+  ],
+  "repo": "github.com/Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "source": "devin_session_doc_drift_audit",
+  "registered_at": "2026-08-02T23:00:00Z",
+  "session": "https://app.devin.ai/sessions/b94fab30ac44474d9fafabec80b96faa",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "removed_or_deprecated_process_referenced_as_active"
+  ],
+  "notes": "Registered only. No documentation was modified by this audit.",
+  "hashes": {
+    "tuple_hash": "c17521c984eaf1e1a637816b9996d11753551608b8febd6e76e7b5c2bc31c3a7",
+    "content_hash": "eb57ae6a49817ae73c2d6e6081dfbe2f18d258e7d79fc50f5235621b28f0960e",
+    "algorithm": "sha256"
+  },
+  "id": "eb57ae6a49817ae73c2d6e6081dfbe2f18d258e7d79fc50f5235621b28f0960e"
+}

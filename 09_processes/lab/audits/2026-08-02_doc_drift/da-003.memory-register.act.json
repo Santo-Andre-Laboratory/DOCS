@@ -1,0 +1,58 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin:b94fab30ac44474d9fafabec80b96faa",
+  "did": "registered_doc_audit_finding",
+  "this": "15_LAB_CLOCK.md, HANDOFF.md and 14_LAB_ACP_AGENT_PLAN.md cite implementation and config paths that do not exist at the cited locations",
+  "when": "2026-08-02T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "audit_id": "doc-drift-2026-08-02",
+  "finding_id": "DA-003",
+  "drift_class": "invented_or_unresolvable_wiring",
+  "severity": "high",
+  "observed": "Cited paths crates/lab-clock/src/lib.rs, crates/lab-clock/src/time.rs, crates/lab-clock/src/ruler.rs, cli/src/commands/clock.rs, cli/src/commands/executor.rs, cli/src/main.rs, CORPUS/configs/lab-clock.env.template, CORPUS/configs/launchd/com.minilab.lab-clock.plist, CORPUS/configs/launchd/com.minilab.lab-executor.plist, CORPUS/configs/launchd/com.minilab.lab-scheduler.plist. None exist in this repo; CORPUS/configs contains only agent-plugin/. The clock, executor, budget and mcp commands do exist, but in a different repo and layout: danvoulez/lab-cli at src/main.rs, with launchd plists at launchd/com.minilab.lab-clock.plist and launchd/com.minilab.lab-executor.plist. No lab-scheduler plist exists in either repo. No Lab doc names danvoulez/lab-cli as the CLI source of truth.",
+  "expected_by_current_doctrine": "Docs must not cite wiring that cannot be resolved from the stated location (no invented wiring). Cross-repo references must name the repo.",
+  "verification_method": "filesystem check in DOCS@958b9ec + GitHub tree listing of danvoulez/lab-cli@6e3a316 + grep of src/main.rs for clock/executor/budget/mcp commands",
+  "subject_refs": [
+    "15_LAB_CLOCK.md",
+    "HANDOFF.md",
+    "14_LAB_ACP_AGENT_PLAN.md"
+  ],
+  "artifact_hashes": [
+    {
+      "path": "15_LAB_CLOCK.md",
+      "sha256": "5d23b94c7d6f45799122ec02870b9a474e0b27260037c7781b1ab8471a0e0f7e"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "3b78875ff2de3c5460b8f6de77f193a10475a018379aedc4d68c18af7b27a6c9"
+    },
+    {
+      "path": "14_LAB_ACP_AGENT_PLAN.md",
+      "sha256": "bd08a1a55afe05b52988ec667e768758ba5af9019337d010c208cce7b58928c9"
+    }
+  ],
+  "repo": "github.com/Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "source": "devin_session_doc_drift_audit",
+  "registered_at": "2026-08-02T23:00:00Z",
+  "session": "https://app.devin.ai/sessions/b94fab30ac44474d9fafabec80b96faa",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "invented_or_unresolvable_wiring"
+  ],
+  "notes": "Registered only. No documentation was modified by this audit.",
+  "hashes": {
+    "tuple_hash": "4460b27bc83a38527c93b571462839de40892f73c797164c984db38b09e91b00",
+    "content_hash": "63bd71fd63c489c30263d762aca0d16ad2cccf8f60661fc3f971dbd1ecdaee3d",
+    "algorithm": "sha256"
+  },
+  "id": "63bd71fd63c489c30263d762aca0d16ad2cccf8f60661fc3f971dbd1ecdaee3d"
+}

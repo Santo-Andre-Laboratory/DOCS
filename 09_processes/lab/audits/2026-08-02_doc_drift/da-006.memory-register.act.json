@@ -1,0 +1,58 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin:b94fab30ac44474d9fafabec80b96faa",
+  "did": "registered_doc_audit_finding",
+  "this": "Deprecated devin-session.v1 examples are presented as current, and composition-by-hash.md describes route-to-devin.v1 as a future possibility",
+  "when": "2026-08-02T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "audit_id": "doc-drift-2026-08-02",
+  "finding_id": "DA-006",
+  "drift_class": "removed_or_deprecated_process_referenced_as_active",
+  "severity": "medium",
+  "observed": "09_processes/lab/examples/devin-session.complete.md and devin-session.missing-evidence.md model records against AUX.process activate.devin_session.v1 with status activatable and carry no legacy/deprecated marker. composition-by-hash.md:262 states 'In a future version, devin-session.v1 may become route-to-devin.v1', and its worked example at line 138 uses if_ok: start_devin_session.",
+  "expected_by_current_doctrine": "PROCESS_CATALOG.md marks activate.devin_session.v1 as Deprecated and activate.route_to_devin.v1 as Active and already contracted at processes/route-to-devin.v1.md; 00_STRUCTURE.md rule 9 confines legacy material to explicit legacy marking or _archive/.",
+  "verification_method": "in-repo textual comparison of examples vs catalog and route-to-devin.v1 contract at commit 958b9ec",
+  "subject_refs": [
+    "09_processes/lab/examples/composition-by-hash.md",
+    "09_processes/lab/examples/devin-session.complete.md",
+    "09_processes/lab/examples/devin-session.missing-evidence.md"
+  ],
+  "artifact_hashes": [
+    {
+      "path": "09_processes/lab/examples/composition-by-hash.md",
+      "sha256": "53544e5eb3cf8383f90592798234a7eb9ba1e14d3eea76757234f2de33e108f8"
+    },
+    {
+      "path": "09_processes/lab/examples/devin-session.complete.md",
+      "sha256": "e58bcf80dc7ccd798d5d513489217952496bf5f3e0b4ada3c1c703446fba42d6"
+    },
+    {
+      "path": "09_processes/lab/examples/devin-session.missing-evidence.md",
+      "sha256": "c7cd77fd2eba5661ff34fdddac3118721f3849f405b85d2df45c604fc4d65b40"
+    }
+  ],
+  "repo": "github.com/Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "source": "devin_session_doc_drift_audit",
+  "registered_at": "2026-08-02T23:00:00Z",
+  "session": "https://app.devin.ai/sessions/b94fab30ac44474d9fafabec80b96faa",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "removed_or_deprecated_process_referenced_as_active"
+  ],
+  "notes": "Registered only. No documentation was modified by this audit.",
+  "hashes": {
+    "tuple_hash": "57a5fee2018ee91efde216c7b600149f0c991a3d883b5bb407f84fa9d18b271d",
+    "content_hash": "1ad321f0cc5b0dc9215307c5c9ba70a3829903441617240f195f6abbee362e64",
+    "algorithm": "sha256"
+  },
+  "id": "1ad321f0cc5b0dc9215307c5c9ba70a3829903441617240f195f6abbee362e64"
+}
