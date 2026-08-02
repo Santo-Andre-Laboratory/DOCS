@@ -1,0 +1,154 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin:b94fab30ac44474d9fafabec80b96faa",
+  "did": "attach_evidence",
+  "this": "audit://doc-drift-2026-08-02/Santo-Andre-Laboratory/DOCS@958b9ec",
+  "when": "2026-08-02T23:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "mark_evidence_attached",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "pending_completion",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "idempotency_key": "doc-drift-audit-2026-08-02-docs-958b9ec",
+  "subject_ref": "audit://doc-drift-2026-08-02",
+  "audit_id": "doc-drift-2026-08-02",
+  "started_at": "2026-08-02T23:00:00Z",
+  "completed_at": "2026-08-02T23:00:00Z",
+  "observed_at": "2026-08-02T23:00:00Z",
+  "result_status": "drift_confirmed",
+  "drift_confirmed": [
+    "DA-001",
+    "DA-003",
+    "DA-004",
+    "DA-005",
+    "DA-006"
+  ],
+  "drift_registered_pending_infra": [
+    "DA-002",
+    "DA-007"
+  ],
+  "evidence_refs": [
+    {
+      "finding_id": "DA-001",
+      "record": "09_processes/lab/audits/2026-08-02_doc_drift/da-001.memory-register.act.json",
+      "content_hash": "eb57ae6a49817ae73c2d6e6081dfbe2f18d258e7d79fc50f5235621b28f0960e",
+      "closure": "confirmed"
+    },
+    {
+      "finding_id": "DA-002",
+      "record": "09_processes/lab/audits/2026-08-02_doc_drift/da-002.memory-register.act.json",
+      "content_hash": "487490c61d6126f3d214ec94d15dd88695417e9b3dc1feeaae285a43c06320d8",
+      "closure": "registered_only"
+    },
+    {
+      "finding_id": "DA-003",
+      "record": "09_processes/lab/audits/2026-08-02_doc_drift/da-003.memory-register.act.json",
+      "content_hash": "63bd71fd63c489c30263d762aca0d16ad2cccf8f60661fc3f971dbd1ecdaee3d",
+      "closure": "confirmed"
+    },
+    {
+      "finding_id": "DA-004",
+      "record": "09_processes/lab/audits/2026-08-02_doc_drift/da-004.memory-register.act.json",
+      "content_hash": "689d04d2ce3ede764def3039ddc85631f5d51ec23caed3e7c497a55496b4f847",
+      "closure": "confirmed"
+    },
+    {
+      "finding_id": "DA-005",
+      "record": "09_processes/lab/audits/2026-08-02_doc_drift/da-005.memory-register.act.json",
+      "content_hash": "a15fa95c1fe455cc16098a8761126783b3e9e8f06c93e0fb5ea4c666cd237d3e",
+      "closure": "confirmed"
+    },
+    {
+      "finding_id": "DA-006",
+      "record": "09_processes/lab/audits/2026-08-02_doc_drift/da-006.memory-register.act.json",
+      "content_hash": "1ad321f0cc5b0dc9215307c5c9ba70a3829903441617240f195f6abbee362e64",
+      "closure": "confirmed"
+    },
+    {
+      "finding_id": "DA-007",
+      "record": "09_processes/lab/audits/2026-08-02_doc_drift/da-007.memory-register.act.json",
+      "content_hash": "073e8c597de998b8441ef5b1652d79effabe8c45478c623c842f7c6e11f39a9c",
+      "closure": "registered_only"
+    }
+  ],
+  "artifact_hashes": [
+    {
+      "path": "00_STRUCTURE.md",
+      "sha256": "d7394e09f3f65e670e2ffde7b99f660924e913b9ada2cd91615820c07ed54af3"
+    },
+    {
+      "path": "06_CLI_FOUNDERS_GUIDE.md",
+      "sha256": "03b21c38627d97bf02f69ff86eda76e86ff214ddd37b8c0a464bee11418497c3"
+    },
+    {
+      "path": "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md",
+      "sha256": "fd121ccd6682bea81bbc7e83c5311e2263f18efa1db6e5ab4a3654f28b1321a0"
+    },
+    {
+      "path": "09_processes/lab/PROCESS_CATALOG.md",
+      "sha256": "452e142cbc690a56f713faa0de23e7b7c9acdc9d6f9677ed28b546b847812b7e"
+    },
+    {
+      "path": "09_processes/lab/examples/composition-by-hash.md",
+      "sha256": "53544e5eb3cf8383f90592798234a7eb9ba1e14d3eea76757234f2de33e108f8"
+    },
+    {
+      "path": "09_processes/lab/examples/devin-session.complete.md",
+      "sha256": "e58bcf80dc7ccd798d5d513489217952496bf5f3e0b4ada3c1c703446fba42d6"
+    },
+    {
+      "path": "09_processes/lab/examples/devin-session.missing-evidence.md",
+      "sha256": "c7cd77fd2eba5661ff34fdddac3118721f3849f405b85d2df45c604fc4d65b40"
+    },
+    {
+      "path": "14_LAB_ACP_AGENT_PLAN.md",
+      "sha256": "bd08a1a55afe05b52988ec667e768758ba5af9019337d010c208cce7b58928c9"
+    },
+    {
+      "path": "15_LAB_CLOCK.md",
+      "sha256": "5d23b94c7d6f45799122ec02870b9a474e0b27260037c7781b1ab8471a0e0f7e"
+    },
+    {
+      "path": "17_LAB_FOUNDERS_GUIDE.md",
+      "sha256": "3652c5f43fd71184e1541a3ed9fba058dec01c0edf347fd35bafeed9119939e3"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "3b78875ff2de3c5460b8f6de77f193a10475a018379aedc4d68c18af7b27a6c9"
+    },
+    {
+      "path": "danvoulez/lab-cli:src/main.rs",
+      "sha256": "ab2497ea264b90002b4e886deb7a754f378879de81c149184f2738431331be3c"
+    },
+    {
+      "path": "test_hello.txt",
+      "sha256": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824"
+    }
+  ],
+  "logs_or_trace": "https://app.devin.ai/sessions/b94fab30ac44474d9fafabec80b96faa",
+  "artifact_refs": [
+    "09_processes/lab/audits/2026-08-02_doc_drift/README.md",
+    "github.com/Santo-Andre-Laboratory/DOCS@958b9ecd01c528280adea12697216a6f0aa4ee5f",
+    "github.com/danvoulez/lab-cli@6e3a31689dd0f8955875cbb4b88bb38bc6ef54b8"
+  ],
+  "input_record_hash": "eb57ae6a49817ae73c2d6e6081dfbe2f18d258e7d79fc50f5235621b28f0960e",
+  "process_id": "activate.evidence_closure.v1",
+  "activation_blocked_by": [
+    "evidence_store unavailable: supabase project ipfbjwhnhgbxoynqmfxz is INACTIVE (see DA-002); no ledger write was attempted",
+    "who is not an authenticated Lab principal; contract requires who: authenticated"
+  ],
+  "no_evidence": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md claims '19 notes currently exist, mostly ActGraph-era'; knowledge listing returned HTTP 403 for this session, so the count is neither confirmed nor refuted"
+  ],
+  "session": "https://app.devin.ai/sessions/b94fab30ac44474d9fafabec80b96faa",
+  "notes": "Evidence attached by file hash only. This record does not admit truth and does not close the audit; activation requires the Lab evidence store and an authenticated principal.",
+  "hashes": {
+    "tuple_hash": "f913112c6b03eae2fd5db8e655e669f920c2347042d673d6c248dc35710f5eb0",
+    "content_hash": "0c93f21684b77cec0f35fd42c387150e31fd20df2cea1c3171d29259fdd6e36c",
+    "algorithm": "sha256"
+  },
+  "id": "0c93f21684b77cec0f35fd42c387150e31fd20df2cea1c3171d29259fdd6e36c"
+}

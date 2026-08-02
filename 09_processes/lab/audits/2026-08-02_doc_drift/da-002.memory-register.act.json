@@ -1,0 +1,53 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin:b94fab30ac44474d9fafabec80b96faa",
+  "did": "registered_doc_audit_finding",
+  "this": "Docs present Supabase project ipfbjwhnhgbxoynqmfxz / public.logline_acts as the live single ledger, but the project is INACTIVE and unreachable",
+  "when": "2026-08-02T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "audit_id": "doc-drift-2026-08-02",
+  "finding_id": "DA-002",
+  "drift_class": "verified_state_vs_planned_state",
+  "severity": "high",
+  "observed": "supabase MCP list_projects returns project ipfbjwhnhgbxoynqmfxz (santoandre.database) with status INACTIVE; execute_sql and list_tables against it fail with connection timeout. Therefore the existence of public.logline_acts, the presence/absence of legacy public.lab_log, and the 'Pending' status of migrations/2026-06-21_drop_legacy_lab_log.sql could not be verified in this session.",
+  "expected_by_current_doctrine": "00_STRUCTURE.md rule 10 states the single ledger is public.logline_acts in project ipfbjwhnhgbxoynqmfxz and that all Lab memory must be read and registered there; 15_LAB_CLOCK.md and 16_LAB_PRODUCTION_RUNBOOK.md describe continuous clock/executor writes to that ledger.",
+  "verification_method": "supabase MCP list_projects (status INACTIVE) + failed execute_sql/list_tables calls; no write or restore attempted",
+  "subject_refs": [
+    "00_STRUCTURE.md",
+    "15_LAB_CLOCK.md"
+  ],
+  "artifact_hashes": [
+    {
+      "path": "00_STRUCTURE.md",
+      "sha256": "d7394e09f3f65e670e2ffde7b99f660924e913b9ada2cd91615820c07ed54af3"
+    },
+    {
+      "path": "15_LAB_CLOCK.md",
+      "sha256": "5d23b94c7d6f45799122ec02870b9a474e0b27260037c7781b1ab8471a0e0f7e"
+    }
+  ],
+  "repo": "github.com/Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "source": "devin_session_doc_drift_audit",
+  "registered_at": "2026-08-02T23:00:00Z",
+  "session": "https://app.devin.ai/sessions/b94fab30ac44474d9fafabec80b96faa",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "verified_state_vs_planned_state"
+  ],
+  "notes": "Registered only. No documentation was modified by this audit.",
+  "hashes": {
+    "tuple_hash": "7daa12f46acc83ee09f5cac32f10336e115ec09ce312ea51fb10b316c4ba3c7f",
+    "content_hash": "487490c61d6126f3d214ec94d15dd88695417e9b3dc1feeaae285a43c06320d8",
+    "algorithm": "sha256"
+  },
+  "id": "487490c61d6126f3d214ec94d15dd88695417e9b3dc1feeaae285a43c06320d8"
+}

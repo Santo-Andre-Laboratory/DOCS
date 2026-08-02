@@ -1,0 +1,53 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin:b94fab30ac44474d9fafabec80b96faa",
+  "did": "registered_doc_audit_finding",
+  "this": "00_STRUCTURE.md inventory does not match the repository it describes",
+  "when": "2026-08-02T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "audit_id": "doc-drift-2026-08-02",
+  "finding_id": "DA-005",
+  "drift_class": "stale_claim",
+  "severity": "medium",
+  "observed": "Doc claims '309 arquivos uteis. Sem .DS_Store. Sem lixo.' Actual tracked files at commit 958b9ec: 313 (253 excluding external/). The repo root contains test_hello.txt whose entire content is 'hello' (sha256 2cf24dba...), which is untracked by the structure tree and contradicts 'sem lixo'. The tree also omits 17_LAB_FOUNDERS_GUIDE.md and HANDOFF.md, while the 'Belief Layer (00-08, 11)' heading contradicts its own listing, which includes 12 through 16.",
+  "expected_by_current_doctrine": "00_STRUCTURE.md is the structural map of the repo; counts and layer membership must match the tracked tree.",
+  "verification_method": "git ls-files count and root listing at commit 958b9ec",
+  "subject_refs": [
+    "00_STRUCTURE.md",
+    "test_hello.txt"
+  ],
+  "artifact_hashes": [
+    {
+      "path": "00_STRUCTURE.md",
+      "sha256": "d7394e09f3f65e670e2ffde7b99f660924e913b9ada2cd91615820c07ed54af3"
+    },
+    {
+      "path": "test_hello.txt",
+      "sha256": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824"
+    }
+  ],
+  "repo": "github.com/Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "source": "devin_session_doc_drift_audit",
+  "registered_at": "2026-08-02T23:00:00Z",
+  "session": "https://app.devin.ai/sessions/b94fab30ac44474d9fafabec80b96faa",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "stale_claim"
+  ],
+  "notes": "Registered only. No documentation was modified by this audit.",
+  "hashes": {
+    "tuple_hash": "9900238d4e871dc0174672344383c37a8ef6e9849f178f99c434a2541bcfaa39",
+    "content_hash": "a15fa95c1fe455cc16098a8761126783b3e9e8f06c93e0fb5ea4c666cd237d3e",
+    "algorithm": "sha256"
+  },
+  "id": "a15fa95c1fe455cc16098a8761126783b3e9e8f06c93e0fb5ea4c666cd237d3e"
+}

@@ -1,0 +1,53 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin:b94fab30ac44474d9fafabec80b96faa",
+  "did": "registered_doc_audit_finding",
+  "this": "CLI size claims in 06_CLI_FOUNDERS_GUIDE.md and 17_LAB_FOUNDERS_GUIDE.md are stale",
+  "when": "2026-08-02T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "audit_id": "doc-drift-2026-08-02",
+  "finding_id": "DA-004",
+  "drift_class": "stale_claim",
+  "severity": "medium",
+  "observed": "06_CLI_FOUNDERS_GUIDE.md:114 claims '~/cli/src/main.rs (1684 lines)'; 17_LAB_FOUNDERS_GUIDE.md:162 and :882 claim '~3200 lines'. The only inspectable artifact, danvoulez/lab-cli@6e3a316 src/main.rs, has 4116 lines (sha256 ab2497ea...). The referenced local path ~/cli/src/main.rs is not inspectable from any repo.",
+  "expected_by_current_doctrine": "Numeric claims about artifacts should be verifiable against an addressable artifact, or marked as unverified.",
+  "verification_method": "line count and sha256 of danvoulez/lab-cli@6e3a316 src/main.rs fetched via GitHub API",
+  "subject_refs": [
+    "06_CLI_FOUNDERS_GUIDE.md",
+    "17_LAB_FOUNDERS_GUIDE.md"
+  ],
+  "artifact_hashes": [
+    {
+      "path": "06_CLI_FOUNDERS_GUIDE.md",
+      "sha256": "03b21c38627d97bf02f69ff86eda76e86ff214ddd37b8c0a464bee11418497c3"
+    },
+    {
+      "path": "17_LAB_FOUNDERS_GUIDE.md",
+      "sha256": "3652c5f43fd71184e1541a3ed9fba058dec01c0edf347fd35bafeed9119939e3"
+    }
+  ],
+  "repo": "github.com/Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "source": "devin_session_doc_drift_audit",
+  "registered_at": "2026-08-02T23:00:00Z",
+  "session": "https://app.devin.ai/sessions/b94fab30ac44474d9fafabec80b96faa",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "stale_claim"
+  ],
+  "notes": "Registered only. No documentation was modified by this audit.",
+  "hashes": {
+    "tuple_hash": "2aecd3589644ebd8e685db4d8c41115d597716a0c485b49a193a0cfe020bba41",
+    "content_hash": "689d04d2ce3ede764def3039ddc85631f5d51ec23caed3e7c497a55496b4f847",
+    "algorithm": "sha256"
+  },
+  "id": "689d04d2ce3ede764def3039ddc85631f5d51ec23caed3e7c497a55496b4f847"
+}
