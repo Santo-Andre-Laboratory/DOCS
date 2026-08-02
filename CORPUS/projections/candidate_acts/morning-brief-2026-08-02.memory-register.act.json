@@ -1,0 +1,107 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-14656661b16f41bdbe316686d3937ca7",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-08-02",
+  "when": "2026-08-02T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-14656661b16f41bdbe316686d3937ca7",
+  "playbook": "lab-morning-brief",
+  "skill": "lab-read-first",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-08-02.md",
+  "source_file_sha256": "59cd38e63708f7c3de11a7b4df0593077b40f5a6eb78fd749bbf479f87b407d2",
+  "source_file_sha256_note": "sha256 of the projection markdown bytes as authored; this is an artifact digest, NOT a canonical tuple_hash or content_hash over Act slots. No JCS hashing was performed.",
+  "observation_window": "2026-08-01T13:00:00Z/2026-08-02T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "no lab/supabase/psql binary on PATH and no ledger read credentials in session",
+  "ledger_project_status_reported": "INACTIVE/paused (carried from DA-001 F07 and synthesis 2026-07-27; NOT re-verified for the 5th consecutive cycle)",
+  "evidence_surfaces": [
+    "git",
+    "github_api",
+    "devin_automation_manage"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "clone of standalone Santo-Andre-Laboratory/CORPUS failed (not found) again; org repo listing returns exactly ATLAS, AUTOMATION, DOCS, PROJECTIONS; corpus lives in DOCS/CORPUS/",
+  "total_commits_24h": 0,
+  "in_window_commits": [],
+  "last_commit_anywhere": "09e935a @ 2026-07-30T13:05:44Z (morning brief projection 2026-07-30, PR #41)",
+  "brief_cadence": "BROKEN: no brief artifact for 2026-07-31 or 2026-08-01 in git, PR list or scratchpad series; last brief is 2026-07-30. This file is the 15th in the series.",
+  "brief_automation_state": "auto-0ab89ae8e202422aa600b9b66d0a222b CORPUS - Morning Brief (daily 10:00 BRT): enabled, rrule FREQ=DAILY;BYHOUR=13;BYMINUTE=0, cap 1 per 86400s, <=10 ACU, last invocation 2026-08-02T13:00:41Z (succeeded) = this session. Earlier invocations are not exposed, so 07-31/08-01 fire status is UNKNOWN.",
+  "weekly_audit_fired_in_window": false,
+  "weekly_audit_next_due": "2026-08-03T17:00:00Z (rrule FREQ=WEEKLY;BYDAY=MO;BYHOUR=17, cap 1 per 604800s, last fire 2026-07-27T17:00:17Z)",
+  "weekly_synthesis_fired_in_window": false,
+  "open_prs": 41,
+  "merged_prs": 0,
+  "closed_unmerged_prs": 0,
+  "backlog_prev_cycle": 41,
+  "backlog_change_in_window": 0,
+  "in_window_prs": [],
+  "newest_pr": "#41 @ 2026-07-30T13:06:16Z (morning brief projection 2026-07-30)",
+  "pr_reviews_checked_this_cycle": "0 reviews on DOCS PRs #39, #40, #41 (gh api pulls/N/reviews); #1-#38 verified 0 in prior cycles",
+  "main_branch_head": "958b9ec (initial commit, 2026-06-21) - unchanged",
+  "repo_tips": {
+    "DOCS": "958b9ec @ 2026-06-21",
+    "PROJECTIONS": "e12f6cb @ 2026-06-22",
+    "AUTOMATION": "9b16775 @ 2026-06-21",
+    "ATLAS": "d3e1e57 @ 2026-06-17"
+  },
+  "days_since_last_admission": "~42 (none ever)",
+  "ci_configured": false,
+  "ci_status_observed": "no .github/workflows directory in any of the 4 repos",
+  "run_folder_new_this_cycle": false,
+  "run_folder_note": "no run folder exists on main; all known run folders (DA-001 2026-07-26, CORPUS/audit/runs/2026-07-27_doc_drift_audit, pre-ghost runs 2026-06-22/23/24) live only on unmerged PR branches",
+  "doc_drift_spot_checks_on_main": [
+    "00_STRUCTURE.md lines 1-3 still read 'Meu-Lab - Estrutura Geral' and '309 arquivos uteis' (stale index; F8-class)",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md lines 10/16/21/62 declare public.lab_log the single canonical ledger, line 66 declares it deprecated and to be removed (self-contradiction; F1-class)"
+  ],
+  "automation_inventory": {
+    "count_enabled": 6,
+    "all_created_by": "danvoulez",
+    "mcp_servers_attached": "none on any of the 6",
+    "in_window_fires_evidenced": [
+      "auto-8b82c1aa14ad46738db75766eb47eb85 Santo Andre - Lab Pulse (every 6h): last invocation 2026-08-02T12:01:05Z (succeeded), cap 4 per 86400s, <=5 ACU",
+      "auto-0ab89ae8e202422aa600b9b66d0a222b CORPUS - Morning Brief: last invocation 2026-08-02T13:00:41Z (succeeded) = this session"
+    ],
+    "mis_targeted_at_nonexistent_repo": [
+      "auto-c702967bb2f84525b5bbd008c05ef4bc CORPUS - PR Opened -> Verification (github:pull_request, repository.full_name == Santo-Andre-Laboratory/CORPUS; last invocation still 2026-06-16T04:10:08Z)",
+      "auto-81f4d9313f634a21a07678a78ff8fbc8 CORPUS - CI Failure Investigation (github:check_run, same filter)",
+      "auto-cb85040954fa496f8e2d15e752c15601 CORPUS - Release Tag -> Evidence Bundle (github:push, same filter)",
+      "auto-8b82c1aa14ad46738db75766eb47eb85 Santo Andre - Lab Pulse (prompt clones nonexistent lab-bootstrap)"
+    ]
+  },
+  "cards": [
+    "Card 1 - Ghost/blocker (new): the daily brief automation is enabled, capped 1/day and reports 'succeeded', yet no brief artifact exists for 2026-07-31 or 2026-08-01; only the last invocation is exposed, so did-not-fire vs fired-and-produced-nothing vs work-lost are all consistent with the evidence",
+    "Card 2 - Blocker re-verified: 3 automations still filter on the nonexistent repo Santo-Andre-Laboratory/CORPUS and Lab Pulse still clones nonexistent lab-bootstrap; verification has not fired since 2026-06-16 and 41 PRs carry 0 reviews all-time; Lab Pulse fired in-window 2026-08-02T12:01:05Z 'succeeded' with zero registered artifact",
+    "Card 3 - Decision: fully empty window (0 commits, 0 PRs), backlog unchanged at 41 open / 0 merged, main frozen ~42 days, F1/F8 drift still live on main"
+  ],
+  "decisions_for_dan": [
+    "Grant per-invocation automation logs / session read access, or accept that the Lab's own observation loop is unauditable (two brief days vanished under a 'succeeded' automation)",
+    "Repoint or disable the 4 mis-targeted automations (3x repository.full_name CORPUS -> DOCS; fix or pause Lab Pulse)",
+    "Declare the backlog policy: admit selected observation artifacts, keep them register-only and write to runs/ without opening PRs, or triage-close under a stated rule"
+  ],
+  "ghosts": [
+    "ghost.brief-cadence-gap.2026-07-31-to-2026-08-01 (new) - automation enabled and reporting succeeded, zero artifacts for two days; not coerced into outage vs no-op vs lost work",
+    "ghost.lab-pulse-invisible-work.2026-06-to-08 - Lab Pulse fired again in-window with no observable artifact",
+    "ghost.da-001-origin.2026-07-26 - still open; session-level read access unavailable",
+    "ghost.ledger-window-unreadable.2026-08-02 - in-window Act movement unknown, not zero",
+    "DA-001 F07 (high) and its 3 declared unknowns still stand"
+  ],
+  "external_consequences_created": "none",
+  "admission_claimed": false,
+  "no_docs_edited": true,
+  "AUX_notes": "Projection candidate produced under playbook lab-morning-brief with skill lab-read-first. Automation configuration and last-invocation timestamps are platform metadata, not Lab admission: 'succeeded' means a session ran, not that the Lab is healthy or that any artifact was produced. Only the LAST invocation per automation is exposed, so the 2026-07-31 and 2026-08-01 brief fires could be neither confirmed nor denied and are preserved as a Ghost. The source_file_sha256 field is an artifact digest for reproducibility only and must not be read as a canonical Act hash. Nothing here is admitted truth."
+}
