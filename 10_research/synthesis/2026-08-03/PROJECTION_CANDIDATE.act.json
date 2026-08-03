@@ -1,0 +1,57 @@
+{
+  "who": "devin_session",
+  "did": "projected",
+  "this": "projection.weekly-research-synthesis.2026-08-03",
+  "when": "2026-08-03T09:00:00Z",
+  "confirmed_by": "repo:Santo-Andre-Laboratory/DOCS@958b9ec;research_profile:santo-andre.research-profile.v1;milestones:santo-andre.research-milestones.v1;short_term_actions:santo-andre.short-term-actions.v1",
+  "if_ok": "admit as weekly synthesis projection for window 2026-07-27..2026-08-03 and use as input to the next Daily Brief",
+  "if_doubt": "hold projection until public.logline_acts is reachable and the ledger window is re-read; ghosts G-01..G-04 remain open",
+  "if_not": "archive as non-evidence-backed synthesis material",
+  "status": "candidate",
+  "projection": {
+    "kind": "weekly_research_synthesis",
+    "process_ref": "activate.projection_build.v1",
+    "process_state": "draft",
+    "window": {
+      "from": "2026-07-27T00:00:00Z",
+      "to": "2026-08-03T09:00:00Z"
+    },
+    "document": "10_research/synthesis/2026-08-03/Synthesis.md",
+    "sources_read": [
+      "10_research/01_RESEARCH_PROFILE.act.json",
+      "10_research/02_RESEARCH_MILESTONES.act.json",
+      "10_research/03_SHORT_TERM_ACTIONS.act.json",
+      "10_research/fronts/**/*.candidate.act.json",
+      "git log --since=2026-07-27"
+    ],
+    "sources_unreachable": [
+      {
+        "source": "public.logline_acts",
+        "project_ref": "ipfbjwhnhgbxoynqmfxz",
+        "reason": "project status INACTIVE (paused); supabase MCP is read-only so restore_project is refused"
+      }
+    ],
+    "coverage": "partial",
+    "ledger_derived_counts": null,
+    "fronts_advanced_with_evidence": 0,
+    "blockers": [
+      "B-01 ledger unreachable",
+      "B-02 chain not hash-bound (profile still candidate)",
+      "B-03 no fixture corpus for EXP-001",
+      "B-04 activate.projection_build.v1 is draft",
+      "B-05 bearer token committed in .devin/config.local.json"
+    ],
+    "ghosts": [
+      "G-01 ledger activity in window unknown",
+      "G-02 out-of-repo front progress unknown",
+      "G-03 prior weekly schedule executions unknown",
+      "G-04 state of migration 2026-06-21_drop_legacy_lab_log.sql unknown"
+    ],
+    "non_claims": [
+      "This projection is not authority.",
+      "It does not claim the ledger is empty.",
+      "It does not claim any front advanced during the window.",
+      "It admits nothing and creates no institutional consequence."
+    ]
+  }
+}
