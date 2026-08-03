@@ -1,0 +1,50 @@
+{
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "sha256:f2c7f268d0eb8fa6874e89ede45f3f1d3bddf1114d4c54756f12365c97fc65fb",
+  "when": {
+    "observed_at": "2026-08-03T17:00:00Z",
+    "completed_at": "2026-08-03T17:00:00Z"
+  },
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.evidence_closure.v1",
+    "kind": "evidence",
+    "subject_ref": "sha256:f2c7f268d0eb8fa6874e89ede45f3f1d3bddf1114d4c54756f12365c97fc65fb",
+    "evidence_refs": [
+      "CORPUS/ECOSYSTEM.md:84",
+      "CORPUS/ECOSYSTEM.md:85",
+      "CORPUS/ECOSYSTEM.md:7",
+      "14_LAB_ACP_AGENT_PLAN.md:249-264",
+      "14_LAB_ACP_AGENT_PLAN.md:289",
+      "15_LAB_CLOCK.md:248-250",
+      "15_LAB_CLOCK.md:278",
+      "HANDOFF.md:57",
+      "17_LAB_FOUNDERS_GUIDE.md:308-320",
+      "(CORPUS/configs/ contains only agent-plugin/; no acp/registry.json)"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "sha256:f2c7f268d0eb8fa6874e89ede45f3f1d3bddf1114d4c54756f12365c97fc65fb"
+    },
+    "idempotency_key": "evclose-2026-08-03-f7-ecosystem-devin-acp-built-tag",
+    "evidence": {
+      "input_record_hash": "sha256:f2c7f268d0eb8fa6874e89ede45f3f1d3bddf1114d4c54756f12365c97fc65fb",
+      "process_id": "activate.evidence_closure.v1",
+      "started_at": "2026-08-03T17:00:00Z",
+      "completed_at": "2026-08-03T17:00:00Z",
+      "result_status": "confirmed_drift",
+      "logs_or_trace": "logs/audit_commands.md (ripgrep + GitHub API evidence) + README.md",
+      "artifact_refs": [
+        "records/f7-ecosystem-devin-acp-built-tag.memory-register.act.json"
+      ],
+      "verification_basis": "Internal to Santo-Andre-Laboratory/DOCS@958b9ec: the `[built]` tag (defined at ECOSYSTEM.md:7 as 'runs today') contradicts the cited plan/roadmap lines in the same repo, which place `lab-acp` under 'Files to create', Phase 4, and an unresolved open decision. Absence of the planned config paths is corroborating, not primary, evidence."
+    },
+    "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists."
+  },
+  "content_hash": "sha256:6b7e98b4cb66360ce70d452fe31260fb8663c959bf2a085aaa53eca8c9a99211",
+  "id": "sha256:6b7e98b4cb66360ce70d452fe31260fb8663c959bf2a085aaa53eca8c9a99211"
+}

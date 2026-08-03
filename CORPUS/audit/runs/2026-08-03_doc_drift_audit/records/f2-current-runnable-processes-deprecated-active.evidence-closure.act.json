@@ -1,0 +1,44 @@
+{
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "sha256:ef604b5620876107723ecbf05454742d64bc02bc85ae23ac44deda22e4d47e2c",
+  "when": {
+    "observed_at": "2026-08-03T17:00:00Z",
+    "completed_at": "2026-08-03T17:00:00Z"
+  },
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.evidence_closure.v1",
+    "kind": "evidence",
+    "subject_ref": "sha256:ef604b5620876107723ecbf05454742d64bc02bc85ae23ac44deda22e4d47e2c",
+    "evidence_refs": [
+      "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:17",
+      "09_processes/lab/PROCESS_CATALOG.md:15-20",
+      "09_processes/lab/PROCESS_CATALOG.md:65-71",
+      "09_processes/lab/processes/devin-session.v1.md:19-25"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "sha256:ef604b5620876107723ecbf05454742d64bc02bc85ae23ac44deda22e4d47e2c"
+    },
+    "idempotency_key": "evclose-2026-08-03-f2-current-runnable-processes-deprecated-active",
+    "evidence": {
+      "input_record_hash": "sha256:ef604b5620876107723ecbf05454742d64bc02bc85ae23ac44deda22e4d47e2c",
+      "process_id": "activate.evidence_closure.v1",
+      "started_at": "2026-08-03T17:00:00Z",
+      "completed_at": "2026-08-03T17:00:00Z",
+      "result_status": "confirmed_drift",
+      "logs_or_trace": "logs/audit_commands.md (ripgrep + GitHub API evidence) + README.md",
+      "artifact_refs": [
+        "records/f2-current-runnable-processes-deprecated-active.memory-register.act.json"
+      ],
+      "verification_basis": "Internal to Santo-Andre-Laboratory/DOCS@958b9ec: the snapshot row conflicts with the current PROCESS_CATALOG classification in the same repo. Re-verified: route_to_devin is 'NOT MENTIONED' in CURRENT_RUNNABLE_PROCESSES.md."
+    },
+    "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists."
+  },
+  "content_hash": "sha256:e0313c617eed35214659d167d4dbfe6590fb63c1e072c071158561d62ff5902a",
+  "id": "sha256:e0313c617eed35214659d167d4dbfe6590fb63c1e072c071158561d62ff5902a"
+}

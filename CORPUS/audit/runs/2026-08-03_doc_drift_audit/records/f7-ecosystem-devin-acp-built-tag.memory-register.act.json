@@ -1,0 +1,51 @@
+{
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "ECOSYSTEM.md tags `Devin (ACP)` as `[built]` ('installed and proven'), but every other doc treats the ACP agent as unbuilt/undecided",
+  "when": {
+    "registered_at": "2026-08-03T17:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "kind": "memory",
+    "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab-doc-audit)",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "medium",
+      "confirmed"
+    ],
+    "doc_audit": {
+      "request": "doc-audit",
+      "finding_slug": "f7-ecosystem-devin-acp-built-tag",
+      "drift_type": "stale_status_tag / claim-without-evidence / planned-as-verified",
+      "severity": "medium",
+      "expected": "A `[built]` tag means 'runs today' (ECOSYSTEM.md:7). Planned state must be separated from verified state. The ACP surface is described everywhere else as a future deliverable: 15_LAB_CLOCK.md Phase 4 'Build `lab-acp` as an ACP agent', HANDOFF.md next step 'Eventually build `lab-acp`', and 14_LAB_ACP_AGENT_PLAN.md lists `lab-acp/src/main.rs` under 'Files to create' with open decision #3 ('ACP agent: build now or defer to Phase 3? `devin -p` is enough for MVP').",
+      "found": "ECOSYSTEM.md:84-85 tags both the `CLI / HTTP / MCP / ACP` convergence and `Devin (ACP)` ('installed and proven') as `[built]`, i.e. running today. No in-repo evidence of a built or registered ACP agent exists; `CORPUS/configs/` contains only `agent-plugin/` (no `acp/registry.json`).",
+      "evidence_refs": [
+        "CORPUS/ECOSYSTEM.md:84",
+        "CORPUS/ECOSYSTEM.md:85"
+      ],
+      "counter_evidence_refs": [
+        "CORPUS/ECOSYSTEM.md:7",
+        "14_LAB_ACP_AGENT_PLAN.md:249-264",
+        "14_LAB_ACP_AGENT_PLAN.md:289",
+        "15_LAB_CLOCK.md:248-250",
+        "15_LAB_CLOCK.md:278",
+        "HANDOFF.md:57",
+        "17_LAB_FOUNDERS_GUIDE.md:308-320",
+        "(CORPUS/configs/ contains only agent-plugin/; no acp/registry.json)"
+      ],
+      "confirmed": true,
+      "note": "Carried over from 2026-07-27 (first raised there); still open. ECOSYSTEM.md self-labels 'Material, not authority — a map', so this is map/status drift of the same family as F6, not a canon violation. Ambiguity acknowledged: 'Devin (ACP)' could be read as 'Devin Desktop, which supports ACP, is installed' rather than 'the Lab's ACP agent is built'; either way the tag reads as verified capability the repo does not evidence. Register-only.",
+      "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+    }
+  },
+  "content_hash": "sha256:f2c7f268d0eb8fa6874e89ede45f3f1d3bddf1114d4c54756f12365c97fc65fb",
+  "id": "sha256:f2c7f268d0eb8fa6874e89ede45f3f1d3bddf1114d4c54756f12365c97fc65fb"
+}

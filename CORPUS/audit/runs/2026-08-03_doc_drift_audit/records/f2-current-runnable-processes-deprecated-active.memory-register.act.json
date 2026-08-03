@@ -1,0 +1,45 @@
+{
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "CURRENT_RUNNABLE_PROCESSES.md lists deprecated `activate.devin_session.v1` as runnable and omits `activate.route_to_devin.v1`",
+  "when": {
+    "registered_at": "2026-08-03T17:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "kind": "memory",
+    "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab-doc-audit)",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "high",
+      "confirmed"
+    ],
+    "doc_audit": {
+      "request": "doc-audit",
+      "finding_slug": "f2-current-runnable-processes-deprecated-active",
+      "drift_type": "stale_snapshot / removed-process-as-active / contradiction",
+      "severity": "high",
+      "expected": "PROCESS_CATALOG.md lists `activate.route_to_devin.v1` as Active and `activate.devin_session.v1` as Deprecated ('Superseded by activate.route_to_devin.v1. Kept for audit only').",
+      "found": "The generated snapshot (frozen 2026-06-21T17:00:00Z) lists `activate.devin_session.v1` under 'Runnable Now' as active and does not mention `activate.route_to_devin.v1` at all.",
+      "evidence_refs": [
+        "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:17"
+      ],
+      "counter_evidence_refs": [
+        "09_processes/lab/PROCESS_CATALOG.md:15-20",
+        "09_processes/lab/PROCESS_CATALOG.md:65-71",
+        "09_processes/lab/processes/devin-session.v1.md:19-25"
+      ],
+      "confirmed": true,
+      "note": "File self-declares 'Generated snapshot, not source of truth' and 'Do not edit manually; regenerate' — it is stale against the current catalog and must be regenerated, not hand-fixed. Unchanged since 2026-07-27.",
+      "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+    }
+  },
+  "content_hash": "sha256:ef604b5620876107723ecbf05454742d64bc02bc85ae23ac44deda22e4d47e2c",
+  "id": "sha256:ef604b5620876107723ecbf05454742d64bc02bc85ae23ac44deda22e4d47e2c"
+}
