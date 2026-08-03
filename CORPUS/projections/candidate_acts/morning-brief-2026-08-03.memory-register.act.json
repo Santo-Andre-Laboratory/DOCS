@@ -1,0 +1,128 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-4a72e5e97e2d467c89983c218f240588",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-08-03",
+  "when": "2026-08-03T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-4a72e5e97e2d467c89983c218f240588",
+  "playbook": "lab-morning-brief",
+  "skill": "lab-read-first",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-08-03.md",
+  "source_file_sha256": "5978e4f91fc5acde8a168e715872d3169311c502e10d655169167b0a17f3ab69",
+  "source_file_sha256_note": "artifact digest of the markdown bytes as authored; NOT a canonical tuple_hash or content_hash over Act slots. No JCS hashing was performed.",
+  "observation_window": "2026-08-02T13:00:00Z/2026-08-03T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "no lab/supabase/psql binary on PATH, no ledger credentials in env, and automation-triggered sessions receive no MCP servers",
+  "ledger_project_status_reported": "INACTIVE/paused, restore refused under read-only MCP - re-verified IN-WINDOW by two peer artifacts (doc drift audit 2026-08-02 and weekly synthesis 2026-08-03), reported as those runs' results, not admitted truth",
+  "evidence_surfaces": [
+    "git",
+    "github_api",
+    "devin_automation_manage",
+    "devin_schedule_manage (403)",
+    "in_window_peer_artifacts_on_pr_branches"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "standalone Santo-Andre-Laboratory/CORPUS clone fails (not found) again; org listing returns exactly ATLAS, AUTOMATION, DOCS, PROJECTIONS; corpus lives in DOCS/CORPUS/",
+  "total_commits_24h": 3,
+  "in_window_commits": [
+    "db55ec3 @ 2026-08-03T09:06:16Z - 10_research: weekly synthesis projection candidate 2026-08-03 (branch devin/1785747976-weekly-synthesis-2026-08-03)",
+    "e120bd6 @ 2026-08-02T23:06:56Z - Register doc drift audit 2026-08-02, 7 findings + evidence closure (branch devin/1785711977-doc-drift-audit)",
+    "94880cf @ 2026-08-02T13:04:37Z - morning brief projection 2026-08-02 (branch devin/1785675600-lab-morning-brief-2026-08-02)"
+  ],
+  "commits_on_main_in_window": 0,
+  "main_branch_head": "958b9ec (initial commit, 2026-06-21) - unchanged, ~43 days",
+  "repo_tips": {
+    "DOCS": "958b9ec @ 2026-06-21",
+    "PROJECTIONS": "e12f6cb @ 2026-06-22",
+    "AUTOMATION": "9b16775 @ 2026-06-21",
+    "ATLAS": "d3e1e57 @ 2026-06-17"
+  },
+  "open_prs": 44,
+  "merged_prs": 0,
+  "closed_unmerged_prs": 0,
+  "backlog_prev_cycle": 41,
+  "backlog_change_in_window": 3,
+  "in_window_prs": [
+    "#42 @ 2026-08-02T13:04:58Z morning brief projection 2026-08-02",
+    "#43 @ 2026-08-02T23:07:21Z Register doc drift audit 2026-08-02 (7 findings + evidence closure)",
+    "#44 @ 2026-08-03T09:06:43Z 10_research: weekly synthesis projection candidate 2026-08-03"
+  ],
+  "pr_reviews_checked_this_cycle": "0 reviews on DOCS #42, #43, #44 (gh api pulls/N/reviews); #1-#41 verified 0 in prior cycles",
+  "days_since_last_admission": "~43 (none ever)",
+  "ci_configured": false,
+  "ci_status_observed": "no .github/workflows directory in any of the 4 repos",
+  "run_folder_new_this_cycle": true,
+  "run_folder_note": "two new artifact folders, both only on unmerged PR branches: 09_processes/lab/audits/2026-08-02_doc_drift/ (README + 7 memory-register + 1 evidence-closure, content hashes declared and reported verified with the mirrored reference verifier by that run) and 10_research/synthesis/2026-08-03/ (Synthesis.md + PROJECTION_CANDIDATE.act.json). No run folder exists on main. Hashes were NOT recomputed by this session.",
+  "secret_exposure_finding": {
+    "severity": "high",
+    "path": "DOCS/.devin/config.local.json",
+    "tracked_on_main": true,
+    "introduced_in": "958b9ec (initial commit, 2026-06-21)",
+    "repo_visibility": "public",
+    "content": "mcpServers.devin-platform: url https://mcp.devin.ai/mcp, header Authorization: Bearer cog_2... (value redacted, not printed, not copied)",
+    "first_surfaced": "weekly synthesis 2026-08-03 finding B-05 (in-window)",
+    "verified_here_by": "git ls-files + redacted key-path dump + gh api repos/.../DOCS visibility",
+    "action_taken_by_this_session": "none - no rotation, no deletion, no history rewrite, no .gitignore change; routed to Dan as decision 1",
+    "unknown": "whether the credential is still valid and whether it was ever fetched or used by a third party; no access-log surface available"
+  },
+  "doc_drift_spot_checks_on_main": [
+    "00_STRUCTURE.md lines 1-3 still read 'Meu-Lab - Estrutura Geral' and '309 arquivos uteis' (matches audit DA-005)",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md lines 10/16/21/62 declare public.lab_log the single canonical ledger, line 66 declares it deprecated"
+  ],
+  "automation_inventory": {
+    "count_enabled": 6,
+    "all_created_by": "danvoulez",
+    "mcp_servers_attached": "none on any of the 6",
+    "in_window_fires_evidenced": [
+      "auto-8b82c1aa14ad46738db75766eb47eb85 Santo Andre - Lab Pulse: last invocation 2026-08-03T12:00:54Z (succeeded), cap 4 per 86400s",
+      "auto-0ab89ae8e202422aa600b9b66d0a222b CORPUS - Morning Brief: last invocation 2026-08-03T13:00:42Z (succeeded) = this session"
+    ],
+    "weekly_audit_last_invocation": "2026-07-27T17:00:17Z (next due 2026-08-03T17:00:00Z, outside this window)",
+    "no_synthesis_automation_exists": true,
+    "mis_targeted_at_nonexistent_repo": [
+      "auto-c702967bb2f84525b5bbd008c05ef4bc CORPUS - PR Opened -> Verification (last invocation still 2026-06-16T04:10:08Z)",
+      "auto-81f4d9313f634a21a07678a78ff8fbc8 CORPUS - CI Failure Investigation",
+      "auto-cb85040954fa496f8e2d15e752c15601 CORPUS - Release Tag -> Evidence Bundle",
+      "auto-8b82c1aa14ad46738db75766eb47eb85 Santo Andre - Lab Pulse (prompt clones nonexistent lab-bootstrap)"
+    ]
+  },
+  "schedule_inventory_readable": false,
+  "schedule_inventory_error": "devin_schedule_manage list -> HTTP 403, missing required permission org.schedules.manage",
+  "cards": [
+    "Card 1 - Blocker (new, high): Authorization Bearer token for mcp.devin.ai tracked in DOCS/.devin/config.local.json on main of a PUBLIC repo since the 2026-06-21 initial commit; rotation + untracking are human decisions, nothing was touched here",
+    "Card 2 - Ghost (new): the two substantive in-window artifacts (08-02 doc drift audit, 08-03 weekly synthesis) have no matching automation invocation and had Supabase MCP access this session lacks; a separate schedule layer is the economical reading but devin_schedule_manage returns 403, so the trigger is unknown, not absent",
+    "Card 3 - Decision: 44 open PRs and still 0 admitted, but the backlog now contains 8 hashed logline.receipt.v0 records (PR #43) - the closest to Gate-ready material the Lab has produced, unreviewed"
+  ],
+  "decisions_for_dan": [
+    "Rotate the exposed cog_2... Devin MCP token and untrack .devin/config.local.json today; rotation is the only step that ends exposure",
+    "Grant org.schedules.manage read (and consider attaching Supabase MCP to the Morning Brief automation) so the brief can see the second trigger surface and run step 2 of its own playbook",
+    "Declare the backlog policy and decide specifically about PR #43: admit the 8 hashed audit receipts, keep them register-only without PRs, or triage-close under a stated rule"
+  ],
+  "ghosts": [
+    "ghost.unattributed-loop-trigger.2026-08-02-to-2026-08-03 (new) - real artifacts, no matching automation fire, schedule inventory unreadable",
+    "ghost.token-exposure-window.2026-06-21-to-2026-08-03 (new) - 43 days public; use by a third party unknown, absence of incident is not evidence of none",
+    "ghost.brief-cadence-gap.2026-07-31-to-2026-08-01 - carried; possibly explained by the unattributed-trigger Ghost",
+    "ghost.lab-pulse-invisible-work.2026-06-to-08 - fired again in-window, still no observable artifact",
+    "ghost.ledger-window-unreadable.2026-08-03 - in-window Act movement unknown, not zero",
+    "ghost.da-001-origin.2026-07-26 - still open; session-level read access unavailable"
+  ],
+  "external_consequences_created": "none",
+  "admission_claimed": false,
+  "no_docs_edited": true,
+  "AUX_notes": "Projection candidate produced under playbook lab-morning-brief with skill lab-read-first. Automation configuration and last-invocation timestamps are platform metadata, not Lab admission: 'succeeded' means a session ran, not that any artifact was produced. Only the last invocation per automation is exposed and the schedule layer is unreadable (403), so this brief can under-report Lab activity by construction - which is itself this cycle's main finding alongside the exposed credential. The exposed token value was never printed, copied, stored or transmitted by this session. source_file_sha256 is an artifact digest for reproducibility only and must not be read as a canonical Act hash. Nothing here is admitted truth."
+}
