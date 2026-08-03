@@ -1,0 +1,47 @@
+{
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "ECOSYSTEM.md tags the `CLI / HTTP / MCP / ACP` door row as `[built]`, but the MCP surface is read-only (no write tools) and the tool spec is a design draft",
+  "when": {
+    "registered_at": "2026-08-03T17:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "kind": "memory",
+    "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab-doc-audit)",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "medium",
+      "confirmed"
+    ],
+    "doc_audit": {
+      "request": "doc-audit",
+      "finding_slug": "f9-ecosystem-doors-mcp-built-tag",
+      "drift_type": "stale_status_tag / planned-as-verified / fake_green",
+      "severity": "medium",
+      "expected": "`[built]` means 'runs today' (CORPUS/ECOSYSTEM.md:7). The MCP door as documented elsewhere is `lab mcp --read-only` exposing exactly five read tools (lab.read, lab.tail, lab.clock_now, lab.budget, lab.queue), with HANDOFF.md:50 stating 'The MCP server is read-only; no write tools yet', and 09_processes/lab/MCP_TOOLS.md:3 declaring itself 'a design draft, not a running specification' with open questions still unresolved at :64-68.",
+      "found": "CORPUS/ECOSYSTEM.md:84 tags the whole door row 'CLI / HTTP / MCP / ACP — all converge on the one gate' as `[built]`, i.e. all four adapters run today. Two of the four are not evidenced in-repo: ACP (see F7) and the MCP write path (candidates in) — an MCP door that cannot carry candidates to the gate does not 'converge on the one gate' in the sense the row claims.",
+      "evidence_refs": [
+        "CORPUS/ECOSYSTEM.md:84"
+      ],
+      "counter_evidence_refs": [
+        "CORPUS/ECOSYSTEM.md:7",
+        "HANDOFF.md:29-37",
+        "HANDOFF.md:50",
+        "09_processes/lab/MCP_TOOLS.md:3",
+        "09_processes/lab/MCP_TOOLS.md:64-68"
+      ],
+      "confirmed": true,
+      "note": "New this week. Split out from F7 (which covers the ACP tag on :85) because the MCP half has its own, independent counter-evidence and its own remediation. Same family as F4 (invented MCP write wiring): F4 is the invented tool table, F9 is the status tag that blesses it. Register-only; the honest tag is `[partial]` (read path proven, write path absent). HTTP door not assessed — no in-repo evidence either way, so it is not part of this finding.",
+      "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+    }
+  },
+  "content_hash": "sha256:a9236ebb5af2076f69dab76ba38eef9ebcde53b48adcabc4f7788ea59e35d193",
+  "id": "sha256:a9236ebb5af2076f69dab76ba38eef9ebcde53b48adcabc4f7788ea59e35d193"
+}
