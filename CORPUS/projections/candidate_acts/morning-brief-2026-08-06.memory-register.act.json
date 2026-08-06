@@ -1,0 +1,130 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-38a4e9cf689c43b2998bd438c3f4d653",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-08-06",
+  "when": "2026-08-06T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-38a4e9cf689c43b2998bd438c3f4d653",
+  "playbook": "lab-morning-brief",
+  "skill": "lab-read-first",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-08-06.md",
+  "source_file_sha256": "dd8d38cd51e1dab42109c68760abb7384c0701f4d83af2bf26acfd8402fbef9e",
+  "source_file_sha256_note": "artifact digest of the markdown bytes as authored; NOT a canonical tuple_hash or content_hash over Act slots. No JCS hashing was performed.",
+  "observation_window": "2026-08-05T13:00:00Z/2026-08-06T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "no lab/supabase/psql binary on PATH, no ledger credentials in env, and the Morning Brief automation attaches no MCP servers to triggered sessions",
+  "ledger_access_finding_new_this_cycle": "the org-level Supabase MCP server is installed AND enabled (installation_scope org) per list_integrations, but none of the 6 automations attach it; the ledger gap is a configuration gap (tools.mcp_servers), not a missing capability",
+  "evidence_surfaces": [
+    "git",
+    "github_api",
+    "devin_automation_manage",
+    "devin_playbook_manage",
+    "list_integrations",
+    "devin_session_search (403)",
+    "devin_schedule_manage (403)"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "standalone Santo-Andre-Laboratory/CORPUS returns HTTP 404 again; org listing returns exactly ATLAS, AUTOMATION, DOCS (public), PROJECTIONS; corpus lives in DOCS/CORPUS/",
+  "total_commits_24h": 1,
+  "in_window_commits": [
+    "b412d94 @ 2026-08-05T13:05:32Z - morning brief projection 2026-08-05 (branch devin/1785935044-lab-morning-brief-2026-08-05, PR #48)"
+  ],
+  "commits_on_main_in_window": 0,
+  "main_branch_head": "958b9ec (initial commit, 2026-06-21) - unchanged, ~46 days",
+  "remote_branches_docs": 50,
+  "repo_tips": {
+    "DOCS": "958b9ec @ 2026-06-21",
+    "PROJECTIONS": "e12f6cb @ 2026-06-22",
+    "AUTOMATION": "9b16775 @ 2026-06-21",
+    "ATLAS": "d3e1e57 @ 2026-06-17"
+  },
+  "open_prs": 48,
+  "merged_prs": 0,
+  "closed_unmerged_prs": 0,
+  "backlog_prev_cycle": 47,
+  "backlog_change_in_window": 1,
+  "in_window_prs": [
+    "#48 @ 2026-08-05T13:05:57Z morning brief projection 2026-08-05"
+  ],
+  "pr_reviews_checked_this_cycle": "0 reviews on DOCS #48 (gh api pulls/48/reviews returns []); #1-#47 verified 0 in prior cycles",
+  "days_since_last_admission": "~46 (none ever)",
+  "ci_configured": false,
+  "ci_status_observed": "no .github/workflows directory in any of the 4 repos; gh api repos/DOCS/commits/main/check-runs returns total_count 0",
+  "run_folder_new_this_cycle": false,
+  "run_folder_note": "no new run folder in-window. main has no CORPUS/audit/runs/ directory at all; audit run folders exist only on their unmerged audit branches (latest b1b5aab = 2026-08-03 run, PR #46). No hashes were recomputed and no admission was performed.",
+  "secret_exposure_finding": {
+    "severity": "high",
+    "path": "DOCS/.devin/config.local.json",
+    "tracked_on_main": true,
+    "blob_sha": "fafe705fa80330bd8e43829d6aac1464a40e8723 (unchanged vs prior cycles)",
+    "introduced_in": "958b9ec (initial commit, 2026-06-21)",
+    "repo_visibility": "public (the only public repo in the org)",
+    "content": "mcpServers.devin-platform: url https://mcp.devin.ai/mcp with an Authorization header (value redacted, not printed, not copied)",
+    "state_vs_prior_cycle": "byte-identical; routed to Dan as decision 1 by the 2026-08-03, 08-04 and 08-05 briefs; no remediation evidenced ~46 days after introduction",
+    "verified_here_by": "git ls-files -s (blob hash) + redacted key-path dump (/mcpServers/devin-platform/headers/Authorization) + git log -1 -- path + gh repo list visibility",
+    "action_taken_by_this_session": "none - no rotation, no deletion, no history rewrite, no .gitignore change; re-routed to Dan as decision 1",
+    "unknown": "whether the credential is still valid and whether it was ever fetched or used by a third party; no access-log surface available"
+  },
+  "doc_drift_spot_checks_on_main": [
+    "00_STRUCTURE.md still reads 'Meu-Lab - Estrutura Geral' and '309 arquivos uteis' (matches audit F8)"
+  ],
+  "automation_inventory": {
+    "count_enabled": 6,
+    "all_created_by": "danvoulez",
+    "mcp_servers_attached": "none on any of the 6, while the org has the Supabase MCP server installed and enabled",
+    "in_window_fires_evidenced": [
+      "auto-8b82c1aa14ad46738db75766eb47eb85 Santo Andre - Lab Pulse: last invocation 2026-08-06T12:01:20Z (succeeded), rrule FREQ=HOURLY;INTERVAL=6, no observable artifact",
+      "auto-0ab89ae8e202422aa600b9b66d0a222b CORPUS - Morning Brief: last invocation 2026-08-06T13:00:34Z (succeeded) = this session"
+    ],
+    "in_window_commits_all_attributed": true,
+    "dead_references": [
+      "auto-8b82c1aa14ad46738db75766eb47eb85 Santo Andre - Lab Pulse: prompt instructs 'clone lab-bootstrap' (Santo-Andre-Laboratory/lab-bootstrap -> HTTP 404, no Lab-owned match in GitHub search) AND invokes macro !war_room, which no playbook exposes - the actual macro is !lab_war_room (playbook-85e2d29730c04187b4a329b3ce9755f1 'Lab Morning War Room'). The macro mismatch is NEW this cycle.",
+      "auto-c702967bb2f84525b5bbd008c05ef4bc CORPUS - PR Opened -> Verification (filter repository.full_name == Santo-Andre-Laboratory/CORPUS -> 404; last invocation still 2026-06-16T04:10:08Z; 0 reviews across 48 DOCS PRs)",
+      "auto-81f4d9313f634a21a07678a78ff8fbc8 CORPUS - CI Failure Investigation (same 404 filter; no invocation exposed)",
+      "auto-cb85040954fa496f8e2d15e752c15601 CORPUS - Release Tag -> Evidence Bundle (same 404 filter; no invocation exposed)"
+    ],
+    "war_room_playbook_note": "the Lab Morning War Room playbook's operational steps require 'lab ping' and 'lab tail'; no lab binary exists on these sessions, so even a corrected macro would not resolve Pulse's first executable step"
+  },
+  "session_inventory_readable": false,
+  "session_inventory_error": "devin_session_search -> HTTP 403, missing required permission org.sessions.view (attempted this cycle for the 24h window)",
+  "schedule_inventory_readable": false,
+  "schedule_inventory_error": "devin_schedule_manage list -> HTTP 403, missing required permission org.schedules.manage",
+  "cards": [
+    "Card 1 - Decision (new evidence): the ledger door is installed but unattached - the org's Supabase MCP server is installed and enabled at org scope while all 6 automations report MCP servers (none), so playbook step 2 (query logline_acts) cannot run by configuration; attaching a privileged write tool to unattended loops is a reviewed decision, so nothing was changed here",
+    "Card 2 - Blocker (carried, high, fourth consecutive cycle): Authorization header for mcp.devin.ai still tracked in DOCS/.devin/config.local.json on main of the org's only public repo, blob byte-identical ~46 days after the 2026-06-21 initial commit; hygiene must precede wiring more privileged tooling to loops",
+    "Card 3 - Ghost (carried, narrowed): Lab Pulse reports 'succeeded' through two dead references in one prompt (404 clone target + non-existent !war_room macro) and its per-fire outcome is now explicitly permission-denied (org.sessions.view 403)"
+  ],
+  "decisions_for_dan": [
+    "Rotate the exposed Devin MCP token and untrack .devin/config.local.json today; rotation is the only step that ends exposure; blob unchanged across four briefs on the org's only public repo",
+    "Attach the already-installed Supabase MCP server to the Morning Brief (and Drift Audit) automation, read-scoped if possible, or state that the brief is intentionally git-only; do it after the rotation since it hands privileged data tooling to unattended loops; related access asks are org.sessions.view and org.schedules.manage",
+    "Fix or disable the four mis-pointed automations (repoint Verification/CI-Failure/Release-Tag from Santo-Andre-Laboratory/CORPUS to DOCS; give Lab Pulse an existing target and the correct macro !lab_war_room, or disable it) and declare the backlog/Gate policy for the 48 open, 0 admitted PRs with main frozen ~46 days and PR #46's 19 hashed act.json records still off-main"
+  ],
+  "ghosts": [
+    "ghost.token-exposure-window.2026-06-21-to-2026-08-06 - carried; ~46 days public, unrotated; third-party use unknown, absence of incident is not evidence of none",
+    "ghost.ledger-window-unreadable.2026-08-06 - in-window Act movement unknown, not zero; cause now identified as unattached tooling rather than missing capability",
+    "ghost.lab-pulse-invisible-work.2026-06-to-08 - NARROWED AGAIN: two dead references in one prompt (404 repo + unmatched macro); per-fire outcome permission-denied (403)",
+    "ghost.brief-cadence-gap.2026-07-31-to-2026-08-01 - carried; fire status still unreadable (403 x2)",
+    "ghost.synthesis-trigger.2026-08-03 - pre-window; no matching automation among the 6",
+    "ghost.da-001-origin.2026-07-26 - still open; session-level read access now explicitly 403",
+    "ghost.privilege-sequencing.2026-08-06 - the remedy for Card 1 attaches a privileged write tool (SQL execute, migrations) to unattended loops while an exposed platform credential is unresolved; sequencing and read-scoping are unresolved"
+  ],
+  "external_consequences_created": "none",
+  "admission_claimed": false,
+  "no_docs_edited": true,
+  "AUX_notes": "Projection candidate produced under playbook lab-morning-brief with skill lab-read-first. Automation configuration, integration status and last-invocation timestamps are platform metadata, not Lab admission: 'succeeded' means a session ran, not that any artifact was produced - demonstrated again this cycle by Lab Pulse, whose clone target does not exist and whose macro does not resolve. Only the last invocation per automation is exposed; session and schedule inventories are 403, so this brief can under-report Lab activity by construction. Headline findings: (1) the ledger gap is configuration, not capability - the Supabase MCP server is installed and enabled org-wide but attached to none of the 6 automations; (2) Lab Pulse's prompt has a second dead reference (macro !war_room does not exist; actual !lab_war_room); (3) the exposed mcp.devin.ai credential is byte-identical ~46 days after introduction and across four routed decisions. The exposed token value was never printed, copied, stored or transmitted by this session. source_file_sha256 is an artifact digest for reproducibility only and must not be read as a canonical Act hash. Nothing here is admitted truth."
+}
