@@ -1,0 +1,55 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:santo-andre-doc-drift-audit",
+  "did": "observed_doc_drift",
+  "this": "doc_audit.drift.structure_inventory_and_layer_ranges_stale",
+  "when": "2026-08-09T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "kind": "doc_audit",
+  "finding_id": "DRIFT-008",
+  "drift_class": "stale_inventory_claim",
+  "severity": "low",
+  "verdict": "confirmed",
+  "summary": "00_STRUCTURE.md claims '309 arquivos uteis. Sem lixo.' The repository tracks 313 files, the tree omits 17_LAB_FOUNDERS_GUIDE.md and HANDOFF.md, and tracks test_hello.txt whose entire content is 'hello'. The Belief Layer heading says (00-08, 11) while listing 12-16, and 12_TERMINOLOGY_TRANSITION.md says root doctrine is 'Root docs (00-11)' although 12-17 exist.",
+  "repo": "Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "registered_at": "2026-08-09T23:00:00Z",
+  "evidence_refs": [
+    "00_STRUCTURE.md:3",
+    "00_STRUCTURE.md:10-25",
+    "12_TERMINOLOGY_TRANSITION.md:14",
+    "cmd: git ls-files | wc -l -> 313",
+    "cmd: cat test_hello.txt -> hello"
+  ],
+  "subject_files": [
+    "00_STRUCTURE.md",
+    "12_TERMINOLOGY_TRANSITION.md",
+    "test_hello.txt"
+  ],
+  "subject_file_hashes": {
+    "00_STRUCTURE.md": "d7394e09f3f65e670e2ffde7b99f660924e913b9ada2cd91615820c07ed54af3",
+    "12_TERMINOLOGY_TRANSITION.md": "a59a056ec0522730837b8fb3e82eeef5b1721b26453716fa08d5fa612593a06b",
+    "test_hello.txt": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824"
+  },
+  "source": "lab-doc-audit skill via !lab_doc_drift_audit",
+  "devin_session": "https://app.devin.ai/sessions/7e31dfb8cd064589a52cb3e3eb53d1e5",
+  "tags": [
+    "doc_audit",
+    "drift",
+    "stale_inventory_claim",
+    "low"
+  ],
+  "notes": "Memory only. No document was modified by this record and no truth is admitted. Remediation requires a separate Lab decision.",
+  "hashes": {
+    "tuple_hash": "72841289da00f81bba5d5c728ff579153f5875ac90676e82e5eb799ee51ff17d",
+    "content_hash": "714944ef8fc176f9a38f644ac857f4895b6583eb36c527c0bbb80a0255e00eaf",
+    "algorithm": "sha256"
+  },
+  "id": "714944ef8fc176f9a38f644ac857f4895b6583eb36c527c0bbb80a0255e00eaf"
+}

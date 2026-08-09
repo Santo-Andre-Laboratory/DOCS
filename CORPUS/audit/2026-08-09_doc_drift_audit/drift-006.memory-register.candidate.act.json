@@ -1,0 +1,51 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:santo-andre-doc-drift-audit",
+  "did": "observed_doc_drift",
+  "this": "doc_audit.drift.mcp_table_cites_missing_projection_build_contract",
+  "when": "2026-08-09T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "kind": "doc_audit",
+  "finding_id": "DRIFT-006",
+  "drift_class": "reference_to_nonexistent_contract",
+  "severity": "medium",
+  "verdict": "confirmed",
+  "summary": "The MCP tool table binds lab.projection_build to the contract file projection-build.v1.md, which does not exist. PROCESS_CATALOG.md lists projection-build.v1 and external-effect-airlock.v1 as draft with no contract document, so the documented tool has no contract to enforce.",
+  "repo": "Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "registered_at": "2026-08-09T23:00:00Z",
+  "evidence_refs": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:355",
+    "09_processes/lab/PROCESS_CATALOG.md:55-63",
+    "cmd: ls 09_processes/lab/processes -> no projection-build.v1.md, no external-effect-airlock.v1.md"
+  ],
+  "subject_files": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md",
+    "09_processes/lab/PROCESS_CATALOG.md"
+  ],
+  "subject_file_hashes": {
+    "13_DEVIN_WEB_LAB_INTEGRATION.md": "d668dd0173c48cfe6bba2f09bdf3c688d99710b8c76cf05f8b82a484f284bfe2",
+    "09_processes/lab/PROCESS_CATALOG.md": "452e142cbc690a56f713faa0de23e7b7c9acdc9d6f9677ed28b546b847812b7e"
+  },
+  "source": "lab-doc-audit skill via !lab_doc_drift_audit",
+  "devin_session": "https://app.devin.ai/sessions/7e31dfb8cd064589a52cb3e3eb53d1e5",
+  "tags": [
+    "doc_audit",
+    "drift",
+    "reference_to_nonexistent_contract",
+    "medium"
+  ],
+  "notes": "Memory only. No document was modified by this record and no truth is admitted. Remediation requires a separate Lab decision.",
+  "hashes": {
+    "tuple_hash": "41072eccb1a4678151124d43dcaee45c90f675b7ac298b4f3e9808b3088db541",
+    "content_hash": "7c34268944f648667753e2219ce5d4d92ea58a6e979c90d1637ee8099c652457",
+    "algorithm": "sha256"
+  },
+  "id": "7c34268944f648667753e2219ce5d4d92ea58a6e979c90d1637ee8099c652457"
+}

@@ -1,0 +1,54 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:santo-andre-doc-drift-audit",
+  "did": "observed_doc_drift",
+  "this": "doc_audit.drift.nonexistent_repo_santo_andre_laboratory_meu_lab",
+  "when": "2026-08-09T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "kind": "doc_audit",
+  "finding_id": "DRIFT-004",
+  "drift_class": "invented_wiring",
+  "severity": "high",
+  "verdict": "confirmed",
+  "summary": "Automation and bridge wiring is documented against the GitHub repository Santo-Andre-Laboratory/Meu-Lab, which does not exist. GET /repos/Santo-Andre-Laboratory/Meu-Lab returns HTTP 404 and the org contains DOCS, PROJECTIONS, AUTOMATION, ATLAS. This canonical documentation lives in Santo-Andre-Laboratory/DOCS. Automations created from these tables would never fire.",
+  "repo": "Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "registered_at": "2026-08-09T23:00:00Z",
+  "evidence_refs": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:210",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:251-253",
+    "14_LAB_ACP_AGENT_PLAN.md:185",
+    "14_LAB_ACP_AGENT_PLAN.md:197",
+    "cmd: gh api repos/Santo-Andre-Laboratory/Meu-Lab -> HTTP 404 Not Found",
+    "cmd: gh repo list Santo-Andre-Laboratory -> DOCS, PROJECTIONS, AUTOMATION, ATLAS"
+  ],
+  "subject_files": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md",
+    "14_LAB_ACP_AGENT_PLAN.md"
+  ],
+  "subject_file_hashes": {
+    "13_DEVIN_WEB_LAB_INTEGRATION.md": "d668dd0173c48cfe6bba2f09bdf3c688d99710b8c76cf05f8b82a484f284bfe2",
+    "14_LAB_ACP_AGENT_PLAN.md": "bd08a1a55afe05b52988ec667e768758ba5af9019337d010c208cce7b58928c9"
+  },
+  "source": "lab-doc-audit skill via !lab_doc_drift_audit",
+  "devin_session": "https://app.devin.ai/sessions/7e31dfb8cd064589a52cb3e3eb53d1e5",
+  "tags": [
+    "doc_audit",
+    "drift",
+    "invented_wiring",
+    "high"
+  ],
+  "notes": "Memory only. No document was modified by this record and no truth is admitted. Remediation requires a separate Lab decision.",
+  "hashes": {
+    "tuple_hash": "153c86ca9bd982dfbe1ad466c11593312d2126ffc6b955c6280070b98bd69ba4",
+    "content_hash": "3db393e66c0e7ddd8e02b00f26129fa7ffa2a6580b1ae18a93c3cef06ece40c7",
+    "algorithm": "sha256"
+  },
+  "id": "3db393e66c0e7ddd8e02b00f26129fa7ffa2a6580b1ae18a93c3cef06ece40c7"
+}
