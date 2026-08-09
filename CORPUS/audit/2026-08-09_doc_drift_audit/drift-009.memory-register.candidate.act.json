@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:santo-andre-doc-drift-audit",
+  "did": "observed_doc_drift",
+  "this": "doc_audit.drift.duplicate_section_number_2_5",
+  "when": "2026-08-09T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "kind": "doc_audit",
+  "finding_id": "DRIFT-009",
+  "drift_class": "document_structure_defect",
+  "severity": "low",
+  "verdict": "confirmed",
+  "summary": "13_DEVIN_WEB_LAB_INTEGRATION.md numbers two different sections 2.5: '### 2.5 Sessions' inside section 2, and a top-level '## 2.5 Single Ledger' placed after 2.7, which breaks reading order.",
+  "repo": "Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "registered_at": "2026-08-09T23:00:00Z",
+  "evidence_refs": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:47",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:62"
+  ],
+  "subject_files": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md"
+  ],
+  "subject_file_hashes": {
+    "13_DEVIN_WEB_LAB_INTEGRATION.md": "d668dd0173c48cfe6bba2f09bdf3c688d99710b8c76cf05f8b82a484f284bfe2"
+  },
+  "source": "lab-doc-audit skill via !lab_doc_drift_audit",
+  "devin_session": "https://app.devin.ai/sessions/7e31dfb8cd064589a52cb3e3eb53d1e5",
+  "tags": [
+    "doc_audit",
+    "drift",
+    "document_structure_defect",
+    "low"
+  ],
+  "notes": "Memory only. No document was modified by this record and no truth is admitted. Remediation requires a separate Lab decision.",
+  "hashes": {
+    "tuple_hash": "be5bc9e4489c25a8270755d3906e94c348b2289a2a5265b1f9c6dec42ef2e1fd",
+    "content_hash": "7d75473c1bd129025dcc64e9d21e5dc42b1e74e280f8110c73f85d9f3e628139",
+    "algorithm": "sha256"
+  },
+  "id": "7d75473c1bd129025dcc64e9d21e5dc42b1e74e280f8110c73f85d9f3e628139"
+}

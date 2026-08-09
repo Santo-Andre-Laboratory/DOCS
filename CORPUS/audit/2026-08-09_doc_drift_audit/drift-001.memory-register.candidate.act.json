@@ -1,0 +1,52 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:santo-andre-doc-drift-audit",
+  "did": "observed_doc_drift",
+  "this": "doc_audit.drift.current_runnable_lists_deprecated_devin_session",
+  "when": "2026-08-09T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "kind": "doc_audit",
+  "finding_id": "DRIFT-001",
+  "drift_class": "removed_process_referenced",
+  "severity": "high",
+  "verdict": "confirmed",
+  "summary": "CURRENT_RUNNABLE_PROCESSES.md lists activate.devin_session.v1 as active and runnable now, and omits activate.route_to_devin.v1 entirely. PROCESS_CATALOG.md marks devin_session.v1 deprecated ('Do not activate new records against these') and route_to_devin.v1 active.",
+  "repo": "Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "registered_at": "2026-08-09T23:00:00Z",
+  "evidence_refs": [
+    "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:17",
+    "09_processes/lab/PROCESS_CATALOG.md:19-21",
+    "09_processes/lab/PROCESS_CATALOG.md:65-71",
+    "09_processes/lab/processes/route-to-devin.v1.md:137"
+  ],
+  "subject_files": [
+    "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md",
+    "09_processes/lab/PROCESS_CATALOG.md"
+  ],
+  "subject_file_hashes": {
+    "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md": "fd121ccd6682bea81bbc7e83c5311e2263f18efa1db6e5ab4a3654f28b1321a0",
+    "09_processes/lab/PROCESS_CATALOG.md": "452e142cbc690a56f713faa0de23e7b7c9acdc9d6f9677ed28b546b847812b7e"
+  },
+  "source": "lab-doc-audit skill via !lab_doc_drift_audit",
+  "devin_session": "https://app.devin.ai/sessions/7e31dfb8cd064589a52cb3e3eb53d1e5",
+  "tags": [
+    "doc_audit",
+    "drift",
+    "removed_process_referenced",
+    "high"
+  ],
+  "notes": "Memory only. No document was modified by this record and no truth is admitted. Remediation requires a separate Lab decision.",
+  "hashes": {
+    "tuple_hash": "f8a951aedeb307310b479ebb2e78bc598c6cf258643ec6229db1b667bbbd3771",
+    "content_hash": "b8f569234e5921267c6fdde5edbc2b0f9c2f75370778757d50efedf396ff17f3",
+    "algorithm": "sha256"
+  },
+  "id": "b8f569234e5921267c6fdde5edbc2b0f9c2f75370778757d50efedf396ff17f3"
+}

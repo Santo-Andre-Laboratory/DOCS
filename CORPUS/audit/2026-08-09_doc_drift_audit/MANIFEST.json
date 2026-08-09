@@ -1,0 +1,122 @@
+{
+  "audit": "santo-andre documentation drift audit",
+  "playbook": "!lab_doc_drift_audit",
+  "preceded_by": "!lab_read_first",
+  "observed_at": "2026-08-09T23:00:00Z",
+  "completed_at": "2026-08-09T23:50:00Z",
+  "repo": "Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "receipt_version": "logline.receipt.v0",
+  "hash_rule": "sha256(jcs-rfc8785(receipt)) per pinned canon derivations",
+  "ledger_written": false,
+  "ledger_write_blocked_by": "supabase project ipfbjwhnhgbxoynqmfxz reports status INACTIVE; see GHOST-001",
+  "records": [
+    {
+      "finding_id": "DRIFT-001",
+      "file": "CORPUS/audit/2026-08-09_doc_drift_audit/drift-001.memory-register.candidate.act.json",
+      "process": "activate.memory_register.v1",
+      "content_hash": "b8f569234e5921267c6fdde5edbc2b0f9c2f75370778757d50efedf396ff17f3",
+      "tuple_hash": "f8a951aedeb307310b479ebb2e78bc598c6cf258643ec6229db1b667bbbd3771",
+      "verdict": "confirmed",
+      "severity": "high",
+      "drift_class": "removed_process_referenced"
+    },
+    {
+      "finding_id": "DRIFT-002",
+      "file": "CORPUS/audit/2026-08-09_doc_drift_audit/drift-002.memory-register.candidate.act.json",
+      "process": "activate.memory_register.v1",
+      "content_hash": "29c7bf4ec13deeb70cf27b5d923519b4715e8ec9bd1e4a95b1c86ffe3de1d006",
+      "tuple_hash": "c95b173c087b711cabfac4576f6d5f114e79e08e492834ae91441bd2d2ba27df",
+      "verdict": "confirmed",
+      "severity": "medium",
+      "drift_class": "stale_forward_looking_claim"
+    },
+    {
+      "finding_id": "DRIFT-003",
+      "file": "CORPUS/audit/2026-08-09_doc_drift_audit/drift-003.memory-register.candidate.act.json",
+      "process": "activate.memory_register.v1",
+      "content_hash": "40013aaa60128e30fc5294168c9b72fe6e72f559c4ade8ea126e7ea53f35887d",
+      "tuple_hash": "f9dbe8aefe0cb23bb0cd6e0eb152731e94fe129db801289e9431ec8f714a338e",
+      "verdict": "confirmed",
+      "severity": "high",
+      "drift_class": "contradictory_source_of_truth"
+    },
+    {
+      "finding_id": "DRIFT-004",
+      "file": "CORPUS/audit/2026-08-09_doc_drift_audit/drift-004.memory-register.candidate.act.json",
+      "process": "activate.memory_register.v1",
+      "content_hash": "3db393e66c0e7ddd8e02b00f26129fa7ffa2a6580b1ae18a93c3cef06ece40c7",
+      "tuple_hash": "153c86ca9bd982dfbe1ad466c11593312d2126ffc6b955c6280070b98bd69ba4",
+      "verdict": "confirmed",
+      "severity": "high",
+      "drift_class": "invented_wiring"
+    },
+    {
+      "finding_id": "DRIFT-005",
+      "file": "CORPUS/audit/2026-08-09_doc_drift_audit/drift-005.memory-register.candidate.act.json",
+      "process": "activate.memory_register.v1",
+      "content_hash": "a21a838bab7bb989dc4b190cc49d4a0c410418049f95ee0e2d97ff195afa7e2f",
+      "tuple_hash": "a06485307520cd8240c44faa5ae89a42a5c9f851f6d084c00d33b0c5d5f423f5",
+      "verdict": "confirmed",
+      "severity": "high",
+      "drift_class": "canon_shape_violation"
+    },
+    {
+      "finding_id": "DRIFT-006",
+      "file": "CORPUS/audit/2026-08-09_doc_drift_audit/drift-006.memory-register.candidate.act.json",
+      "process": "activate.memory_register.v1",
+      "content_hash": "7c34268944f648667753e2219ce5d4d92ea58a6e979c90d1637ee8099c652457",
+      "tuple_hash": "41072eccb1a4678151124d43dcaee45c90f675b7ac298b4f3e9808b3088db541",
+      "verdict": "confirmed",
+      "severity": "medium",
+      "drift_class": "reference_to_nonexistent_contract"
+    },
+    {
+      "finding_id": "DRIFT-007",
+      "file": "CORPUS/audit/2026-08-09_doc_drift_audit/drift-007.memory-register.candidate.act.json",
+      "process": "activate.memory_register.v1",
+      "content_hash": "b1bff017f1b6d18843a1d34eb8c88c7d349f189de0be5d36ffe00ab538946a0d",
+      "tuple_hash": "7b824fa21c900071723e5f3ea06ee1da234b0dffbabad353e320f1deea4ecfdf",
+      "verdict": "confirmed",
+      "severity": "medium",
+      "drift_class": "unrunnable_declared_wiring"
+    },
+    {
+      "finding_id": "DRIFT-008",
+      "file": "CORPUS/audit/2026-08-09_doc_drift_audit/drift-008.memory-register.candidate.act.json",
+      "process": "activate.memory_register.v1",
+      "content_hash": "714944ef8fc176f9a38f644ac857f4895b6583eb36c527c0bbb80a0255e00eaf",
+      "tuple_hash": "72841289da00f81bba5d5c728ff579153f5875ac90676e82e5eb799ee51ff17d",
+      "verdict": "confirmed",
+      "severity": "low",
+      "drift_class": "stale_inventory_claim"
+    },
+    {
+      "finding_id": "DRIFT-009",
+      "file": "CORPUS/audit/2026-08-09_doc_drift_audit/drift-009.memory-register.candidate.act.json",
+      "process": "activate.memory_register.v1",
+      "content_hash": "7d75473c1bd129025dcc64e9d21e5dc42b1e74e280f8110c73f85d9f3e628139",
+      "tuple_hash": "be5bc9e4489c25a8270755d3906e94c348b2289a2a5265b1f9c6dec42ef2e1fd",
+      "verdict": "confirmed",
+      "severity": "low",
+      "drift_class": "document_structure_defect"
+    },
+    {
+      "finding_id": "GHOST-001",
+      "file": "CORPUS/audit/2026-08-09_doc_drift_audit/ghost-001.memory-register.candidate.act.json",
+      "process": "activate.memory_register.v1",
+      "content_hash": "2f5ad2f43da1201dd8b68f3ecf08769ca0e903e8569318a18e9126df252391fe",
+      "tuple_hash": "f7bbf0633e6d55a93e4e14105a903d439714fa7631a1c49a39c8bca91a6d34ba",
+      "verdict": "unverifiable",
+      "severity": "blocking",
+      "drift_class": "evidence_gap"
+    }
+  ],
+  "evidence_closure": {
+    "file": "CORPUS/audit/2026-08-09_doc_drift_audit/evidence-closure.candidate.act.json",
+    "process": "activate.evidence_closure.v1",
+    "status": "pending_completion",
+    "content_hash": "c0daeece3c3009f563d0098be8cd5daba1393708fe2aedb09ba559e9c640e50c",
+    "tuple_hash": "9d33059848f5f7e5cf3e762118652b436cd23c88d097da1a3330827b4c6d9909"
+  }
+}

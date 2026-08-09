@@ -1,0 +1,55 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:santo-andre-doc-drift-audit",
+  "did": "observed_doc_drift",
+  "this": "doc_audit.drift.schedule_declarations_disagree_with_playbook_macros",
+  "when": "2026-08-09T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "kind": "doc_audit",
+  "finding_id": "DRIFT-007",
+  "drift_class": "unrunnable_declared_wiring",
+  "severity": "medium",
+  "verdict": "confirmed",
+  "summary": "Local schedule declarations reference playbooks !lab-doc-audit and !lab-morning-brief. Devin macros are '!' followed by word characters, so hyphenated macros cannot resolve; the canonical macros in section 5.1 are !lab_doc_drift_audit and !lab_morning_brief. Cron and timezone also disagree: section 6.5 declares daily 9:00 UTC and weekly Sunday 23:00 UTC, the JSON files declare 08:30 daily and Monday 10:00 Europe/Lisbon.",
+  "repo": "Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "registered_at": "2026-08-09T23:00:00Z",
+  "evidence_refs": [
+    "CORPUS/devin/schedules/weekly_doc_drift_audit.schedule.json:6",
+    "CORPUS/devin/schedules/daily_morning_brief.schedule.json:6",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:169-173",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:239-241",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:291"
+  ],
+  "subject_files": [
+    "CORPUS/devin/schedules/weekly_doc_drift_audit.schedule.json",
+    "CORPUS/devin/schedules/daily_morning_brief.schedule.json",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md"
+  ],
+  "subject_file_hashes": {
+    "CORPUS/devin/schedules/weekly_doc_drift_audit.schedule.json": "1abc8a793d23105dcb5bf2a33bb9665e57caf473c0c6ddd124af4c0cf328660d",
+    "CORPUS/devin/schedules/daily_morning_brief.schedule.json": "07d3263851f2f737884b5ad93d2df9859175814bb3bba33c9e94b756d992eb6b",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md": "d668dd0173c48cfe6bba2f09bdf3c688d99710b8c76cf05f8b82a484f284bfe2"
+  },
+  "source": "lab-doc-audit skill via !lab_doc_drift_audit",
+  "devin_session": "https://app.devin.ai/sessions/7e31dfb8cd064589a52cb3e3eb53d1e5",
+  "tags": [
+    "doc_audit",
+    "drift",
+    "unrunnable_declared_wiring",
+    "medium"
+  ],
+  "notes": "Memory only. No document was modified by this record and no truth is admitted. Remediation requires a separate Lab decision.",
+  "hashes": {
+    "tuple_hash": "7b824fa21c900071723e5f3ea06ee1da234b0dffbabad353e320f1deea4ecfdf",
+    "content_hash": "b1bff017f1b6d18843a1d34eb8c88c7d349f189de0be5d36ffe00ab538946a0d",
+    "algorithm": "sha256"
+  },
+  "id": "b1bff017f1b6d18843a1d34eb8c88c7d349f189de0be5d36ffe00ab538946a0d"
+}

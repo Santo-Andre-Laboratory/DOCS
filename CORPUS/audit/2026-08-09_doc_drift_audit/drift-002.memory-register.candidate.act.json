@@ -1,0 +1,58 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:santo-andre-doc-drift-audit",
+  "did": "observed_doc_drift",
+  "this": "doc_audit.drift.examples_target_deprecated_devin_session_process",
+  "when": "2026-08-09T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "kind": "doc_audit",
+  "finding_id": "DRIFT-002",
+  "drift_class": "stale_forward_looking_claim",
+  "severity": "medium",
+  "verdict": "confirmed",
+  "summary": "Process examples still declare AUX.process = activate.devin_session.v1 and describe route-to-devin as a future possibility ('In a future version, devin-session.v1 may become route-to-devin.v1'). That transition already landed: processes/route-to-devin.v1.md exists and is active. One example is even named research-experiment.route-to-devin.md while citing the deprecated process.",
+  "repo": "Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "registered_at": "2026-08-09T23:00:00Z",
+  "evidence_refs": [
+    "09_processes/lab/examples/research-experiment.route-to-devin.md:63",
+    "09_processes/lab/examples/research-experiment.route-to-devin.md:70",
+    "09_processes/lab/examples/research-experiment.route-to-devin.md:127",
+    "09_processes/lab/examples/composition-by-hash.md:262",
+    "09_processes/lab/examples/devin-session.complete.md:21",
+    "09_processes/lab/examples/devin-session.missing-evidence.md:21"
+  ],
+  "subject_files": [
+    "09_processes/lab/examples/research-experiment.route-to-devin.md",
+    "09_processes/lab/examples/composition-by-hash.md",
+    "09_processes/lab/examples/devin-session.complete.md",
+    "09_processes/lab/examples/devin-session.missing-evidence.md"
+  ],
+  "subject_file_hashes": {
+    "09_processes/lab/examples/research-experiment.route-to-devin.md": "3c5637ac7b09fd0f5ce3b1f4b44a341eb1baf050e8e70d1940dc736b1e4ef619",
+    "09_processes/lab/examples/composition-by-hash.md": "53544e5eb3cf8383f90592798234a7eb9ba1e14d3eea76757234f2de33e108f8",
+    "09_processes/lab/examples/devin-session.complete.md": "e58bcf80dc7ccd798d5d513489217952496bf5f3e0b4ada3c1c703446fba42d6",
+    "09_processes/lab/examples/devin-session.missing-evidence.md": "c7cd77fd2eba5661ff34fdddac3118721f3849f405b85d2df45c604fc4d65b40"
+  },
+  "source": "lab-doc-audit skill via !lab_doc_drift_audit",
+  "devin_session": "https://app.devin.ai/sessions/7e31dfb8cd064589a52cb3e3eb53d1e5",
+  "tags": [
+    "doc_audit",
+    "drift",
+    "stale_forward_looking_claim",
+    "medium"
+  ],
+  "notes": "Memory only. No document was modified by this record and no truth is admitted. Remediation requires a separate Lab decision.",
+  "hashes": {
+    "tuple_hash": "c95b173c087b711cabfac4576f6d5f114e79e08e492834ae91441bd2d2ba27df",
+    "content_hash": "29c7bf4ec13deeb70cf27b5d923519b4715e8ec9bd1e4a95b1c86ffe3de1d006",
+    "algorithm": "sha256"
+  },
+  "id": "29c7bf4ec13deeb70cf27b5d923519b4715e8ec9bd1e4a95b1c86ffe3de1d006"
+}

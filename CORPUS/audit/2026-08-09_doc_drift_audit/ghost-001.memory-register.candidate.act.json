@@ -1,0 +1,52 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:santo-andre-doc-drift-audit",
+  "did": "observed_ghost_candidate",
+  "this": "doc_audit.ghost.ledger_state_unverifiable_supabase_project_inactive",
+  "when": "2026-08-09T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "kind": "doc_audit",
+  "finding_id": "GHOST-001",
+  "drift_class": "evidence_gap",
+  "severity": "blocking",
+  "verdict": "unverifiable",
+  "summary": "Ledger-state claims could not be verified. Supabase project ipfbjwhnhgbxoynqmfxz ('santoandre.database') reports status INACTIVE and every SQL call failed with 'Connection terminated due to connection timeout'. Existence of public.logline_acts, removal of public.lab_log, and the 'Pending' status of migrations/2026-06-21_drop_legacy_lab_log.sql are therefore unknown, not false. No record from this audit was written to the ledger. Preserved as doubt.",
+  "repo": "Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "registered_at": "2026-08-09T23:00:00Z",
+  "evidence_refs": [
+    "mcp supabase get_project(ipfbjwhnhgbxoynqmfxz) -> status INACTIVE",
+    "mcp supabase execute_sql -> Failed to run sql query: Connection terminated due to connection timeout",
+    "migrations/README.md:27",
+    "00_STRUCTURE.md:138"
+  ],
+  "subject_files": [
+    "migrations/README.md",
+    "00_STRUCTURE.md"
+  ],
+  "subject_file_hashes": {
+    "migrations/README.md": "df565fa78a68cac96a0bf944f36a66aa2f837f9552ff924d84830ad2552c105b",
+    "00_STRUCTURE.md": "d7394e09f3f65e670e2ffde7b99f660924e913b9ada2cd91615820c07ed54af3"
+  },
+  "source": "lab-doc-audit skill via !lab_doc_drift_audit",
+  "devin_session": "https://app.devin.ai/sessions/7e31dfb8cd064589a52cb3e3eb53d1e5",
+  "tags": [
+    "doc_audit",
+    "drift",
+    "evidence_gap",
+    "blocking"
+  ],
+  "notes": "Memory only. No document was modified by this record and no truth is admitted. Remediation requires a separate Lab decision.",
+  "hashes": {
+    "tuple_hash": "f7bbf0633e6d55a93e4e14105a903d439714fa7631a1c49a39c8bca91a6d34ba",
+    "content_hash": "2f5ad2f43da1201dd8b68f3ecf08769ca0e903e8569318a18e9126df252391fe",
+    "algorithm": "sha256"
+  },
+  "id": "2f5ad2f43da1201dd8b68f3ecf08769ca0e903e8569318a18e9126df252391fe"
+}

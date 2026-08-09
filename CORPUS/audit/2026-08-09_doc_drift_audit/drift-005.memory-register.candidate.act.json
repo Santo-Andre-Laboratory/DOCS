@@ -1,0 +1,57 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:santo-andre-doc-drift-audit",
+  "did": "observed_doc_drift",
+  "this": "doc_audit.drift.process_layer_record_shape_violates_pinned_receipt_canon",
+  "when": "2026-08-09T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "kind": "doc_audit",
+  "finding_id": "DRIFT-005",
+  "drift_class": "canon_shape_violation",
+  "severity": "high",
+  "verdict": "confirmed",
+  "summary": "The process layer documents records with a nested when object (when: {registered_at: ...}) and a nested AUX map, and no id / receipt_version / hashes / json_canonicalization. The pinned canon (logline.receipt.v0.schema.json) requires when to be a flat string slot, AUX to be top-level fields, and id + hashes + receipt_version + json_canonicalization to be present. CORPUS/.devin/rules/canon-boundary.md states the same rule: nine flat string slots, rich structure in top-level AUX. Records written from the process docs as literally shown would fail the pinned reference verifier.",
+  "repo": "Santo-Andre-Laboratory/DOCS",
+  "repo_commit": "958b9ecd01c528280adea12697216a6f0aa4ee5f",
+  "registered_at": "2026-08-09T23:00:00Z",
+  "evidence_refs": [
+    "09_processes/lab/processes/memory-register.v1.md:45-51",
+    "09_processes/lab/examples/memory-register.raw.md:9-26",
+    "09_processes/lab/REGISTER_DOCTRINE.md:14-27",
+    "external/LogLine-Foundation/conformance/schemas/logline.receipt.v0.schema.json:33-41",
+    "external/LogLine-Foundation/conformance/schemas/logline.receipt.v0.schema.json:56-62",
+    "CORPUS/.devin/rules/canon-boundary.md",
+    "cmd: node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs external/LogLine-Foundation/conformance/vectors/receipt/valid/dan-rested.json -> receipt OK"
+  ],
+  "subject_files": [
+    "09_processes/lab/processes/memory-register.v1.md",
+    "09_processes/lab/examples/memory-register.raw.md",
+    "09_processes/lab/REGISTER_DOCTRINE.md"
+  ],
+  "subject_file_hashes": {
+    "09_processes/lab/processes/memory-register.v1.md": "f2fc1592f69539ba095b8f2260e91911787002e8fdf21fc87cf4c78e5726f667",
+    "09_processes/lab/examples/memory-register.raw.md": "43def56a687cbda33017d0f5a37ac049376d11ca5a41f524c6f83c6893c907c3",
+    "09_processes/lab/REGISTER_DOCTRINE.md": "ebfd2dc6e754d2de17e011ab02a1d9fccc03e1d0237a23f9528141b82d0052ad"
+  },
+  "source": "lab-doc-audit skill via !lab_doc_drift_audit",
+  "devin_session": "https://app.devin.ai/sessions/7e31dfb8cd064589a52cb3e3eb53d1e5",
+  "tags": [
+    "doc_audit",
+    "drift",
+    "canon_shape_violation",
+    "high"
+  ],
+  "notes": "Memory only. No document was modified by this record and no truth is admitted. Remediation requires a separate Lab decision.",
+  "hashes": {
+    "tuple_hash": "a06485307520cd8240c44faa5ae89a42a5c9f851f6d084c00d33b0c5d5f423f5",
+    "content_hash": "a21a838bab7bb989dc4b190cc49d4a0c410418049f95ee0e2d97ff195afa7e2f",
+    "algorithm": "sha256"
+  },
+  "id": "a21a838bab7bb989dc4b190cc49d4a0c410418049f95ee0e2d97ff195afa7e2f"
+}
