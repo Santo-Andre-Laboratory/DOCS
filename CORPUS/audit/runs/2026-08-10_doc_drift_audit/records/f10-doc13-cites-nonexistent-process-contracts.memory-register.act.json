@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "13_DEVIN_WEB_LAB_INTEGRATION.md's MCP tool table cites `projection-build.v1.md`, a contract file that does not exist",
+  "when": "2026-08-10T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-10T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab-doc-audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "low",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-10_doc_drift_audit",
+    "finding_slug": "f10-doc13-cites-nonexistent-process-contracts",
+    "drift_type": "stale_path / missing_evidence",
+    "severity": "low",
+    "expected": "Process contracts live in 09_processes/lab/processes/*.md. A doc wiring a tool 'per projection-build.v1.md' implies that contract exists and is active.",
+    "found": "13_DEVIN_WEB_LAB_INTEGRATION.md:355 wires `lab.projection_build` 'per `projection-build.v1.md`', but 09_processes/lab/processes/ contains no projection-build.v1.md (10 contracts: TEMPLATE, devin-session, evidence-closure, github-check, memory-register, notification, research-experiment, route-to-devin, schedule-target, worker-run). PROCESS_CATALOG.md:55-60 classifies `projection-build.v1` as **Draft** — 'exists in design but not yet implemented or activated'.",
+    "evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:355"
+    ],
+    "counter_evidence_refs": [
+      "09_processes/lab/PROCESS_CATALOG.md:55-60",
+      "(09_processes/lab/processes/ contains no projection-build.v1.md)"
+    ],
+    "confirmed": true,
+    "note": "First registered 2026-08-03, re-verified at HEAD 2026-08-10. Low severity and inside the table already flagged by F4, but it is a distinct drift type (dangling path to a Draft contract, not invented behaviour) and would survive a fix that only corrected the lab_log sink. A repo-wide scan for backticked file paths found no other dangling reference outside 'Files to create' plan sections. Register-only.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "5de90196ce7cbbb54d776e98ced2a7edf63543b9d749289435a149ec8a4675c6",
+    "content_hash": "6fa3cafeadc3d042ba88850d038410ed4d144fccc6ef48a1193698571545a8c7"
+  },
+  "id": "6fa3cafeadc3d042ba88850d038410ed4d144fccc6ef48a1193698571545a8c7"
+}
