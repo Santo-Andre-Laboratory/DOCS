@@ -1,0 +1,174 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-b83e39e14f64436c82fa4aafebc92bea",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-08-10",
+  "when": "2026-08-10T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-b83e39e14f64436c82fa4aafebc92bea",
+  "playbook": "lab-morning-brief",
+  "skill": "lab-read-first",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-08-10.md",
+  "source_file_sha256": "784a6b33b0dcea2ef7ee250eca526127fe6e1b1149e3315e89152a5b415619e9",
+  "source_file_sha256_note": "artifact digest of the markdown bytes as authored; NOT a canonical tuple_hash or content_hash over Act slots. No JCS hashing was performed.",
+  "observation_window": "2026-08-09T13:00:00Z/2026-08-10T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "no lab/supabase/psql binary on PATH, no ledger credentials in env, mcp_tool list_servers returns 'No MCP servers found', and the Morning Brief automation attaches no MCP servers to triggered sessions",
+  "evidence_surfaces": [
+    "git",
+    "github_api",
+    "devin_automation_manage",
+    "list_integrations",
+    "mcp_tool list_servers (none)",
+    "devin_session_search (403)",
+    "devin_schedule_manage (403, re-attempted this cycle)"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "standalone Santo-Andre-Laboratory/CORPUS returns repository-not-found again; org listing returns exactly ATLAS, AUTOMATION, DOCS (public), PROJECTIONS; corpus lives in DOCS/CORPUS/",
+  "total_commits_24h": 3,
+  "in_window_commits": [
+    "adf702d 2026-08-09T13:06:21Z DOCS branch devin/1786280690-lab-morning-brief-2026-08-09 - morning brief projection 2026-08-09 (3 files)",
+    "c18b4af 2026-08-09T23:09:53Z DOCS branch devin/1786316993-doc-drift-audit - 2026-08-09 doc drift audit: 9 drift candidates + 1 ghost + evidence closure (14 files, +1378)",
+    "fd64749 2026-08-10T09:06:25Z DOCS branch devin/1786352785-weekly-synthesis - weekly synthesis 2026-08-10 as projection candidate (2 files, +201)"
+  ],
+  "in_window_prs": [
+    "#50 open 2026-08-09T13:07:04Z morning brief projection 2026-08-09 - 0 reviews",
+    "#51 open 2026-08-09T23:10:18Z doc drift audit 2026-08-09 - 0 reviews",
+    "#52 open 2026-08-10T09:06:44Z weekly synthesis 2026-08-10 - 0 reviews"
+  ],
+  "window_recovered_after_empty_window": "the 2026-08-09 window was the first fully empty one in the series; this window has 3 commits and 3 PRs, all in DOCS, all on branches",
+  "attribution_finding_new_this_cycle": {
+    "claim": "two of the three in-window artifacts cannot be attributed to any of the six known automations, and both report tooling those automations do not have",
+    "artifact_1": "c18b4af doc drift audit committed 2026-08-09T23:09:53Z (Sunday), while the only doc-audit automation auto-ea47f2ec2cbe4c83aa4c2253956ac634 has rrule FREQ=WEEKLY;BYDAY=MO;BYHOUR=17;BYMINUTE=0 and reports last invocation 2026-08-03T17:00:42Z - it did not fire in this window",
+    "artifact_2": "fd64749 weekly synthesis committed 2026-08-10T09:06:25Z matches no automation among the six at all",
+    "tooling_mismatch": "both artifacts state they attempted Supabase MCP calls (execute_sql, list_tables) against project ipfbjwhnhgbxoynqmfxz, while all six automations report 'MCP servers: (none)' and this session's mcp_tool list_servers returns 'No MCP servers found'",
+    "inference": "a second, unenumerated session-producing surface exists and carries privileged database tooling that the documented scheduled loops lack",
+    "alternative_reading_preserved": "equally consistent with Dan starting sessions by hand from a better-provisioned context; this is not an allegation of misuse",
+    "why_unresolvable_here": "devin_schedule_manage list -> HTTP 403 (org.schedules.manage) and devin_session_search -> HTTP 403 (org.sessions.view)",
+    "supersedes": "ghost.synthesis-trigger.2026-08-03, which recorded a single unattributed artifact"
+  },
+  "ledger_project_state_reported_not_verified": {
+    "claim_source": "PR #52 body, 10_research/Synthesis.md section 1, and CORPUS/audit/2026-08-09_doc_drift_audit/REPORT.md GHOST-001 + MANIFEST.json ledger_write_blocked_by",
+    "claim": "supabase project ipfbjwhnhgbxoynqmfxz ('santoandre.database') reports status INACTIVE; execute_sql and list_tables both failed with 'Connection terminated due to connection timeout'",
+    "verified_by_this_session": false,
+    "verification_blocker": "this session has no MCP servers attached, so the project state could not be independently checked",
+    "consequence_if_true": "attaching the already-installed Supabase MCP to the brief would not by itself make the ledger readable; the blocker sits upstream of the wiring",
+    "restore_not_attempted": "restoring a paused production database is an external effect requiring review; no restore was performed or requested by this session"
+  },
+  "commits_on_main_in_window": 0,
+  "main_branch_head": "958b9ec (initial commit, 2026-06-21) - unchanged, ~50 days",
+  "remote_branches_docs": 54,
+  "remote_branches_docs_prev_cycle": 51,
+  "repo_tips": {
+    "DOCS": "958b9ec @ 2026-06-21 (main); newest ref fd64749 @ 2026-08-10T09:06:25Z",
+    "PROJECTIONS": "e12f6cb @ 2026-06-22",
+    "AUTOMATION": "9b16775 @ 2026-06-21",
+    "ATLAS": "d3e1e57 @ 2026-06-17"
+  },
+  "docs_pushed_at": "2026-08-10T09:06:26Z (was 2026-08-06T13:06:38Z)",
+  "open_prs": 52,
+  "merged_prs": 0,
+  "closed_unmerged_prs": 0,
+  "backlog_prev_cycle": 49,
+  "backlog_change_in_window": 3,
+  "pr_reviews_checked_this_cycle": "0 reviews on DOCS #50, #51 and #52 (gh api pulls/N/reviews returns length 0 for each); #1-#49 verified 0 in prior cycles",
+  "days_since_last_admission": "~50 (none ever)",
+  "ci_configured": false,
+  "ci_status_observed": "no .github/workflows directory in any of the 4 repos; gh api repos/DOCS/commits/main/check-runs returns total_count 0",
+  "run_folder_new_this_cycle": true,
+  "run_folder_note": "one new run folder in-window: CORPUS/audit/2026-08-09_doc_drift_audit/ on branch devin/1786316993-doc-drift-audit (REPORT.md, MANIFEST.json, 9 drift memory-register candidates, 1 ghost candidate, 1 evidence-closure candidate, generate_records.py). Not on main. Hashes were NOT recomputed and the generator was NOT re-run by this session; no admission was performed.",
+  "in_window_content_summary": {
+    "doc_drift_audit_2026-08-09": "9 confirmed drifts (3 high, 3 medium, 3 low) + 1 blocking Ghost (ledger unverifiable) + 1 evidence-closure candidate in pending_completion; high items: deprecated activate.devin_session.v1 advertised as runnable, public.lab_log vs public.logline_acts both claimed as the ledger, automations/ACP bridge wired to Santo-Andre-Laboratory/Meu-Lab (404), and documented record shape failing the pinned logline.receipt.v0 canon; 0 broken relative links; no docs were changed",
+    "weekly_synthesis_2026-08-10": "0 of 10 research fronts showed movement in the 08-03..08-10 window; 9 fronts sit pre-experiment-card, 1 (pre-ghost-immune-recognition) has EXP-001 but no run folder; 6 named Ghosts including duplicate research trees at 10_research/fronts/ and CORPUS/research/fronts/ with undeclared binding copy"
+  },
+  "secret_exposure_finding": {
+    "severity": "high",
+    "path": "DOCS/.devin/config.local.json",
+    "tracked_on_main": true,
+    "blob_sha": "fafe705fa80330bd8e43829d6aac1464a40e8723 (unchanged vs prior cycles)",
+    "introduced_in": "958b9ec (initial commit, 2026-06-21)",
+    "repo_visibility": "public (the only public repo in the org; gh repo view reports visibility PUBLIC)",
+    "content": "mcpServers.devin-platform: url https://mcp.devin.ai/mcp with an Authorization header (value redacted, not printed, not copied)",
+    "state_vs_prior_cycle": "byte-identical; routed to Dan as decision 1 by the 2026-08-03, 08-04, 08-05, 08-06 and 08-09 briefs; no remediation evidenced ~50 days after introduction",
+    "verified_here_by": "git ls-files -s (blob hash) + redacted key-path dump (/mcpServers/devin-platform/headers/Authorization) + git log -1 -- path + gh repo view visibility",
+    "action_taken_by_this_session": "none - no rotation, no deletion, no history rewrite, no .gitignore change; re-routed to Dan as decision 1",
+    "unknown": "whether the credential is still valid and whether it was ever fetched or used by a third party; no access-log surface available"
+  },
+  "cadence_state": {
+    "artifacts_present": 20,
+    "series_span": "2026-07-12 through 2026-08-09",
+    "missing_dates": [
+      "2026-07-16 (Thu)",
+      "2026-07-17 (Fri)",
+      "2026-07-18 (Sat)",
+      "2026-07-24 (Fri)",
+      "2026-07-25 (Sat)",
+      "2026-07-31 (Fri)",
+      "2026-08-01 (Sat)",
+      "2026-08-07 (Fri)",
+      "2026-08-08 (Sat)"
+    ],
+    "weekday_tally": "Sun-Thu 20/22 present; Fri 0/4; Sat 0/4",
+    "status_this_cycle": "pattern held; cause still unreadable (org.sessions.view 403)"
+  },
+  "automation_inventory": {
+    "count_enabled": 6,
+    "all_created_by": "danvoulez",
+    "mcp_servers_attached": "none on all six; the org has the Supabase MCP server installed and enabled at org scope (installation mcp-installation-bf5176b6459945b9a10587dc3aca9e98)",
+    "in_window_fires_evidenced": [
+      "auto-8b82c1aa14ad46738db75766eb47eb85 Santo Andre - Lab Pulse: last invocation 2026-08-10T12:00:44Z (succeeded), rrule FREQ=HOURLY;INTERVAL=6, budget 4 per 86400s, no observable artifact",
+      "auto-0ab89ae8e202422aa600b9b66d0a222b CORPUS - Morning Brief: last invocation 2026-08-10T13:01:37Z (succeeded) = this session"
+    ],
+    "in_window_non_fires": [
+      "auto-ea47f2ec2cbe4c83aa4c2253956ac634 CORPUS - Weekly Doc Drift Audit: last invocation 2026-08-03T17:00:42Z, rrule FREQ=WEEKLY;BYDAY=MO;BYHOUR=17 - did not fire in-window, yet a doc drift audit was committed in-window"
+    ],
+    "dead_references": [
+      "auto-8b82c1aa14ad46738db75766eb47eb85 Santo Andre - Lab Pulse: prompt instructs 'Clone lab-bootstrap' (Santo-Andre-Laboratory/lab-bootstrap absent from the org listing) AND invokes macro !war_room, which no playbook exposes - the actual macro is !lab_war_room",
+      "auto-c702967bb2f84525b5bbd008c05ef4bc CORPUS - PR Opened -> Verification (filter repository.full_name == Santo-Andre-Laboratory/CORPUS -> 404; 0 reviews across 52 DOCS PRs)",
+      "auto-81f4d9313f634a21a07678a78ff8fbc8 CORPUS - CI Failure Investigation (same 404 filter)",
+      "auto-cb85040954fa496f8e2d15e752c15601 CORPUS - Release Tag -> Evidence Bundle (same 404 filter)"
+    ]
+  },
+  "session_inventory_readable": false,
+  "session_inventory_error": "devin_session_search(created_after=1786366800) -> HTTP 403, missing required permission org.sessions.view",
+  "schedule_inventory_readable": false,
+  "schedule_inventory_error": "devin_schedule_manage list -> HTTP 403, missing required permission org.schedules.manage (re-attempted this cycle, still denied)",
+  "cards": [
+    "Card 1 - Ghost promoted to structural (new evidence): two of three in-window artifacts are unattributable to the six known automations (rrule mismatch, last-invocation mismatch, and MCP tooling the automations do not have), so a second unenumerated session-producing surface with privileged DB tooling is indicated; alternative reading (Dan running sessions by hand) preserved; both settling reads are 403",
+    "Card 2 - Blocker (carried, high, sixth consecutive cycle): Authorization header for mcp.devin.ai still tracked in DOCS/.devin/config.local.json on main of the org's only public repo, blob byte-identical ~50 days after the 2026-06-21 initial commit",
+    "Card 3 - Blocker (carried, reshaped): the ledger blocker is reportedly upstream of the missing wiring - two sibling artifacts report project ipfbjwhnhgbxoynqmfxz as INACTIVE, unverified here, so attaching the Supabase MCP alone may not make logline_acts readable; in-window Act movement remains unknown, not zero"
+  ],
+  "decisions_for_dan": [
+    "Rotate the exposed Devin MCP token and untrack .devin/config.local.json today; rotation is the only step that ends exposure; blob unchanged across six briefs on the org's only public repo, and an unenumerated privileged session surface makes an exposed control-plane credential materially worse",
+    "Name the second session surface, or grant org.schedules.manage / org.sessions.view so the brief can; two in-window artifacts came from outside the six automations with DB tooling those automations lack - one sentence closes the ghost if it is Dan running sessions by hand, otherwise it is an unowned privileged loop with no observable kill switch",
+    "Decide the ledger - restore ipfbjwhnhgbxoynqmfxz with read-scoped access wired to the brief, or declare it intentionally cold and say so - and state the backlog/Gate policy for the 52 open, 0 admitted PRs with main frozen ~50 days and two hashed candidate sets (PR #46, PR #51) held off-main; do this after the rotation"
+  ],
+  "ghosts": [
+    "ghost.unattributed-session-surface.2026-08-03-to-2026-08-10 - UPGRADED from ghost.synthesis-trigger: at least 2 artifacts with no matching automation fire and with MCP tooling the known automations lack; owner, budget, scope and kill switch unobservable",
+    "ghost.ledger-project-inactive.2026-08-09 - NEW and second-hand: two artifacts report ipfbjwhnhgbxoynqmfxz status INACTIVE; this brief verified neither; reported is not verified",
+    "ghost.token-exposure-window.2026-06-21-to-2026-08-10 - carried; ~50 days public, unrotated; third-party use unknown",
+    "ghost.ledger-window-unreadable.2026-08-10 - in-window Act movement unknown, not zero",
+    "ghost.brief-cadence-gap.2026-07-16-to-2026-08-08 - carried as a pattern: 9 missing artifacts, 8 of them Fri/Sat, cause unreadable (403 x2)",
+    "ghost.lab-pulse-invisible-work.2026-06-to-08 - carried; two dead references in one prompt; per-fire outcome permission-denied",
+    "ghost.da-001-origin.2026-07-26 - still open; session-level read access still 403",
+    "ghost.privilege-sequencing.2026-08-06 - carried and sharpened; the ledger remedy attaches a privileged SQL tool to unattended loops while an exposed platform credential is unresolved and privileged tooling is already in play on an unenumerated surface"
+  ],
+  "external_consequences_created": "none",
+  "admission_claimed": false,
+  "no_docs_edited": true,
+  "AUX_notes": "Projection candidate produced under playbook lab-morning-brief with skill lab-read-first. Automation configuration, integration status and last-invocation timestamps are platform metadata, not Lab admission: 'succeeded' means a session ran, not that any artifact was produced. Only the last invocation per automation is exposed and session/schedule inventories are 403, so this brief can under-report Lab activity by construction - and this cycle it demonstrably did not see the surface that produced two of the three in-window artifacts. Headline findings: (1) 2 of 3 in-window artifacts unattributable to the six known automations and better-tooled than they are; (2) the ledger project is REPORTED (not verified here) as INACTIVE, which would place the blocker upstream of the missing MCP wiring; (3) the exposed mcp.devin.ai credential is byte-identical ~50 days after introduction and across six routed decisions; (4) backlog grew 49 -> 52 with admissions still at zero. Claims sourced from sibling artifacts are marked reported, not verified. The exposed token value was never printed, copied, stored or transmitted by this session. source_file_sha256 is an artifact digest for reproducibility only and must not be read as a canonical Act hash. Nothing here is admitted truth."
+}
