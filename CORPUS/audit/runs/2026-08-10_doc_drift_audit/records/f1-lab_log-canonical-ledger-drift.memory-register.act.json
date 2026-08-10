@@ -1,0 +1,65 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "Deprecated table `public.lab_log` still presented as the canonical single ledger in active docs",
+  "when": "2026-08-10T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-10T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab-doc-audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "high",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-10_doc_drift_audit",
+    "finding_slug": "f1-lab_log-canonical-ledger-drift",
+    "drift_type": "stale_doc / contradiction / superseded_reference",
+    "severity": "high",
+    "expected": "Per 00_STRUCTURE.md rule 10, 06_CLI_FOUNDERS_GUIDE.md (S21, S282, S288-298) and migrations/2026-06-21_drop_legacy_lab_log.sql, the single ledger is `public.logline_acts` (logline.receipt.v0); `public.lab_log` is deprecated and will be dropped.",
+    "found": "Active belief-layer docs still assert `lab_log` IS the single ledger / single source of Lab memory / fleet spine, and wire operations to it.",
+    "evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:10",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:16",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:21",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:62",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:347-357",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:383",
+      "01_UNIVERSAL_INBOX_V1.md:75",
+      "01_UNIVERSAL_INBOX_V1.md:87",
+      "01_UNIVERSAL_INBOX_V1.md:91",
+      "02_UNIVERSAL_INBOX_V2.md:79",
+      "02_UNIVERSAL_INBOX_V2.md:109-112",
+      "03_UNIVERSAL_INBOX_V3.md:7",
+      "04_DYNAMIC_PROJECTIONS.md:7",
+      "05_ATTENTION_FIELD.md:7"
+    ],
+    "counter_evidence_refs": [
+      "00_STRUCTURE.md:138",
+      "06_CLI_FOUNDERS_GUIDE.md:21",
+      "06_CLI_FOUNDERS_GUIDE.md:282",
+      "06_CLI_FOUNDERS_GUIDE.md:288-298",
+      "migrations/2026-06-21_drop_legacy_lab_log.sql:7-8",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:66"
+    ],
+    "confirmed": true,
+    "note": "13_DEVIN_WEB_LAB_INTEGRATION.md is internally contradictory: S66 acknowledges lab_log is deprecated while S10/S16/S21/S62/S383 and the S347-357 tool table still treat it as canonical. Unchanged since 2026-07-27.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "6422a81a931fdefda4935252b60f2a21b183b8fef72e55796c58576b5b6ee7d8",
+    "content_hash": "22646f231b9f08a1b4fdd7fafe0feeb701d6d48d7ca503bd4c6a5527a157a2ed"
+  },
+  "id": "22646f231b9f08a1b4fdd7fafe0feeb701d6d48d7ca503bd4c6a5527a157a2ed"
+}

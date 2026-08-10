@@ -1,0 +1,47 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "9c4a8eb1da96c5ce00e4ea3cb0a6d9aca82d699a243fedd34b37b46d67326f5f",
+  "when": "2026-08-10T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-08-10T17:00:00Z",
+  "completed_at": "2026-08-10T17:00:00Z",
+  "subject_ref": "9c4a8eb1da96c5ce00e4ea3cb0a6d9aca82d699a243fedd34b37b46d67326f5f",
+  "idempotency_key": "evclose-2026-08-10-f2-current-runnable-processes-deprecated-active",
+  "evidence_closure": {
+    "input_record_hash": "9c4a8eb1da96c5ce00e4ea3cb0a6d9aca82d699a243fedd34b37b46d67326f5f",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-08-10T17:00:00Z",
+    "completed_at": "2026-08-10T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:17",
+      "09_processes/lab/PROCESS_CATALOG.md:15-20",
+      "09_processes/lab/PROCESS_CATALOG.md:65-71",
+      "09_processes/lab/processes/devin-session.v1.md:19-25"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f2-current-runnable-processes-deprecated-active.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "9c4a8eb1da96c5ce00e4ea3cb0a6d9aca82d699a243fedd34b37b46d67326f5f"
+    },
+    "verification_basis": "Internal to Santo-Andre-Laboratory/DOCS@958b9ec: the snapshot row conflicts with the current PROCESS_CATALOG classification in the same repo. Re-verified: route_to_devin is 'NOT MENTIONED' in CURRENT_RUNNABLE_PROCESSES.md."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "7bd3bc2f466c056d5df8e3581b9a1ef9e00c231b46545146d9835814bb6c7cf4",
+    "content_hash": "abd69021204255c0aaabe4da4c6d41f03eb86f536bc9e878109a652f3742d325"
+  },
+  "id": "abd69021204255c0aaabe4da4c6d41f03eb86f536bc9e878109a652f3742d325"
+}
