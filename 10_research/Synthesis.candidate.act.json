@@ -1,0 +1,65 @@
+{
+  "who": "devin:devin-940d53be6f3c4a60a5078a7cd4cbcdf8",
+  "did": "synthesized",
+  "this": "santo-andre.weekly-research-synthesis.2026-08-10",
+  "when": "2026-08-10T09:01:00Z",
+  "confirmed_by": "repo:Santo-Andre-Laboratory/DOCS@958b9ec;file:10_research/Synthesis.md:sha256:317660a2fd360f3fb7f475b69e202b53ce0ea0ee744bdcc2459b017a8715f8e3",
+  "if_ok": "may be built as a projection read model after review; never as authority",
+  "if_doubt": "hold — the ledger window was unreadable; re-run once logline_acts is reachable and compare",
+  "if_not": "archive as inert weekly material; the Ghosts remain open",
+  "status": "candidate",
+  "lab_process": "activate.projection_build.v1",
+  "lab_process_class": "projection",
+  "composable": true,
+  "projection": {
+    "kind": "weekly_research_synthesis",
+    "window": {
+      "from": "2026-08-03T00:00:00Z",
+      "to": "2026-08-10T09:01:00Z"
+    },
+    "artifact": "10_research/Synthesis.md",
+    "artifact_sha256": "317660a2fd360f3fb7f475b69e202b53ce0ea0ee744bdcc2459b017a8715f8e3",
+    "profile_ref": "santo-andre.research-profile.v1",
+    "milestone_ref": "santo-andre.research-milestones.v1",
+    "short_term_action_ref": "santo-andre.short-term-actions.v1",
+    "sources_read": [
+      "10_research/01_RESEARCH_PROFILE.act.json",
+      "10_research/02_RESEARCH_MILESTONES.act.json",
+      "10_research/03_SHORT_TERM_ACTIONS.act.json",
+      "10_research/fronts/**",
+      "git log --since=2026-08-03 (0 commits)"
+    ],
+    "sources_unreachable": [
+      "public.logline_acts (supabase:ipfbjwhnhgbxoynqmfxz — project status INACTIVE, SQL connection timeout)",
+      "runs/ run folders (absent from repository)"
+    ],
+    "fronts_observed": 10,
+    "fronts_with_movement_in_window": 0,
+    "fronts_with_experiment_card": [
+      "pre-ghost-immune-recognition"
+    ],
+    "run_folders_observed": 0,
+    "evidence_closures_observed": 0,
+    "ghosts": [
+      "G-01 ledger silence is unmeasured",
+      "G-02 off-ledger work is unaccounted",
+      "G-03 milestone scoring undefined without corpus",
+      "G-04 EXP-001 readiness unverified",
+      "G-05 duplicate research tree authority undeclared",
+      "G-06 clock/executor liveness unknown"
+    ],
+    "blockers": [
+      "logline_acts unreadable (project paused)",
+      "no run-folder substrate exists",
+      "chain stalls after EXP-001 experiment card",
+      "no repository activity in window",
+      "10_research/fronts and CORPUS/research/fronts diverge on EXP-001"
+    ],
+    "non_claims": [
+      "Does not claim any front progressed.",
+      "Does not claim the ledger is empty; the ledger was unreachable.",
+      "Admits nothing, closes no evidence, creates no consequence.",
+      "A projection is not authority."
+    ]
+  }
+}
