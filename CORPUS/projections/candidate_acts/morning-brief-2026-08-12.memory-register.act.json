@@ -1,0 +1,123 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-bb2981efe50940879c38f2e7f6241f29",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-08-12",
+  "when": "2026-08-12T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-bb2981efe50940879c38f2e7f6241f29",
+  "playbook": "lab-morning-brief",
+  "skill": "lab-read-first",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-08-12.md",
+  "observation_window": "2026-08-11T13:00:00Z/2026-08-12T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "mcp_tool list_servers returns 'No MCP servers found'; the Morning Brief automation reports MCP servers: (none); no lab/supabase/psql binary and no ledger credentials in this session",
+  "evidence_surfaces": [
+    "git (fresh clones + worktrees at c18b4af, 958b9ec and the 2026-08-10 audit branch)",
+    "github_api via gh",
+    "devin_automation_manage list/get (all 6)",
+    "list_integrations",
+    "mcp_tool list_servers (none)",
+    "node verify-receipt.mjs (pinned reference verifier)",
+    "python3 generate_records.py (2026-08-09 audit generator, re-run twice under different HEAD)",
+    "python3 independent hash recomputation of the 2026-08-11 candidate records",
+    "devin_session_search (403)",
+    "devin_schedule_manage (403)"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "standalone Santo-Andre-Laboratory/CORPUS still returns repository-not-found; gh repo list returns exactly DOCS (PUBLIC), PROJECTIONS, AUTOMATION, ATLAS (private); the corpus lives in DOCS/CORPUS/",
+  "total_commits_24h": 1,
+  "in_window_commits": [
+    "fa13741 2026-08-11T13:07:58Z DOCS branch devin/1786453404-lab-morning-brief-2026-08-11 - morning brief projection 2026-08-11 (3 files, +470)"
+  ],
+  "in_window_prs": [
+    "#55 open 2026-08-11T13:08:36Z morning brief projection 2026-08-11 - 0 reviews"
+  ],
+  "pr_totals": "55 open / 0 merged / 0 closed all-time in DOCS; 0 reviews on the PR opened in-window; cumulative admissions zero",
+  "main_head": "958b9ec unchanged since 2026-06-21 (52 days); DOCS remote branches 57; pushedAt 2026-08-11T13:07:59Z",
+  "other_repos_unchanged": "PROJECTIONS e12f6cb, AUTOMATION 9b16775, ATLAS d3e1e57 - no in-window commits on any branch",
+  "attribution_state": {
+    "claim": "the single in-window artifact is attributable to the Morning Brief automation; second consecutive attributable cycle",
+    "automation": "auto-0ab89ae8e202422aa600b9b66d0a222b CORPUS - Morning Brief, rrule FREQ=DAILY;BYHOUR=13;BYMINUTE=0, max_acu_limit 10, 1 invocation per 86400s, run as organization, created by danvoulez",
+    "fire": "2026-08-11T13:01:03Z (reported by the 2026-08-11 brief); current last invocation is 2026-08-12T13:00:56Z, this session",
+    "artifact": "commit fa13741 at 2026-08-11T13:07:58Z, a 6.9 minute gap",
+    "limit": "timing plus rrule, not a session record; per-session transcripts remain unreadable (org.sessions.view 403)"
+  },
+  "hash_verification_new_this_cycle": {
+    "lineage_2026_08_09": {
+      "path": "CORPUS/audit/2026-08-09_doc_drift_audit/ on branch devin/1786316993-doc-drift-audit (commit c18b4af)",
+      "committed_records_verifier": "11/11 pass node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs, 0 failures",
+      "rerun_at_base_commit_958b9ec": "11 records + MANIFEST.json regenerate byte-identically (cmp clean on all 12 files)",
+      "rerun_on_own_branch_c18b4af": "12 files modified; all 11 content_hash values and all 11 id values changed; tuple_hash unchanged in every record",
+      "cause": "generate_records.py line 44 reads the commit at runtime via git rev-parse HEAD and stamps it into every record's repo_commit and into idempotency_key doc_drift_audit:<commit>:2026-08-09",
+      "consequence_stated": "under the canon rule id == content_hash, this lineage's content addresses are a function of the working tree rather than of the finding; the idempotency key inherits the same instability",
+      "contrast": "the 2026-08-10 lineage's gen_records.py contains no rev-parse or runtime HEAD read (grep); its base commit is a literal, consistent with yesterday's clean 29/29 re-run on its own branch",
+      "closes": "rebuild-request item 4 for the 2026-08-09 lineage, with a negative result on environment independence",
+      "explicitly_not_meant": "not admission, not a Gate evaluation, and not agreement with the 9 drifts + 1 ghost"
+    },
+    "verifier_soundness_check": "a copy of drift-001 outside the repo was edited in one summary string; verify-receipt.mjs returned exit 1 with 'content_hash mismatch' and 'id mismatch', so verifier-clean claims in this series are non-vacuous; the tampered copy was not committed",
+    "cross_implementation_check": "both 2026-08-11 candidate records re-verified (receipt OK) and independently re-hashed in python over sorted-key compact JSON minus hashes/id; recomputed values equal the stored content_hash and id (1a23dd410d628e75..., 8725d9461293c4f8...)"
+  },
+  "ledger_project_state_secondhand": "three sibling artifacts report supabase project ipfbjwhnhgbxoynqmfxz as INACTIVE; nothing new this cycle; this session verified none of them",
+  "supabase_mcp_state": "list_integrations reports Supabase MCP is_installed true, is_enabled true, installation_scope org - and it is attached to 0 of 6 automations",
+  "automation_state": [
+    "auto-0ab89ae8 Morning Brief (daily 13:00Z) last invocation 2026-08-12T13:00:56Z succeeded - this session",
+    "auto-8b82c1aa Lab Pulse (every 6h) last invocation 2026-08-12T12:00:21Z succeeded; prompt still references lab-bootstrap and macro !war_room",
+    "auto-ea47f2ec Weekly Doc Drift Audit last invocation 2026-08-10T17:00:43Z succeeded; next due 2026-08-17T17:00Z",
+    "auto-c702967b PR Opened -> Verification last invocation 2026-06-16T04:10:08Z; filters repository.full_name == Santo-Andre-Laboratory/CORPUS, which is 404",
+    "auto-81f4d931 CI Failure Investigation - same 404 repository filter, no invocation reported",
+    "auto-cb850409 Release Tag -> Evidence Bundle - same 404 repository filter, no invocation reported"
+  ],
+  "ci_state": "gh api repos/Santo-Andre-Laboratory/DOCS/commits/main/check-runs total_count 0; no .github/workflows directory in any of the four repos",
+  "exposed_credential_state": "DOCS/.devin/config.local.json still tracked on main, blob fafe705, byte-identical for an eighth consecutive brief, 52 days since initial commit 958b9ec; gh repo list re-confirms DOCS PUBLIC. No value was printed, copied, rotated or deleted by this session.",
+  "brief_series_state": "22 local artifacts 2026-07-12 to 2026-08-11; missing 07-16, 07-17, 07-18, 07-24, 07-25, 07-31, 08-01, 08-07, 08-08; weekday tally Sun-Thu 22/24, Fri 0/4, Sat 0/4",
+  "permission_denials": [
+    "devin_session_search created_after 1786539600 -> HTTP 403 missing org.sessions.view",
+    "devin_schedule_manage list -> HTTP 403 missing org.schedules.manage"
+  ],
+  "cards": [
+    "Card 1 movement (new, verified): the 2026-08-09 audit lineage reproduces byte-identically only at its base commit; its content addresses depend on the rebuilding machine, while the 2026-08-10 lineage's do not",
+    "Card 2 blocker (carried, high, 8th cycle): the mcp.devin.ai bearer token is still on main of the org's only public repo",
+    "Card 3 blocker (carried, sharpening): the loops are idle and nothing has been admitted - 55 open PRs, 0 admitted, no Gate policy, no CI, ledger unread for ~22 cycles"
+  ],
+  "ghosts": [
+    "ghost.content-address-environment-dependence.2026-08-09-lineage (new: id == content_hash holds only when HEAD equals the base commit)",
+    "ghost.audit-lineage-fork.2026-08-10 (carried: two lineages, two ID schemes, now also two hash-stability semantics, both unmerged)",
+    "ghost.token-exposure-window.2026-06-21-to-2026-08-12 (carried, 52 days)",
+    "ghost.ledger-window-unreadable.2026-08-12 (carried: in-window Act movement unknown, not zero)",
+    "ghost.ledger-project-inactive.2026-08-09 (carried, second-hand)",
+    "ghost.unattributed-session-surface.2026-08-03-to-2026-08-10 (carried: 08-09 audit and 08-10 synthesis still match no automation)",
+    "ghost.hash-comparability-break.2026-08-10 (carried: record-shape change makes cross-run hash equality invalid by construction)",
+    "ghost.brief-cadence-gap.2026-07-16-to-2026-08-08 (carried: 9 missing artifacts, 8 Fri/Sat, cause unreadable)",
+    "ghost.verification-fleet-404.2026-06-16 (carried: three automations filter a repository that does not exist)",
+    "ghost.lab-pulse-invisible-work.2026-06-to-2026-08 (carried)"
+  ],
+  "decisions_for_dan": [
+    "1 - rotate the Devin MCP token and untrack .devin/config.local.json today; rotation is the only step that ends exposure",
+    "2 - pick one audit lineage and fix the hash rule in the same decision: base commit as a pinned literal, never a runtime git rev-parse HEAD; enforce with the already-vendored verify-receipt.mjs as the org's first CI check over CORPUS/**/*.act.json plus a re-run determinism check from a non-base commit",
+    "3 - decide the ledger: restore ipfbjwhnhgbxoynqmfxz with read-scoped access wired to the brief, or declare it intentionally cold; optionally grant org.sessions.view / org.schedules.manage"
+  ],
+  "external_consequences_created": "none",
+  "admission_claimed": false,
+  "AUX_notes": "Morning brief projection candidate for the 2026-08-11T13:00Z/2026-08-12T13:00Z window. Candidate material only; not a hidden source of truth. No document on main was modified, no PR merged or closed, no branch merged, no generator edited, no CI added, no automation, permission, schedule or MCP configuration changed, no Supabase project restored, no credential rotated. All re-runs of audit generators were performed in throwaway git worktrees and were not committed.",
+  "hashes": {
+    "tuple_hash": "a697ccbe349e0fb48332474bf1a7f82a4a1fcae1845ffaffd388358730638208",
+    "content_hash": "6bd24be73be9e01763e893990fd55504ff80e3837696b3ecdd73966f52bf90a1",
+    "algorithm": "sha256"
+  },
+  "id": "6bd24be73be9e01763e893990fd55504ff80e3837696b3ecdd73966f52bf90a1"
+}
