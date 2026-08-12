@@ -1,0 +1,59 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-bb2981efe50940879c38f2e7f6241f29",
+  "did": "attached.evidence_for_morning_brief.v1",
+  "this": "evidence:morning-brief-2026-08-12",
+  "when": "2026-08-12T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_evidence_scope",
+  "if_doubt": "re_run_listed_commands",
+  "if_not": "discard_evidence_claim",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "scope": "form and observable state only; no semantic truth, no admission, no Gate evaluation",
+  "target_projection": "projection:morning-brief-2026-08-12",
+  "claims_verified": [
+    "exactly one commit exists across all branches of DOCS, PROJECTIONS, AUTOMATION and ATLAS in the window 2026-08-11T13:00Z/2026-08-12T13:00Z: fa13741",
+    "DOCS has 55 open, 0 merged and 0 closed pull requests all-time; PR #55 carries 0 reviews",
+    "DOCS main is 958b9ec, unchanged since 2026-06-21; 57 remote branches",
+    "gh api commits/main/check-runs returns total_count 0 and no repository contains .github/workflows",
+    "all 6 automations are enabled, owned by danvoulez, and report MCP servers: (none)",
+    "three automations filter repository.full_name == Santo-Andre-Laboratory/CORPUS, which returns repository-not-found; PR Opened -> Verification last fired 2026-06-16T04:10:08Z",
+    "Supabase MCP is installed and enabled at org scope and attached to 0 of 6 automations",
+    "the 11 committed records of CORPUS/audit/2026-08-09_doc_drift_audit/ pass the pinned reference verifier with 0 failures",
+    "re-running that lineage's generate_records.py with HEAD=958b9ec reproduces all 11 records and MANIFEST.json byte-identically",
+    "re-running the same generator with HEAD=c18b4af changes all 11 content_hash and id values while every tuple_hash is unchanged",
+    "generate_records.py line 44 obtains the commit through git rev-parse HEAD at run time",
+    "the 2026-08-10 lineage's gen_records.py contains no rev-parse or runtime HEAD read",
+    "the pinned verifier rejects a single-field edit of a record with content_hash mismatch and id mismatch (exit 1)",
+    "both 2026-08-11 candidate records pass the verifier and their stored content_hash and id equal an independent python recomputation",
+    "DOCS/.devin/config.local.json is tracked on main with blob fafe705 and DOCS is the only repository the org reports as PUBLIC"
+  ],
+  "claims_not_verified": [
+    "any statement about rows in public.logline_acts for this window: the ledger was not queried and Act movement is unknown, not zero",
+    "the reported INACTIVE state of supabase project ipfbjwhnhgbxoynqmfxz: second-hand from sibling artifacts",
+    "whether the exposed credential is still valid or was ever fetched: no access-log surface",
+    "the substantive correctness of any audit finding in either lineage: only record form and reproducibility were checked",
+    "what the automation fires actually did: per-session transcripts return 403 org.sessions.view",
+    "whether off-platform review of the 55 open PRs exists"
+  ],
+  "commands_run": [
+    "git clone / git log --all --since / git rev-parse / git ls-files -s / git worktree add",
+    "gh pr list, gh repo list, gh api repos/Santo-Andre-Laboratory/DOCS/commits/main/check-runs",
+    "devin_automation_manage list and get for all six automations; list_integrations; mcp_tool list_servers",
+    "node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs on 11 committed 2026-08-09 records, 2 candidate records from 2026-08-11, and 1 deliberately tampered copy outside the repo",
+    "python3 generate_records.py inside two throwaway worktrees (HEAD 958b9ec and HEAD c18b4af), followed by cmp and git status --porcelain",
+    "python3 recomputation of sha256 over sorted-key compact JSON of the 2026-08-11 candidate records minus hashes and id",
+    "devin_session_search and devin_schedule_manage (both returned HTTP 403)"
+  ],
+  "mutations_performed": "none in any repository; all generator re-runs occurred in throwaway git worktrees under /tmp and were not committed; the tampered record copy was created outside the repository",
+  "admission_claimed": false,
+  "AUX_notes": "Evidence closure for the 2026-08-12 morning brief projection candidate. Scoped closure, not omniscient truth: it closes what was observed and names what was not.",
+  "hashes": {
+    "tuple_hash": "ee2b419e372453aad05d99f054db17a5f74b86f77d11eb7ce4d17820641d56b6",
+    "content_hash": "50ddd908ba1d12e5766e4ad65a8127edf11b330bf34ad144b27b9d7c1a04fa5f",
+    "algorithm": "sha256"
+  },
+  "id": "50ddd908ba1d12e5766e4ad65a8127edf11b330bf34ad144b27b9d7c1a04fa5f"
+}
