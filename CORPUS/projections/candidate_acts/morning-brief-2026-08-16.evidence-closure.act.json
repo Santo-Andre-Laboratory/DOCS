@@ -1,0 +1,61 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-cd5128d782794022a2a811fb9a79f817",
+  "did": "attached.evidence_for_morning_brief.v1",
+  "this": "evidence:morning-brief-2026-08-16",
+  "when": "2026-08-16T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_evidence_scope",
+  "if_doubt": "re_run_listed_commands",
+  "if_not": "discard_evidence_claim",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "scope": "form and observable state only; no semantic truth, no admission, no Gate evaluation",
+  "target_projection": "projection:morning-brief-2026-08-16",
+  "claims_verified": [
+    "zero commits exist on any branch of DOCS, PROJECTIONS, AUTOMATION or ATLAS in the window 2026-08-15T13:00Z/2026-08-16T13:00Z, and also zero since 2026-08-12T13:00Z",
+    "the last commit anywhere in the org is dfffe93 in DOCS at 2026-08-12T13:15:05Z",
+    "no branch, commit or pull request exists for 2026-08-13, 2026-08-14 or 2026-08-15; the newest brief branch is devin/1786540339-lab-morning-brief-2026-08-12",
+    "DOCS has 56 open, 0 merged and 0 closed pull requests all-time, and the reviews array is empty for 56 of 56",
+    "DOCS main is 958b9ec, unchanged since 2026-06-21; 58 remote branches; pushed_at 2026-08-12T13:15:11Z",
+    "gh api commits/main/check-runs returns total_count 0 and no repository contains .github/workflows",
+    "all 6 automations are enabled, owned by danvoulez, and report MCP servers: (none)",
+    "the Morning Brief automation's last invocation is 2026-08-16T13:01:00Z with outcome succeeded, and its trigger rrule is FREQ=DAILY;BYHOUR=13;BYMINUTE=0",
+    "Lab Pulse's last invocation is 2026-08-16T12:00:11Z succeeded, and no commit exists in any repo across the silent stretch",
+    "three automations filter repository.full_name == Santo-Andre-Laboratory/CORPUS, which returns repository-not-found; PR Opened -> Verification last fired 2026-06-16T04:10:08Z",
+    "Supabase MCP is installed and enabled at org scope and attached to 0 of 6 automations, while mcp_tool list_servers returns no servers in this session",
+    "the 29 committed records of CORPUS/audit/runs/2026-08-10_doc_drift_audit/records/ pass the pinned reference verifier with 0 failures",
+    "re-running that lineage's gen_records.py from the detached non-base commit 8fba524 leaves git status --porcelain empty, so every generated file is byte-identical",
+    "both 2026-08-12 candidate records verify OK when extracted from their branch into a clean path in this session",
+    "DOCS/.devin/config.local.json is tracked on main with blob fafe705 and the GitHub API reports DOCS visibility public",
+    "the local brief series contains 23 artifacts from 2026-07-12 to 2026-08-12 with weekday coverage Sun 5/5, Mon 5/5, Tue 5/5, Wed 5/5, Thu 3/5, Fri 0/5, Sat 0/5"
+  ],
+  "claims_not_verified": [
+    "any statement about rows in public.logline_acts for this window: the ledger was not queried and Act movement is unknown, not zero",
+    "whether the Morning Brief automation fired on 2026-08-13, 08-14 or 08-15: only the last invocation is exposed, so non-fire and empty-fire are not discriminated",
+    "the reported INACTIVE state of supabase project ipfbjwhnhgbxoynqmfxz: second-hand from sibling artifacts",
+    "whether the exposed credential is still valid or was ever fetched: no access-log surface",
+    "the substantive correctness of any audit finding in either lineage: only record form and reproducibility were checked",
+    "the 2026-08-09 lineage's environment-dependent hashing was not re-run this cycle; it is carried from the 2026-08-12 brief",
+    "whether off-platform review of the 56 open PRs exists"
+  ],
+  "commands_run": [
+    "git clone of all four repos; git log --all --since; git branch -r; git ls-files -s; git ls-tree; git worktree add",
+    "gh pr list --state all --json number,reviews; gh repo list; gh api repos/Santo-Andre-Laboratory/DOCS; gh api repos/Santo-Andre-Laboratory/DOCS/commits/main/check-runs; gh api repos/Santo-Andre-Laboratory/CORPUS (404)",
+    "devin_automation_manage list and get for all six automations; list_integrations; mcp_tool list_servers",
+    "node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs over the 29 committed 2026-08-10 records and the 2 candidate records of the 2026-08-12 brief",
+    "python3 gen_records.py inside a throwaway worktree at HEAD 8fba524, followed by git status --porcelain",
+    "python3 computation of the brief-series weekday tally over ~/scratchpad/lab_morning_briefs",
+    "devin_session_search and devin_schedule_manage (both returned HTTP 403)"
+  ],
+  "mutations_performed": "none in any repository other than this branch's three new files; the generator re-run occurred in a throwaway git worktree under /tmp and was not committed",
+  "admission_claimed": false,
+  "AUX_notes": "Evidence closure for the 2026-08-16 morning brief projection candidate. Scoped closure, not omniscient truth: it closes what was observed and names what was not.",
+  "hashes": {
+    "tuple_hash": "752e84aeb169aacef724c80f75e7c33a53700dbec67c12135b9456d2c4148fe2",
+    "content_hash": "afe39b2519fc88ad940a7c8629be3330e37b7266f9dfb5bc611686544213e473",
+    "algorithm": "sha256"
+  },
+  "id": "afe39b2519fc88ad940a7c8629be3330e37b7266f9dfb5bc611686544213e473"
+}
