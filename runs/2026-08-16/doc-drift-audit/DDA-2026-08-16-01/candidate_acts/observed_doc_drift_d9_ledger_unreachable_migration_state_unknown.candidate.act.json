@@ -1,0 +1,46 @@
+{
+  "AUX": {
+    "activation_blocker": "ledger_unreachable:supabase_project_ipfbjwhnhgbxoynqmfxz_INACTIVE",
+    "activation_state": "pending_completion",
+    "contradicted_by": [],
+    "docs_affected": [
+      "00_STRUCTURE.md:138",
+      "migrations/README.md (Current migrations table, status Pending)",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:66"
+    ],
+    "drift_class": "unverifiable_infrastructure_claim",
+    "evidence": [
+      "supabase MCP get_project(ipfbjwhnhgbxoynqmfxz) returns status INACTIVE",
+      "supabase MCP execute_sql('select 1') fails: 'Connection terminated due to connection timeout' (3 attempts)",
+      "migrations/README.md marks 2026-06-21_drop_legacy_lab_log.sql as Pending; no applied-migration evidence exists in repo"
+    ],
+    "finding_id": "D9",
+    "finding_state": "ghost",
+    "ghost_reason": "database state is not observable while the project is paused; unknown is not false",
+    "git_commit": "958b9ec",
+    "process": "activate.memory_register.v1",
+    "repo": "Santo-Andre-Laboratory/DOCS",
+    "request_kind": "doc-audit",
+    "requested_action": "no action taken: restoring the project is an external effect requiring review; re-run this audit's ledger checks after the owner restores the project",
+    "run_id": "DDA-2026-08-16-01",
+    "severity": "high",
+    "source": "playbook:lab_doc_drift_audit",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "unverifiable_infrastructure_claim",
+      "ghost"
+    ]
+  },
+  "confirmed_by": "none",
+  "did": "observed",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "if_ok": "",
+  "status": "candidate",
+  "this": "doc-audit finding DDA-2026-08-16-01/D9: Ledger claims cannot be verified: Supabase project ipfbjwhnhgbxoynqmfxz is INACTIVE, so lab_log drop state and logline_acts contents are unknown",
+  "when": {
+    "registered_at": "2026-08-16T23:20:00Z"
+  },
+  "who": "devin_session:8203f7d2c9be4fff844e93ceb865c910"
+}

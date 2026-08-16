@@ -1,0 +1,51 @@
+{
+  "AUX": {
+    "activation_blocker": "ledger_unreachable:supabase_project_ipfbjwhnhgbxoynqmfxz_INACTIVE",
+    "activation_state": "pending_completion",
+    "contradicted_by": [
+      "09_processes/lab/PROCESS_CATALOG.md:321-327 ('Do not activate new records against these')",
+      "12_TERMINOLOGY_TRANSITION.md:228 (legacy terminology belongs in _archive/ or marked legacy)"
+    ],
+    "docs_affected": [
+      "09_processes/lab/examples/devin-session.complete.md:21",
+      "09_processes/lab/examples/devin-session.missing-evidence.md:21",
+      "09_processes/lab/examples/research-experiment.route-to-devin.md:63,70,127",
+      "09_processes/lab/examples/composition-by-hash.md:138,262"
+    ],
+    "drift_class": "doc_references_deprecated_process",
+    "evidence": [
+      "research-experiment.route-to-devin.md:63 sets `process: activate.devin_session.v1` inside the envelope named route-to-devin",
+      "research-experiment.route-to-devin.md:70 asserts 'For now, devin-session.v1 remains content for backward compatibility'",
+      "research-experiment.route-to-devin.md:127 labels devin-session.v1.md as the route-to-devin envelope contract",
+      "composition-by-hash.md:262 presents route-to-devin.v1 as a possible future rename, though the contract already exists at processes/route-to-devin.v1.md",
+      "neither devin-session example carries a legacy/deprecated marker; both live in the active process layer, not _archive/"
+    ],
+    "finding_id": "D3",
+    "finding_state": "confirmed",
+    "git_commit": "958b9ec",
+    "process": "activate.memory_register.v1",
+    "repo": "Santo-Andre-Laboratory/DOCS",
+    "request_kind": "doc-audit",
+    "requested_action": "mark the two devin-session examples legacy (or archive them) and repoint the route-to-devin and composition examples at activate.route_to_devin.v1",
+    "run_id": "DDA-2026-08-16-01",
+    "severity": "high",
+    "source": "playbook:lab_doc_drift_audit",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "doc_references_deprecated_process",
+      "confirmed"
+    ]
+  },
+  "confirmed_by": "none",
+  "did": "observed",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "if_ok": "",
+  "status": "candidate",
+  "this": "doc-audit finding DDA-2026-08-16-01/D3: Active process-layer examples build records against deprecated activate.devin_session.v1",
+  "when": {
+    "registered_at": "2026-08-16T23:20:00Z"
+  },
+  "who": "devin_session:8203f7d2c9be4fff844e93ceb865c910"
+}

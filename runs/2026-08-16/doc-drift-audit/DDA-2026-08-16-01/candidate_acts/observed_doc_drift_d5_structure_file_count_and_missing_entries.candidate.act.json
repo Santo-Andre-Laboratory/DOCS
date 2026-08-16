@@ -1,0 +1,47 @@
+{
+  "AUX": {
+    "activation_blocker": "ledger_unreachable:supabase_project_ipfbjwhnhgbxoynqmfxz_INACTIVE",
+    "activation_state": "pending_completion",
+    "contradicted_by": [
+      "git ls-files | wc -l == 313",
+      "test_hello.txt exists at repo root with content 'hello'"
+    ],
+    "docs_affected": [
+      "00_STRUCTURE.md:3",
+      "00_STRUCTURE.md:10-25"
+    ],
+    "drift_class": "claim_without_evidence",
+    "evidence": [
+      "line 3 claims '309 arquivos uteis. Sem .DS_Store. Sem lixo.' while `git ls-files | wc -l` reports 313 tracked files",
+      "the Belief Layer block is labelled '(00-08, 11)' but enumerates 12 through 16",
+      "17_LAB_FOUNDERS_GUIDE.md, HANDOFF.md and test_hello.txt are tracked but absent from the tree"
+    ],
+    "finding_id": "D5",
+    "finding_state": "confirmed",
+    "git_commit": "958b9ec",
+    "process": "activate.memory_register.v1",
+    "repo": "Santo-Andre-Laboratory/DOCS",
+    "request_kind": "doc-audit",
+    "requested_action": "regenerate the tree and count from git, or drop the count claim; decide whether test_hello.txt is junk to remove",
+    "run_id": "DDA-2026-08-16-01",
+    "severity": "medium",
+    "source": "playbook:lab_doc_drift_audit",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "claim_without_evidence",
+      "confirmed"
+    ]
+  },
+  "confirmed_by": "none",
+  "did": "observed",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "if_ok": "",
+  "status": "candidate",
+  "this": "doc-audit finding DDA-2026-08-16-01/D5: 00_STRUCTURE.md file-count claim and tree are stale; junk file present at repo root",
+  "when": {
+    "registered_at": "2026-08-16T23:20:00Z"
+  },
+  "who": "devin_session:8203f7d2c9be4fff844e93ceb865c910"
+}

@@ -1,0 +1,45 @@
+{
+  "AUX": {
+    "activation_blocker": "ledger_unreachable:supabase_project_ipfbjwhnhgbxoynqmfxz_INACTIVE",
+    "activation_state": "pending_completion",
+    "contradicted_by": [
+      "15_LAB_CLOCK.md occupies doc number 15",
+      "no 15_LAB_SCHEDULER_OPERATIONS.md is tracked"
+    ],
+    "docs_affected": [
+      "14_LAB_ACP_AGENT_PLAN.md:264"
+    ],
+    "drift_class": "invented_wiring",
+    "evidence": [
+      "14_LAB_ACP_AGENT_PLAN.md:264 lists '15_LAB_SCHEDULER_OPERATIONS.md (runbook)' under 'Files to create'",
+      "root listing shows 15_LAB_CLOCK.md at that number; the runbook is 16_LAB_PRODUCTION_RUNBOOK.md"
+    ],
+    "finding_id": "D7",
+    "finding_state": "confirmed",
+    "git_commit": "958b9ec",
+    "process": "activate.memory_register.v1",
+    "repo": "Santo-Andre-Laboratory/DOCS",
+    "request_kind": "doc-audit",
+    "requested_action": "renumber the promised runbook or point the plan at 16_LAB_PRODUCTION_RUNBOOK.md",
+    "run_id": "DDA-2026-08-16-01",
+    "severity": "low",
+    "source": "playbook:lab_doc_drift_audit",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "invented_wiring",
+      "confirmed"
+    ]
+  },
+  "confirmed_by": "none",
+  "did": "observed",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "if_ok": "",
+  "status": "candidate",
+  "this": "doc-audit finding DDA-2026-08-16-01/D7: 14_LAB_ACP_AGENT_PLAN.md promises 15_LAB_SCHEDULER_OPERATIONS.md, but number 15 is taken by 15_LAB_CLOCK.md and the file does not exist",
+  "when": {
+    "registered_at": "2026-08-16T23:20:00Z"
+  },
+  "who": "devin_session:8203f7d2c9be4fff844e93ceb865c910"
+}

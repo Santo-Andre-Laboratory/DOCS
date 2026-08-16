@@ -1,0 +1,89 @@
+# Doc Drift Audit DDA-2026-08-16-01 — commands run and results
+# Repo: Santo-Andre-Laboratory/DOCS @ 958b9ec (only commit on main)
+# All commands read-only. No doc was modified. No ledger write was attempted.
+
+$ git -C DOCS log --oneline -15
+958b9ec Initial commit: Santo Andre Laboratory canonical documentation
+
+$ git ls-files | wc -l
+313
+# 00_STRUCTURE.md:3 claims "309 arquivos uteis" -> stale count (finding D5)
+
+$ cat test_hello.txt
+hello
+# untracked-by-doctrine junk file at repo root, absent from 00_STRUCTURE.md tree (finding D5)
+
+$ rg -c "ActGraph|actgraph" .
+00_STRUCTURE.md:2
+12_TERMINOLOGY_TRANSITION.md:15
+13_DEVIN_WEB_LAB_INTEGRATION.md:3
+15_LAB_CLOCK.md:4
+HANDOFF.md:1
+_archive/actgraph-era/08_Pesquisa sobre MongoDB.md:118
+# ActGraph mentions in active docs are historical references (allowed by 12_TERMINOLOGY_TRANSITION.md:228),
+# except 15_LAB_CLOCK.md:217 / :272 which attribute current implementation to an ActGraph port (see D6).
+
+$ rg -n "devin_session|devin-session" --glob '!_archive/**' -c .
+17_LAB_FOUNDERS_GUIDE.md:2
+00_STRUCTURE.md:3
+09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:1
+09_processes/lab/examples/devin-session.complete.md:4
+09_processes/lab/examples/devin-session.missing-evidence.md:3
+09_processes/lab/PROCESS_CATALOG.md:2
+09_processes/lab/examples/composition-by-hash.md:2
+09_processes/lab/examples/research-experiment.route-to-devin.md:4
+13_DEVIN_WEB_LAB_INTEGRATION.md:1
+09_processes/lab/processes/devin-session.v1.md:6
+09_processes/lab/processes/route-to-devin.v1.md:4
+# findings D1 and D3
+
+$ rg -n "activate.route_to_devin.v1" 09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md
+# (no output) -> active process missing from the runnable snapshot (finding D1)
+
+$ rg -n "lab_log" 13_DEVIN_WEB_LAB_INTEGRATION.md | head -20
+10:- The **single ledger** ... table `public.lab_log`. ...
+16:- The **Supabase `lab_log` table remains the single source of Lab memory**. ...
+21:**Rule:** Before any Lab process is activated, consult `lab_log`. ...
+62:## 2.5 Single Ledger — Supabase `lab_log`
+66:**Note:** A legacy `public.lab_log` table existed ... `lab_log` is now deprecated and will be removed.
+348-357: MCP tool table routes every read/write through `lab_log`
+382-383: architecture diagram labels `public.lab_log` "Single Ledger"
+487: "The Supabase `logline_acts` table is the single ledger of Lab memory."
+# internal contradiction within one doc (finding D2)
+
+$ python3 audit_links.py   # every relative markdown link target in tracked .md files
+total broken: 0
+
+$ python3 audit_paths.py   # backticked file paths in active docs that do not exist in repo
+CORPUS/configs/acp/registry.json <- ['14_LAB_ACP_AGENT_PLAN.md']            # declared "to create"
+cli/src/main.rs <- ['15_LAB_CLOCK.md', 'HANDOFF.md']                        # claimed as implemented -> D6
+cli/src/commands/{clock,executor}.rs <- ['15_LAB_CLOCK.md']                 # D6
+crates/lab-clock/src/{lib,time,ruler}.rs <- ['15_LAB_CLOCK.md']             # D6
+lab-acp/src/main.rs, src/commands/*.rs <- ['14_LAB_ACP_AGENT_PLAN.md']      # declared "to create"
+.github/workflows/conformance.yml, tools/verify-receipt.rs <- external/LogLine-Foundation/conformance/README.md  # mirrored upstream repo
+src/main.rs, tools/parsers/*.rs, mistralrs-server-core/src/openai.rs <- 02/03_UNIVERSAL_INBOX  # external code references
+
+$ find CORPUS/configs -type f
+CORPUS/configs/agent-plugin/README.md
+CORPUS/configs/agent-plugin/plugin.json
+# 15_LAB_CLOCK.md:221-223 references CORPUS/configs/lab-clock.env.template and two launchd plists: absent (D6)
+
+$ rg -n "15_LAB_SCHEDULER_OPERATIONS" .
+14_LAB_ACP_AGENT_PLAN.md:264
+# number 15 already used by 15_LAB_CLOCK.md; file does not exist (finding D7)
+
+$ mcp supabase get_project ipfbjwhnhgbxoynqmfxz
+{"id":"ipfbjwhnhgbxoynqmfxz","name":"santoandre.database","region":"eu-west-1","status":"INACTIVE", ...}
+
+$ mcp supabase execute_sql ipfbjwhnhgbxoynqmfxz "select 1"          # 3 attempts
+Error: Failed to run sql query: Connection terminated due to connection timeout
+# ledger not observable; lab_log drop state unknown (finding D9). Project restore NOT attempted (external effect, needs review).
+
+$ mcp devin devin_playbook_manage list
+Error: HTTP 403 Forbidden ... Missing required permission 'org.devins.use'
+# Devin Web playbook inventory not observable (finding D8)
+
+$ python3 input/generate_records.py
+# deterministic generator for this run folder: writes candidate_acts/, output/findings.json,
+# admission/pending_refs.json and README.md, and computes content_hash = sha256(JCS(act)).
+# Re-running it on the same inputs reproduces identical hashes.
