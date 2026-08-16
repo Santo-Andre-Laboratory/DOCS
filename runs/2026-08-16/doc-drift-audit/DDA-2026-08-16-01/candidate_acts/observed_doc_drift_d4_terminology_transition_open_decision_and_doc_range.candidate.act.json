@@ -1,0 +1,48 @@
+{
+  "AUX": {
+    "activation_blocker": "ledger_unreachable:supabase_project_ipfbjwhnhgbxoynqmfxz_INACTIVE",
+    "activation_state": "pending_completion",
+    "contradicted_by": [
+      "09_processes/lab/PROCESS_CATALOG.md:275-277 (route-to-devin.v1 is active, devin-session.v1 deprecated)",
+      "repo root contains doctrine docs 12 through 17 (13, 14, 15, 16, 17 exist)"
+    ],
+    "docs_affected": [
+      "12_TERMINOLOGY_TRANSITION.md:38",
+      "12_TERMINOLOGY_TRANSITION.md:14",
+      "12_TERMINOLOGY_TRANSITION.md:179"
+    ],
+    "drift_class": "stale_transition_state",
+    "evidence": [
+      "line 38 term map: 'Devin Session | route-to-devin (open decision)'",
+      "line 14 scopes current root doctrine to 'Root docs (00-11)'",
+      "17_LAB_FOUNDERS_GUIDE.md exists and is dated 2026-06-21 but falls outside the declared 00-11 doctrine range"
+    ],
+    "finding_id": "D4",
+    "finding_state": "confirmed",
+    "git_commit": "958b9ec",
+    "process": "activate.memory_register.v1",
+    "repo": "Santo-Andre-Laboratory/DOCS",
+    "request_kind": "doc-audit",
+    "requested_action": "close the route-to-devin decision in the term map and widen the doctrine range to the docs that exist",
+    "run_id": "DDA-2026-08-16-01",
+    "severity": "medium",
+    "source": "playbook:lab_doc_drift_audit",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "stale_transition_state",
+      "confirmed"
+    ]
+  },
+  "confirmed_by": "none",
+  "did": "observed",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "if_ok": "",
+  "status": "candidate",
+  "this": "doc-audit finding DDA-2026-08-16-01/D4: 12_TERMINOLOGY_TRANSITION.md still marks route-to-devin as an open decision and scopes root doctrine to docs 00-11",
+  "when": {
+    "registered_at": "2026-08-16T23:20:00Z"
+  },
+  "who": "devin_session:8203f7d2c9be4fff844e93ceb865c910"
+}

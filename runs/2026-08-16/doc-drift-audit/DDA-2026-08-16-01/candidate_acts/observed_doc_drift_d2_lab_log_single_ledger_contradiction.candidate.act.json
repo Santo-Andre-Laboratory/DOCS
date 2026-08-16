@@ -1,0 +1,52 @@
+{
+  "AUX": {
+    "activation_blocker": "ledger_unreachable:supabase_project_ipfbjwhnhgbxoynqmfxz_INACTIVE",
+    "activation_state": "pending_completion",
+    "contradicted_by": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:66 and :487 (logline_acts is the ledger; lab_log deprecated)",
+      "00_STRUCTURE.md:138 rule 10 (logline_acts is the single ledger)",
+      "06_CLI_FOUNDERS_GUIDE.md:21,282,288-298 (CLI writes exclusively to logline_acts)"
+    ],
+    "docs_affected": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:10",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:16",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:21",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:62",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:348-357",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:382-383"
+    ],
+    "drift_class": "internal_contradiction_and_stale_term",
+    "evidence": [
+      "line 10: 'The single ledger lives in Supabase project ipfbjwhnhgbxoynqmfxz, table public.lab_log'",
+      "line 21: 'Rule: Before any Lab process is activated, consult lab_log'",
+      "MCP tool table at lines 348-357 routes every write/read through lab_log"
+    ],
+    "finding_id": "D2",
+    "finding_state": "confirmed",
+    "git_commit": "958b9ec",
+    "process": "activate.memory_register.v1",
+    "repo": "Santo-Andre-Laboratory/DOCS",
+    "request_kind": "doc-audit",
+    "requested_action": "decide the doc's normative statement (logline_acts) and rewrite the lab_log-normative sections; keep historical note",
+    "run_id": "DDA-2026-08-16-01",
+    "severity": "high",
+    "source": "playbook:lab_doc_drift_audit",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "internal_contradiction_and_stale_term",
+      "confirmed"
+    ]
+  },
+  "confirmed_by": "none",
+  "did": "observed",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "if_ok": "",
+  "status": "candidate",
+  "this": "doc-audit finding DDA-2026-08-16-01/D2: 13_DEVIN_WEB_LAB_INTEGRATION.md declares public.lab_log the single ledger while the same doc and root doctrine declare public.logline_acts",
+  "when": {
+    "registered_at": "2026-08-16T23:20:00Z"
+  },
+  "who": "devin_session:8203f7d2c9be4fff844e93ceb865c910"
+}

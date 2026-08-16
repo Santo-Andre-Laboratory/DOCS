@@ -1,0 +1,89 @@
+{
+  "AUX": {
+    "activation_blocker": "evidence_store_unavailable:supabase_project_ipfbjwhnhgbxoynqmfxz_INACTIVE",
+    "activation_state": "pending_completion",
+    "artifact_hashes": {
+      "candidate_acts/observed_doc_drift_d1_stale_runnable_snapshot.candidate.act.json": "sha256:cca318e2a40febbf923429f6cb36a122ded0129e28368af681fc6e6af06ec07e",
+      "candidate_acts/observed_doc_drift_d2_lab_log_single_ledger_contradiction.candidate.act.json": "sha256:65fc6ebabcc8ad47674f2d3cb4c24c27dbdb2020cf0a32f2d829e4a1297df5c0",
+      "candidate_acts/observed_doc_drift_d3_active_examples_target_deprecated_process.candidate.act.json": "sha256:e03982467da079b78d475b773ed0b7a54a6fff79fb8ff316bbfd49cd2bcd5385",
+      "candidate_acts/observed_doc_drift_d4_terminology_transition_open_decision_and_doc_range.candidate.act.json": "sha256:29cdaa81634e692455081bedb9cb20c8920f3e004570b748847a0b4c348ac18f",
+      "candidate_acts/observed_doc_drift_d5_structure_file_count_and_missing_entries.candidate.act.json": "sha256:5a9e5dfc286e6d71f33b0e183da17aae63e05492acf4aca66bb29407a42e9073",
+      "candidate_acts/observed_doc_drift_d6_clock_implementation_claim_unverifiable.candidate.act.json": "sha256:b0ad35cf08ed46f6110ffe1ccbc4c3f0b27fbe969c06a84056524a87a18aae92",
+      "candidate_acts/observed_doc_drift_d7_acp_plan_dangling_doc_number.candidate.act.json": "sha256:e7114aef8e51762f06c4f09ebdb6605c915f57fd4d566ecc7f45e86983f8e4a2",
+      "candidate_acts/observed_doc_drift_d8_devin_web_inventory_claims_unverified.candidate.act.json": "sha256:e3ae1cbfecb6a191104ad5e98ace6de7bd4d0e181211ed422788415378c5a9e1",
+      "candidate_acts/observed_doc_drift_d9_ledger_unreachable_migration_state_unknown.candidate.act.json": "sha256:c8dcc0ed970da6ab0a7b33d56e840b8058fecccc1631458aab86ad85d0c8488d",
+      "logs/commands.log": "sha256:cbae5bf31000bfc9fc23c88c22be551025927221975fc5bc29f6ae8a1a7d2f43",
+      "output/findings.json": "sha256:2aead2531ac31274253c01531e0aa6d90ff34459a7be3266ff1d9d057aa06de5"
+    },
+    "artifact_refs": [
+      "candidate_acts/observed_doc_drift_d1_stale_runnable_snapshot.candidate.act.json",
+      "candidate_acts/observed_doc_drift_d2_lab_log_single_ledger_contradiction.candidate.act.json",
+      "candidate_acts/observed_doc_drift_d3_active_examples_target_deprecated_process.candidate.act.json",
+      "candidate_acts/observed_doc_drift_d4_terminology_transition_open_decision_and_doc_range.candidate.act.json",
+      "candidate_acts/observed_doc_drift_d5_structure_file_count_and_missing_entries.candidate.act.json",
+      "candidate_acts/observed_doc_drift_d6_clock_implementation_claim_unverifiable.candidate.act.json",
+      "candidate_acts/observed_doc_drift_d7_acp_plan_dangling_doc_number.candidate.act.json",
+      "candidate_acts/observed_doc_drift_d8_devin_web_inventory_claims_unverified.candidate.act.json",
+      "candidate_acts/observed_doc_drift_d9_ledger_unreachable_migration_state_unknown.candidate.act.json",
+      "logs/commands.log",
+      "output/findings.json"
+    ],
+    "completed_at": "2026-08-16T23:20:00Z",
+    "confirmed_findings": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D7"
+    ],
+    "evidence_refs": [
+      "runs/2026-08-16/doc-drift-audit/DDA-2026-08-16-01/README.md",
+      "runs/2026-08-16/doc-drift-audit/DDA-2026-08-16-01/output/findings.json",
+      "runs/2026-08-16/doc-drift-audit/DDA-2026-08-16-01/logs/commands.log"
+    ],
+    "ghost_findings": [
+      "D6",
+      "D8",
+      "D9"
+    ],
+    "hash_method": "sha256 over JCS-canonical JSON (sorted keys, no whitespace, UTF-8)",
+    "idempotency_key": "doc-drift-audit:DDA-2026-08-16-01:958b9ec",
+    "input_record_hashes": {
+      "D1": "sha256:79074fd514f1ac47e3e65078434a44376b51c8dc57bd87aeb9f885ce238d359b",
+      "D2": "sha256:28dc52e4504c8aaaa45706566ad38436399bed6305c0be893f649770cef9dca7",
+      "D3": "sha256:73f9144f45cf4f53e424b35aabeefb84019b9c384b9893c18f5ab09eb72fc1cf",
+      "D4": "sha256:563e006253e266842990ec086e465be8bcd2a47ece4ea24aa583bb3dd28fe36f",
+      "D5": "sha256:f785a7360e29c6dd960e8fb45b5ad2aad316cee05b8fb2e58287379b6f471012",
+      "D6": "sha256:ce3006afa3ba0e99821c8f4582834a32a5d0ffdaac36826227fff8ea3be30123",
+      "D7": "sha256:ec89ce9215360049daad6a69e14615f79ac116c688d84f5eec3544cc6d32fccf",
+      "D8": "sha256:f0eb5f10aeac66965ce50c2314ab943166b0638f9a7e631e398e7bbf78dbf116",
+      "D9": "sha256:394d006eeb4dfec037a57298d5704afb6659b218e0fa6fc377545bd5f18d6e55"
+    },
+    "logs_or_trace": "runs/2026-08-16/doc-drift-audit/DDA-2026-08-16-01/logs/commands.log",
+    "non_claims": [
+      "no record in this run folder is registered in the ledger",
+      "no process was activated",
+      "no doc was fixed",
+      "ledger state was not observable: supabase project INACTIVE"
+    ],
+    "process": "activate.evidence_closure.v1",
+    "process_id": "activate.evidence_closure.v1",
+    "result_status": "drift_confirmed",
+    "scope": "documentation drift only; no doc content was modified by this audit",
+    "started_at": "2026-08-16T23:00:00Z",
+    "subject_ref": "doc-drift-audit:DDA-2026-08-16-01:Santo-Andre-Laboratory/DOCS@958b9ec"
+  },
+  "confirmed_by": "hashes",
+  "did": "attach_evidence",
+  "if_doubt": "create_ghost_record",
+  "if_not": "mark_evidence_incomplete",
+  "if_ok": "mark_evidence_attached",
+  "status": "pending_completion",
+  "this": "runs/2026-08-16/doc-drift-audit/DDA-2026-08-16-01/",
+  "when": {
+    "completed_at": "2026-08-16T23:20:00Z",
+    "observed_at": "2026-08-16T23:20:00Z"
+  },
+  "who": "devin_session:8203f7d2c9be4fff844e93ceb865c910"
+}

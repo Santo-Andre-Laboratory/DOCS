@@ -1,0 +1,46 @@
+{
+  "AUX": {
+    "activation_blocker": "ledger_unreachable:supabase_project_ipfbjwhnhgbxoynqmfxz_INACTIVE",
+    "activation_state": "pending_completion",
+    "contradicted_by": [
+      "09_processes/lab/PROCESS_CATALOG.md:275-277 (route-to-devin.v1 active)",
+      "09_processes/lab/PROCESS_CATALOG.md:321-327 (devin_session.v1 deprecated, do not activate)"
+    ],
+    "docs_affected": [
+      "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:333-345"
+    ],
+    "drift_class": "doc_references_deprecated_process",
+    "evidence": [
+      "CURRENT_RUNNABLE_PROCESSES.md:344 lists `activate.devin_session.v1` under 'Runnable Now' with status active",
+      "grep of the same file finds no occurrence of `activate.route_to_devin.v1`",
+      "snapshot header claims 'Generated at: 2026-06-21T17:00:00Z'; no regeneration tooling is present in this repo"
+    ],
+    "finding_id": "D1",
+    "finding_state": "confirmed",
+    "git_commit": "958b9ec",
+    "process": "activate.memory_register.v1",
+    "repo": "Santo-Andre-Laboratory/DOCS",
+    "request_kind": "doc-audit",
+    "requested_action": "regenerate or annotate the snapshot from PROCESS_CATALOG.md + readiness checks; do not hand-edit",
+    "run_id": "DDA-2026-08-16-01",
+    "severity": "high",
+    "source": "playbook:lab_doc_drift_audit",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "doc_references_deprecated_process",
+      "confirmed"
+    ]
+  },
+  "confirmed_by": "none",
+  "did": "observed",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "if_ok": "",
+  "status": "candidate",
+  "this": "doc-audit finding DDA-2026-08-16-01/D1: CURRENT_RUNNABLE_PROCESSES.md lists deprecated activate.devin_session.v1 as runnable and omits activate.route_to_devin.v1",
+  "when": {
+    "registered_at": "2026-08-16T23:20:00Z"
+  },
+  "who": "devin_session:8203f7d2c9be4fff844e93ceb865c910"
+}

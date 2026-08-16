@@ -1,0 +1,49 @@
+{
+  "AUX": {
+    "activation_blocker": "ledger_unreachable:supabase_project_ipfbjwhnhgbxoynqmfxz_INACTIVE",
+    "activation_state": "pending_completion",
+    "contradicted_by": [
+      "no .rs file is tracked in this repo (git ls-files finds none)",
+      "CORPUS/configs contains only agent-plugin/; the referenced lab-clock.env.template and launchd plists do not exist"
+    ],
+    "docs_affected": [
+      "15_LAB_CLOCK.md:262-275",
+      "15_LAB_CLOCK.md:216-222",
+      "HANDOFF.md:382-424"
+    ],
+    "drift_class": "claim_without_evidence",
+    "evidence": [
+      "15_LAB_CLOCK.md:264 'Implemented in the lab CLI (cli/src/main.rs)' with a list of shipped subcommands",
+      "15_LAB_CLOCK.md:216-220 names a different layout (crates/lab-clock/src/{lib,time,ruler}.rs, cli/src/commands/{clock,executor}.rs)",
+      "no repository, commit, or hash is cited for either layout, so the claim cannot be verified or refuted from this repo"
+    ],
+    "finding_id": "D6",
+    "finding_state": "ghost",
+    "ghost_reason": "implementation may exist outside this repo; unknown is not false",
+    "git_commit": "958b9ec",
+    "process": "activate.memory_register.v1",
+    "repo": "Santo-Andre-Laboratory/DOCS",
+    "request_kind": "doc-audit",
+    "requested_action": "cite the implementing repo and commit hash for the shipped subcommands, or restate the section as planned; keep as Ghost until cited",
+    "run_id": "DDA-2026-08-16-01",
+    "severity": "high",
+    "source": "playbook:lab_doc_drift_audit",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "claim_without_evidence",
+      "ghost"
+    ]
+  },
+  "confirmed_by": "none",
+  "did": "observed",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "if_ok": "",
+  "status": "candidate",
+  "this": "doc-audit finding DDA-2026-08-16-01/D6: 15_LAB_CLOCK.md and HANDOFF.md claim clock/executor implementation in cli/src/main.rs, which is absent from this repo and has no repo pointer",
+  "when": {
+    "registered_at": "2026-08-16T23:20:00Z"
+  },
+  "who": "devin_session:8203f7d2c9be4fff844e93ceb865c910"
+}

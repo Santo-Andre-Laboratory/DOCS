@@ -1,0 +1,47 @@
+{
+  "AUX": {
+    "activation_blocker": "ledger_unreachable:supabase_project_ipfbjwhnhgbxoynqmfxz_INACTIVE",
+    "activation_state": "pending_completion",
+    "contradicted_by": [
+      "knowledge surfaced to this session is Lab-era, not ActGraph-era (9 Lab notes observed)"
+    ],
+    "docs_affected": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:8",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:40-42"
+    ],
+    "drift_class": "claim_without_evidence",
+    "evidence": [
+      "playbook inventory could not be listed: devin_playbook_manage(list) returned HTTP 403 'Missing required permission org.devins.use'",
+      "9 Lab-era knowledge notes were surfaced to this session (Lab No Fake Green, Devin Boundary, Verification & Critique, Formal Foundations, Field Completion Rules, Content vs Envelope, Process Catalog, Activation States, Security & Trust)",
+      "the doc cites no snapshot date or export for its counts"
+    ],
+    "finding_id": "D8",
+    "finding_state": "ghost",
+    "ghost_reason": "counts may have been accurate when written; current inventory is only partially observable from this session",
+    "git_commit": "958b9ec",
+    "process": "activate.memory_register.v1",
+    "repo": "Santo-Andre-Laboratory/DOCS",
+    "request_kind": "doc-audit",
+    "requested_action": "attach a dated inventory export or mark the counts as an observation dated 2026-06-21; keep as Ghost until an export exists",
+    "run_id": "DDA-2026-08-16-01",
+    "severity": "medium",
+    "source": "playbook:lab_doc_drift_audit",
+    "tags": [
+      "doc-audit",
+      "drift",
+      "claim_without_evidence",
+      "ghost"
+    ]
+  },
+  "confirmed_by": "none",
+  "did": "observed",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "if_ok": "",
+  "status": "candidate",
+  "this": "doc-audit finding DDA-2026-08-16-01/D8: 13_DEVIN_WEB_LAB_INTEGRATION.md states Devin Web inventory counts (17 legacy playbooks, 19 mostly ActGraph-era knowledge notes) with no evidence reference",
+  "when": {
+    "registered_at": "2026-08-16T23:20:00Z"
+  },
+  "who": "devin_session:8203f7d2c9be4fff844e93ceb865c910"
+}
