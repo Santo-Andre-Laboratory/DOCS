@@ -1,0 +1,120 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-cd5128d782794022a2a811fb9a79f817",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-08-16",
+  "when": "2026-08-16T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-cd5128d782794022a2a811fb9a79f817",
+  "playbook": "lab-morning-brief",
+  "skill": "lab-read-first",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-08-16.md",
+  "observation_window": "2026-08-15T13:00:00Z/2026-08-16T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "mcp_tool list_servers returns 'No MCP servers found'; all six automations report MCP servers: (none); no lab/supabase/psql binary and no ledger credential in this session",
+  "evidence_surfaces": [
+    "git (fresh clones of all four repos + worktree at 8fba524)",
+    "github_api via gh (pr list, repo view, check-runs)",
+    "devin_automation_manage list + get (all 6)",
+    "list_integrations",
+    "mcp_tool list_servers (none)",
+    "node verify-receipt.mjs (pinned reference verifier)",
+    "python3 gen_records.py (2026-08-10 audit generator, re-run from a non-base HEAD)",
+    "devin_session_search (403)",
+    "devin_schedule_manage (403)"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "standalone Santo-Andre-Laboratory/CORPUS still returns repository-not-found; gh repo list returns exactly DOCS (public), PROJECTIONS, AUTOMATION, ATLAS (private); the corpus lives in DOCS/CORPUS/",
+  "total_commits_24h": 0,
+  "in_window_commits": [],
+  "in_window_prs": [],
+  "silence_state": "zero commits on any branch of any of the four repos in the window and since 2026-08-12T13:15:05Z; last commit anywhere is dfffe93 (DOCS, 08-12 brief branch); 3d23h45m of total silence at 2026-08-16T13:00Z; the window contains no artifact at all, not even its own predecessor brief",
+  "missing_artifacts_verified_first_hand": "no branch, commit or PR exists for 2026-08-13, 2026-08-14 or 2026-08-15 in any repo; the newest brief branch is devin/1786540339-lab-morning-brief-2026-08-12",
+  "pr_totals": "56 open / 0 merged / 0 closed all-time in DOCS; reviews array empty on 56 of 56; 0 PRs opened in-window; cumulative admissions zero",
+  "main_head": "958b9ec unchanged since 2026-06-21 (56 days); DOCS remote branches 58; pushed_at 2026-08-12T13:15:11Z",
+  "other_repos_unchanged": "PROJECTIONS e12f6cb, AUTOMATION 9b16775, ATLAS d3e1e57 - no in-window commits on any branch",
+  "cadence_state": {
+    "claim": "the brief series' Friday/Saturday absence is systematic, not random",
+    "tally_2026_07_12_to_2026_08_15": "Sun 5/5, Mon 5/5, Tue 5/5, Wed 5/5, Thu 3/5, Fri 0/5, Sat 0/5",
+    "trigger": "auto-0ab89ae8e202422aa600b9b66d0a222b rrule FREQ=DAILY;BYHOUR=13;BYMINUTE=0, max_acu_limit 10, 1 invocation per 86400s, run as organization",
+    "automation_is_alive": "last invocation 2026-08-16T13:01:00Z succeeded (this session)",
+    "hypotheses_not_discriminated": [
+      "the automation does not fire on those weekdays",
+      "it fires and its sessions produce no artifact"
+    ],
+    "limit": "only the last invocation is exposed and org.sessions.view returns 403, so the loop cannot audit its own cadence"
+  },
+  "hash_verification_this_cycle": {
+    "lineage_2026_08_10_first_hand": {
+      "path": "CORPUS/audit/runs/2026-08-10_doc_drift_audit/ on origin/devin/1786381403-weekly-doc-drift-audit-2026-08-10, worktree HEAD 8fba524",
+      "committed_records_verifier": "29/29 pass node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs, 0 failures",
+      "rerun_from_non_base_head": "python3 gen_records.py then git status --porcelain returns zero lines - every file byte-identical",
+      "consequence_stated": "id == content_hash is a property of the record rather than of the rebuilding machine for this lineage; previously this claim was second-hand from sibling sessions",
+      "contrast_carried": "the 2026-08-09 lineage reads git rev-parse HEAD at run time (generate_records.py line 44) and mutates all 11 content_hash and id values when re-run off its base commit, per the 2026-08-12 brief",
+      "explicitly_not_meant": "not admission, not a Gate evaluation, and not agreement with the 15 findings"
+    },
+    "prior_brief_records_cross_session": "both 2026-08-12 candidate records, extracted from their branch into a clean path in this independent session, return receipt OK: 6bd24be73be9e017... (memory-register) and 50ddd908ba1d12e5... (evidence-closure)"
+  },
+  "ledger_project_state_secondhand": "sibling artifacts report supabase project ipfbjwhnhgbxoynqmfxz as INACTIVE; nothing new this cycle; this session verified none of them",
+  "supabase_mcp_state": "list_integrations reports Supabase MCP is_installed true, is_enabled true, installation_scope org - and it is attached to 0 of 6 automations",
+  "automation_state": [
+    "auto-0ab89ae8 Morning Brief (daily 13:00Z) last invocation 2026-08-16T13:01:00Z succeeded - this session",
+    "auto-8b82c1aa Lab Pulse (every 6h) last invocation 2026-08-16T12:00:11Z succeeded; no artifact in any repo across the silent stretch; prompt still references lab-bootstrap and macro !war_room",
+    "auto-ea47f2ec Weekly Doc Drift Audit last invocation 2026-08-10T17:00:43Z succeeded; next due 2026-08-17T17:00Z",
+    "auto-c702967b PR Opened -> Verification last invocation 2026-06-16T04:10:08Z; filters repository.full_name == Santo-Andre-Laboratory/CORPUS, which is 404",
+    "auto-81f4d931 CI Failure Investigation - same 404 repository filter, no invocation reported",
+    "auto-cb850409 Release Tag -> Evidence Bundle - same 404 repository filter, no invocation reported"
+  ],
+  "ci_state": "gh api repos/Santo-Andre-Laboratory/DOCS/commits/main/check-runs total_count 0; no .github/workflows directory in any of the four repos",
+  "exposed_credential_state": "DOCS/.devin/config.local.json still tracked on main, blob fafe705, byte-identical for a ninth consecutive brief, 56 days since initial commit 958b9ec; gh api reports DOCS visibility public. No value was printed, copied, rotated or deleted by this session.",
+  "brief_series_state": "23 local artifacts 2026-07-12 to 2026-08-12; missing 07-16, 07-17, 07-18, 07-24, 07-25, 07-31, 08-01, 08-07, 08-08, 08-13, 08-14, 08-15",
+  "permission_denials": [
+    "devin_session_search created_after 1786622400 -> HTTP 403 missing org.sessions.view",
+    "devin_schedule_manage list -> HTTP 403 missing org.schedules.manage"
+  ],
+  "cards": [
+    "Card 1 movement: nothing moved in the Lab; the only movement is verification-side and now first-hand - the 2026-08-10 lineage is reproducible from any commit (29/29 verifier, byte-identical re-run at 8fba524) while the 2026-08-09 lineage is not",
+    "Card 2 blocker (carried, high, 9th cycle): the mcp.devin.ai bearer token is still on main of the org's only public repo, 56 days",
+    "Card 3 ghost sharpened: the brief's Fri/Sat absence is systematic (0/10) against Sun-Wed 20/20, and the loop cannot audit its own cadence because only the last invocation is exposed and org.sessions.view is 403"
+  ],
+  "ghosts": [
+    "ghost.brief-cadence-systematic.2026-07-12-to-2026-08-15 (sharpened: Fri 0/5 and Sat 0/5 with a FREQ=DAILY trigger; non-fire vs empty-fire not discriminated)",
+    "ghost.empty-window-no-self-artifact.2026-08-16 (new: first window containing no artifact at all, including no predecessor brief)",
+    "ghost.content-address-environment-dependence.2026-08-09-lineage (carried)",
+    "ghost.audit-lineage-fork.2026-08-10 (carried: two lineages, two ID schemes, two hash-stability semantics, both unmerged)",
+    "ghost.token-exposure-window.2026-06-21-to-2026-08-16 (carried, 56 days)",
+    "ghost.ledger-window-unreadable.2026-08-16 (carried: in-window Act movement unknown, not zero)",
+    "ghost.ledger-project-inactive.2026-08-09 (carried, second-hand)",
+    "ghost.unattributed-session-surface.2026-08-03-to-2026-08-10 (carried: 08-09 audit and 08-10 synthesis still match no automation)",
+    "ghost.verification-fleet-404.2026-06-16 (carried: three automations filter a repository that does not exist)",
+    "ghost.lab-pulse-invisible-work.2026-06-to-2026-08 (carried and sharpened: succeeded fires with zero observable artifacts)"
+  ],
+  "decisions_for_dan": [
+    "1 - rotate the Devin MCP token and untrack .devin/config.local.json; ninth cycle, 56 days, public repo, control-plane scope",
+    "2 - adopt the 2026-08-10 lineage as canonical (CORPUS/audit/runs/<date>/ + F-numbering, base commit as a pinned literal, never runtime git rev-parse HEAD) and wire the vendored verify-receipt.mjs over CORPUS/**/*.act.json plus a non-base-commit determinism check as the org's first CI check",
+    "3 - state the intended operating mode: whether the brief is meant to run seven days a week (then grant org.sessions.view to diagnose the Fri/Sat/Thu misses) or Sun-Thu (then change the rrule), and whether the ledger is being restored with read-scoped access or declared intentionally cold"
+  ],
+  "external_consequences_created": "none",
+  "admission_claimed": false,
+  "AUX_notes": "Morning brief projection candidate for the 2026-08-15T13:00Z/2026-08-16T13:00Z window. Candidate material only; not a hidden source of truth. No document on main was modified, no PR merged or closed, no branch merged, no generator edited, no CI added, no automation, permission, schedule or MCP configuration changed, no Supabase project restored, no credential rotated or printed. The audit generator re-run was performed in a throwaway git worktree and was not committed.",
+  "hashes": {
+    "tuple_hash": "20c80e0c62f77aff971f268d47c1eea4408786c335b1f88e569b95b339e3a544",
+    "content_hash": "0cafe9ed5e593eede647a164baa5721c433838a716e1f4cd8e6ca6bfa63c359d",
+    "algorithm": "sha256"
+  },
+  "id": "0cafe9ed5e593eede647a164baa5721c433838a716e1f4cd8e6ca6bfa63c359d"
+}
