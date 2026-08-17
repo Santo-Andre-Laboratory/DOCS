@@ -1,0 +1,52 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "00_STRUCTURE.md layer tree omits active root docs (17_LAB_FOUNDERS_GUIDE.md, HANDOFF.md) and its '309 arquivos ... Sem lixo' claim does not match the repo",
+  "when": "2026-08-17T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-17T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "low",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-17_doc_drift_audit",
+    "finding_slug": "f8-structure-index-stale-inventory",
+    "drift_type": "stale_doc / incomplete_index / unverified_count",
+    "severity": "low",
+    "expected": "00_STRUCTURE.md presents itself as the general structure of the repo ('309 arquivos úteis. Sem .DS_Store. Sem lixo.') and enumerates the Belief Layer docs 00-08, 10-16.",
+    "found": "Two active root documents are absent from the tree entirely: `17_LAB_FOUNDERS_GUIDE.md` (cited by other docs) and `HANDOFF.md` (used as counter-evidence for F4). The repo tracks 313 files (`git ls-files | wc -l`) rather than 309, and includes `test_hello.txt` (content: 'hello'), a stray scratch file present since the initial commit, contradicting 'Sem lixo'.",
+    "evidence_refs": [
+      "00_STRUCTURE.md:3",
+      "00_STRUCTURE.md:10-26",
+      "00_STRUCTURE.md:90-124",
+      "test_hello.txt:1"
+    ],
+    "counter_evidence_refs": [
+      "17_LAB_FOUNDERS_GUIDE.md (exists at repo root; not listed in 00_STRUCTURE.md)",
+      "HANDOFF.md (exists at repo root; not listed in 00_STRUCTURE.md)",
+      "logs/audit_commands.md (git ls-files | wc -l => 313; grep for 17_LAB/HANDOFF/test_hello in 00_STRUCTURE.md => no tree entry)"
+    ],
+    "confirmed": true,
+    "note": "Carried over from 2026-07-27 (first raised there); still open. Low severity: an index doc drifting behind added files causes no wrong wiring, but it hides two docs used as canon/counter-evidence elsewhere in this audit. The count discrepancy may also reflect a different counting rule ('úteis' vs tracked); the omissions are unambiguous. Register-only — regenerate the index rather than hand-patching, and route removal of `test_hello.txt` for review.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "7ab553ba29751a98351269a51aa23222d40b9bc5e3cc696064f902dd1cfeaf0c",
+    "content_hash": "1053f2ba7b52fc75ef5946f86098b63a16cac88068da17020ee9a6e0a06dedc3"
+  },
+  "id": "1053f2ba7b52fc75ef5946f86098b63a16cac88068da17020ee9a6e0a06dedc3"
+}

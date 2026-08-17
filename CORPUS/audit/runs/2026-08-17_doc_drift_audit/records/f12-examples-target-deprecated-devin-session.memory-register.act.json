@@ -1,0 +1,55 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "Process examples still target deprecated `activate.devin_session.v1` and describe `route-to-devin` as a future possibility",
+  "when": "2026-08-17T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-17T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "medium",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-17_doc_drift_audit",
+    "finding_slug": "f12-examples-target-deprecated-devin-session",
+    "drift_type": "superseded_document / stale forward-looking claim",
+    "severity": "medium",
+    "expected": "PROCESS_CATALOG.md:68-71 marks `activate.devin_session.v1` Deprecated ('Do not activate new records against these', 'Superseded by activate.route_to_devin.v1') and the contract 09_processes/lab/processes/route-to-devin.v1.md already exists as Active. Worked examples are the copy-paste surface for operators, so they must instantiate the live contract.",
+    "found": "examples/devin-session.complete.md:11,21,39,53 and examples/devin-session.missing-evidence.md:11,21,50 author records with `did: request_devin_session` / `process: activate.devin_session.v1`; examples/research-experiment.route-to-devin.md:58,63 does the same despite its filename, and its :70 still says 'In a future version, this envelope may be classified as process_class: envelope … For now, devin-session.v1 remains content for backward compatibility'; examples/composition-by-hash.md:262 likewise says 'In a future version, devin-session.v1 may become route-to-devin.v1'. That future already shipped.",
+    "evidence_refs": [
+      "09_processes/lab/examples/devin-session.complete.md:11",
+      "09_processes/lab/examples/devin-session.complete.md:21",
+      "09_processes/lab/examples/devin-session.missing-evidence.md:11",
+      "09_processes/lab/examples/devin-session.missing-evidence.md:21",
+      "09_processes/lab/examples/research-experiment.route-to-devin.md:58",
+      "09_processes/lab/examples/research-experiment.route-to-devin.md:63",
+      "09_processes/lab/examples/research-experiment.route-to-devin.md:70",
+      "09_processes/lab/examples/composition-by-hash.md:262"
+    ],
+    "counter_evidence_refs": [
+      "09_processes/lab/PROCESS_CATALOG.md:68-71",
+      "09_processes/lab/processes/route-to-devin.v1.md"
+    ],
+    "confirmed": true,
+    "note": "New in this lineage this week. Sibling of F2/F3 (same deprecation, different surface): F2 is the generated runnable snapshot, F3 the contract frontmatter, F12 the examples. Register-only.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "3e7c4edb630ff97bbad54a8870e72efafa24073e04f3ba1d2db146b1e98ad08b",
+    "content_hash": "be34f1fab3b82d508cefadb714631c43832cc9483b1faadea93b124a9b640bdf"
+  },
+  "id": "be34f1fab3b82d508cefadb714631c43832cc9483b1faadea93b124a9b640bdf"
+}

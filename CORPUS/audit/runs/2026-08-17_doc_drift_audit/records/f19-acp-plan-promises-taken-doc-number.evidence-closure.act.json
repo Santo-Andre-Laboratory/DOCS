@@ -1,0 +1,46 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "f8af388f0d9a2aa096bad4c7c315701160d03cbc0eac58bf6a971e4a9ca3570e",
+  "when": "2026-08-17T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-08-17T17:00:00Z",
+  "completed_at": "2026-08-17T17:00:00Z",
+  "subject_ref": "f8af388f0d9a2aa096bad4c7c315701160d03cbc0eac58bf6a971e4a9ca3570e",
+  "idempotency_key": "evclose-2026-08-17-f19-acp-plan-promises-taken-doc-number",
+  "evidence_closure": {
+    "input_record_hash": "f8af388f0d9a2aa096bad4c7c315701160d03cbc0eac58bf6a971e4a9ca3570e",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-08-17T17:00:00Z",
+    "completed_at": "2026-08-17T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "14_LAB_ACP_AGENT_PLAN.md:264",
+      "15_LAB_CLOCK.md (tracked at 958b9ec)",
+      "00_STRUCTURE.md:10-25"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f19-acp-plan-promises-taken-doc-number.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "f8af388f0d9a2aa096bad4c7c315701160d03cbc0eac58bf6a971e4a9ca3570e"
+    },
+    "verification_basis": "Internal to Santo-Andre-Laboratory/DOCS@958b9ec: working-tree listing vs the cited plan line."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "f38cbdc4f8c3c61c1bfa5118a2690223f970deed25d00d1fbef67c88408af170",
+    "content_hash": "e444d1f3f80ff418f1cc76e4933356e1b1567902b585300bda40b9ddc3bfe9d1"
+  },
+  "id": "e444d1f3f80ff418f1cc76e4933356e1b1567902b585300bda40b9ddc3bfe9d1"
+}

@@ -1,0 +1,82 @@
+== f1-lab_log-canonical-ledger-drift.evidence-closure.act.json
+✓ receipt OK
+== f1-lab_log-canonical-ledger-drift.memory-register.act.json
+✓ receipt OK
+== f10-doc13-cites-nonexistent-process-contracts.evidence-closure.act.json
+✓ receipt OK
+== f10-doc13-cites-nonexistent-process-contracts.memory-register.act.json
+✓ receipt OK
+== f11-meu-lab-repo-wiring-404.evidence-closure.act.json
+✓ receipt OK
+== f11-meu-lab-repo-wiring-404.memory-register.act.json
+✓ receipt OK
+== f12-examples-target-deprecated-devin-session.evidence-closure.act.json
+✓ receipt OK
+== f12-examples-target-deprecated-devin-session.memory-register.act.json
+✓ receipt OK
+== f13-documented-record-shape-violates-pinned-canon.evidence-closure.act.json
+✓ receipt OK
+== f13-documented-record-shape-violates-pinned-canon.memory-register.act.json
+✓ receipt OK
+== f14-schedule-json-macros-and-cron-disagree.evidence-closure.act.json
+✓ receipt OK
+== f14-schedule-json-macros-and-cron-disagree.memory-register.act.json
+✓ receipt OK
+== f15-doc13-duplicate-section-number.evidence-closure.act.json
+✓ receipt OK
+== f15-doc13-duplicate-section-number.memory-register.act.json
+✓ receipt OK
+== f16-hyphenated-playbook-macro-namespace-does-not-exist.evidence-closure.act.json
+✓ receipt OK
+== f16-hyphenated-playbook-macro-namespace-does-not-exist.memory-register.act.json
+✓ receipt OK
+== f17-doc13-legacy-inventory-contradicts-own-rebuild-log.evidence-closure.act.json
+✓ receipt OK
+== f17-doc13-legacy-inventory-contradicts-own-rebuild-log.memory-register.act.json
+✓ receipt OK
+== f18-terminology-transition-open-decision-and-doc-range.evidence-closure.act.json
+✓ receipt OK
+== f18-terminology-transition-open-decision-and-doc-range.memory-register.act.json
+✓ receipt OK
+== f19-acp-plan-promises-taken-doc-number.evidence-closure.act.json
+✓ receipt OK
+== f19-acp-plan-promises-taken-doc-number.memory-register.act.json
+✓ receipt OK
+== f2-current-runnable-processes-deprecated-active.evidence-closure.act.json
+✓ receipt OK
+== f2-current-runnable-processes-deprecated-active.memory-register.act.json
+✓ receipt OK
+== f20-ledger-state-unverifiable-supabase-inactive.memory-register.act.json
+✓ receipt OK
+== f21-ecosystem-passport-surface-not-reachable.memory-register.act.json
+✓ receipt OK
+== f22-knowledge-note-lab-structure-scopes-docs-00-13.evidence-closure.act.json
+✓ receipt OK
+== f22-knowledge-note-lab-structure-scopes-docs-00-13.memory-register.act.json
+✓ receipt OK
+== f3-devin-session-frontmatter-status-active.evidence-closure.act.json
+✓ receipt OK
+== f3-devin-session-frontmatter-status-active.memory-register.act.json
+✓ receipt OK
+== f4-invented-mcp-write-wiring.evidence-closure.act.json
+✓ receipt OK
+== f4-invented-mcp-write-wiring.memory-register.act.json
+✓ receipt OK
+== f5-unverifiable-source-line-citations.memory-register.act.json
+✓ receipt OK
+== f6-ecosystem-github-repo-topology-stale.evidence-closure.act.json
+✓ receipt OK
+== f6-ecosystem-github-repo-topology-stale.memory-register.act.json
+✓ receipt OK
+== f7-ecosystem-devin-acp-built-tag.evidence-closure.act.json
+✓ receipt OK
+== f7-ecosystem-devin-acp-built-tag.memory-register.act.json
+✓ receipt OK
+== f8-structure-index-stale-inventory.evidence-closure.act.json
+✓ receipt OK
+== f8-structure-index-stale-inventory.memory-register.act.json
+✓ receipt OK
+== f9-ecosystem-doors-mcp-built-tag.evidence-closure.act.json
+✓ receipt OK
+== f9-ecosystem-doors-mcp-built-tag.memory-register.act.json
+✓ receipt OK
