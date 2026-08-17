@@ -1,0 +1,296 @@
+{
+  "run_id": "2026-08-17_doc_drift_audit",
+  "created_at": "2026-08-17T17:00:00Z",
+  "repo": "Santo-Andre-Laboratory/DOCS",
+  "commit": "958b9ec",
+  "skill": "lab-doc-audit",
+  "read_first": "lab-read-first",
+  "playbook": "!lab_doc_drift_audit",
+  "record_shape": "logline.receipt.v0 (flat string slots, top-level AUX, hashes+id)",
+  "content_hash_method": "tuple_hash = sha256(JCS(nine slots)); content_hash = id = sha256(JCS(record without id/hashes)); JCS = RFC 8785 (json sort_keys, separators (',',':'), utf-8)",
+  "verifier": "external/LogLine-Foundation/conformance/tools/verify-receipt.mjs (all records PASS)",
+  "note": "Run folder = operational evidence, NOT the ledger. No record here is admitted. No auto-merge.",
+  "findings": [
+    {
+      "finding": "f1-lab_log-canonical-ledger-drift",
+      "severity": "high",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f1-lab_log-canonical-ledger-drift.memory-register.act.json",
+        "content_hash": "32d0528bf36de9a4057642188119ff0f4c025d435b37525020cf2eae5c155825"
+      },
+      "evidence_closure": {
+        "file": "records/f1-lab_log-canonical-ledger-drift.evidence-closure.act.json",
+        "content_hash": "1607f3762038e9e1be2587f8e475c57f7822d27c39ade603fa174d1ea960ab08"
+      }
+    },
+    {
+      "finding": "f2-current-runnable-processes-deprecated-active",
+      "severity": "high",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f2-current-runnable-processes-deprecated-active.memory-register.act.json",
+        "content_hash": "a5c2904e2472e61ef2f080b940a2e29ee45cba8f9678c30086650183c35867e8"
+      },
+      "evidence_closure": {
+        "file": "records/f2-current-runnable-processes-deprecated-active.evidence-closure.act.json",
+        "content_hash": "e893bd13f8e86647da440e2f3f8eaf51a6a75f07292819ebc267fa8fdf5ca5d8"
+      }
+    },
+    {
+      "finding": "f3-devin-session-frontmatter-status-active",
+      "severity": "medium",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f3-devin-session-frontmatter-status-active.memory-register.act.json",
+        "content_hash": "59f9ce124eacf9e956484ce645986402fac9658796acbdda76240e8885880433"
+      },
+      "evidence_closure": {
+        "file": "records/f3-devin-session-frontmatter-status-active.evidence-closure.act.json",
+        "content_hash": "80c9df3373dbd051f46826a4a1410508707e9f29421bd8db94ee2b68bf54034b"
+      }
+    },
+    {
+      "finding": "f4-invented-mcp-write-wiring",
+      "severity": "high",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f4-invented-mcp-write-wiring.memory-register.act.json",
+        "content_hash": "47872b9da5a02587769c0dacfb125f6a08bd8677dfb03c9af715a477f38db5e7"
+      },
+      "evidence_closure": {
+        "file": "records/f4-invented-mcp-write-wiring.evidence-closure.act.json",
+        "content_hash": "089ba1a330ff26470f85c6a9189ad0dd7ec4fc26d5df9042db4ff6ae1ce2fe8a"
+      }
+    },
+    {
+      "finding": "f5-unverifiable-source-line-citations",
+      "severity": "low",
+      "confirmed": false,
+      "memory_register": {
+        "file": "records/f5-unverifiable-source-line-citations.memory-register.act.json",
+        "content_hash": "e667e273714965f5d298e5db0cc0502d2b3b9d89a3785bd23ed70ded53052ba5"
+      }
+    },
+    {
+      "finding": "f6-ecosystem-github-repo-topology-stale",
+      "severity": "medium",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f6-ecosystem-github-repo-topology-stale.memory-register.act.json",
+        "content_hash": "d6a437e3b40a2a11096e272d2c7cb8713f82fa9293396c1b00c0e17dc6125e24"
+      },
+      "evidence_closure": {
+        "file": "records/f6-ecosystem-github-repo-topology-stale.evidence-closure.act.json",
+        "content_hash": "20fdae87085589054ce9f9dd94d06ae039d3040174a3d9e83b4a5cfb950f4f93"
+      }
+    },
+    {
+      "finding": "f7-ecosystem-devin-acp-built-tag",
+      "severity": "medium",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f7-ecosystem-devin-acp-built-tag.memory-register.act.json",
+        "content_hash": "7ffd493f77db831ccdd34ef27585f98a4e44f116d5a4d180ff107f52727849c7"
+      },
+      "evidence_closure": {
+        "file": "records/f7-ecosystem-devin-acp-built-tag.evidence-closure.act.json",
+        "content_hash": "1cb0a0f0507a7d0de2f6df612a9871fce42d7baaeea06c5548ea3642674fce3e"
+      }
+    },
+    {
+      "finding": "f8-structure-index-stale-inventory",
+      "severity": "low",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f8-structure-index-stale-inventory.memory-register.act.json",
+        "content_hash": "1053f2ba7b52fc75ef5946f86098b63a16cac88068da17020ee9a6e0a06dedc3"
+      },
+      "evidence_closure": {
+        "file": "records/f8-structure-index-stale-inventory.evidence-closure.act.json",
+        "content_hash": "df5aa6e0e308298f85fb1250b4fecbff59aa078f349adf660f7095ec1f8158e3"
+      }
+    },
+    {
+      "finding": "f9-ecosystem-doors-mcp-built-tag",
+      "severity": "medium",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f9-ecosystem-doors-mcp-built-tag.memory-register.act.json",
+        "content_hash": "45fc43554851fce0f6a80a7bb41987953ec5594d0e6b965ac8279614dcda01d1"
+      },
+      "evidence_closure": {
+        "file": "records/f9-ecosystem-doors-mcp-built-tag.evidence-closure.act.json",
+        "content_hash": "239fdf63b63c88ece843096cfa340065744d0def78f73808d845f954db67cdd0"
+      }
+    },
+    {
+      "finding": "f10-doc13-cites-nonexistent-process-contracts",
+      "severity": "low",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f10-doc13-cites-nonexistent-process-contracts.memory-register.act.json",
+        "content_hash": "2e74ae054888dd223a963ee9ff095ab5d7e73706a09eb7c0052a79c6dd5889e0"
+      },
+      "evidence_closure": {
+        "file": "records/f10-doc13-cites-nonexistent-process-contracts.evidence-closure.act.json",
+        "content_hash": "73c3f7c1ecfafe1ed5c92efbd4854500da60fe00a8b46e3faa0fe4e5e77be50e"
+      }
+    },
+    {
+      "finding": "f11-meu-lab-repo-wiring-404",
+      "severity": "high",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f11-meu-lab-repo-wiring-404.memory-register.act.json",
+        "content_hash": "818815f2899f4b56f4e785bcf7141cef18d94dc59e31840d1b2de340bd34b23f"
+      },
+      "evidence_closure": {
+        "file": "records/f11-meu-lab-repo-wiring-404.evidence-closure.act.json",
+        "content_hash": "332ec4055fcbe3038684269aa2ecf3d09db4549b0a3d0f166b6de3c07646ca62"
+      }
+    },
+    {
+      "finding": "f12-examples-target-deprecated-devin-session",
+      "severity": "medium",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f12-examples-target-deprecated-devin-session.memory-register.act.json",
+        "content_hash": "be34f1fab3b82d508cefadb714631c43832cc9483b1faadea93b124a9b640bdf"
+      },
+      "evidence_closure": {
+        "file": "records/f12-examples-target-deprecated-devin-session.evidence-closure.act.json",
+        "content_hash": "27d8416f57bb604e731e5ec39dfeef952e06414aba1818668d8c8072889ea96e"
+      }
+    },
+    {
+      "finding": "f13-documented-record-shape-violates-pinned-canon",
+      "severity": "high",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f13-documented-record-shape-violates-pinned-canon.memory-register.act.json",
+        "content_hash": "ef6ad265d7adc9c958768499b2701253e173b06ba89cccfd96634300405f0253"
+      },
+      "evidence_closure": {
+        "file": "records/f13-documented-record-shape-violates-pinned-canon.evidence-closure.act.json",
+        "content_hash": "cb5446771c105008a42d7c961e21a88c4173cabca75591f2a9780f4025442df3"
+      }
+    },
+    {
+      "finding": "f14-schedule-json-macros-and-cron-disagree",
+      "severity": "medium",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f14-schedule-json-macros-and-cron-disagree.memory-register.act.json",
+        "content_hash": "889a0b0ae2638aaf90a99ddcb2cf62917c70d1536953bfee122f75453cedbfae"
+      },
+      "evidence_closure": {
+        "file": "records/f14-schedule-json-macros-and-cron-disagree.evidence-closure.act.json",
+        "content_hash": "0e02db243d4314c982adcd0198c368d52aa0934a55d43255e9d375aed0a28fd9"
+      }
+    },
+    {
+      "finding": "f15-doc13-duplicate-section-number",
+      "severity": "low",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f15-doc13-duplicate-section-number.memory-register.act.json",
+        "content_hash": "e582a0612e138a4e3a86e119e3955d91f03e95cdcd428d72949ffd4bc80654df"
+      },
+      "evidence_closure": {
+        "file": "records/f15-doc13-duplicate-section-number.evidence-closure.act.json",
+        "content_hash": "a42ce8cc3ee60a07fbccfd24a2ea8828f59f69c82ddbe193f75fb5448388053b"
+      }
+    },
+    {
+      "finding": "f16-hyphenated-playbook-macro-namespace-does-not-exist",
+      "severity": "high",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f16-hyphenated-playbook-macro-namespace-does-not-exist.memory-register.act.json",
+        "content_hash": "219e82efb76d1257422dad0c80da71944671f524d3b5ce13d5639e24cc403e2a"
+      },
+      "evidence_closure": {
+        "file": "records/f16-hyphenated-playbook-macro-namespace-does-not-exist.evidence-closure.act.json",
+        "content_hash": "92d51b1c03acf4614956a9ac0e9b92f6cdaaca4fde44596f986a00258bd83f49"
+      }
+    },
+    {
+      "finding": "f17-doc13-legacy-inventory-contradicts-own-rebuild-log",
+      "severity": "medium",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f17-doc13-legacy-inventory-contradicts-own-rebuild-log.memory-register.act.json",
+        "content_hash": "a70b2c6da6ba2320113dab46d9a4d03b5aceb6bdd724d142edd2831b80907832"
+      },
+      "evidence_closure": {
+        "file": "records/f17-doc13-legacy-inventory-contradicts-own-rebuild-log.evidence-closure.act.json",
+        "content_hash": "910c95b941ab01a3f4d1176c75a9d455f2c326a2c8e2eac05b0c3245af4c6319"
+      }
+    },
+    {
+      "finding": "f18-terminology-transition-open-decision-and-doc-range",
+      "severity": "medium",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f18-terminology-transition-open-decision-and-doc-range.memory-register.act.json",
+        "content_hash": "66d5c724cc9a5732f2f83be75143183209b8566cb33eca23a0338bc7a28179ff"
+      },
+      "evidence_closure": {
+        "file": "records/f18-terminology-transition-open-decision-and-doc-range.evidence-closure.act.json",
+        "content_hash": "d20778d1590d74bf62d6861f73893acb719ff68b50632d86df6bdde800603742"
+      }
+    },
+    {
+      "finding": "f19-acp-plan-promises-taken-doc-number",
+      "severity": "low",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f19-acp-plan-promises-taken-doc-number.memory-register.act.json",
+        "content_hash": "f8af388f0d9a2aa096bad4c7c315701160d03cbc0eac58bf6a971e4a9ca3570e"
+      },
+      "evidence_closure": {
+        "file": "records/f19-acp-plan-promises-taken-doc-number.evidence-closure.act.json",
+        "content_hash": "e444d1f3f80ff418f1cc76e4933356e1b1567902b585300bda40b9ddc3bfe9d1"
+      }
+    },
+    {
+      "finding": "f20-ledger-state-unverifiable-supabase-inactive",
+      "severity": "high",
+      "confirmed": false,
+      "memory_register": {
+        "file": "records/f20-ledger-state-unverifiable-supabase-inactive.memory-register.act.json",
+        "content_hash": "e21279b396e41a0b0459dfc5c08c2ae5b0d741dbf3db6064d2770e25dd2d4c62"
+      }
+    },
+    {
+      "finding": "f21-ecosystem-passport-surface-not-reachable",
+      "severity": "medium",
+      "confirmed": false,
+      "memory_register": {
+        "file": "records/f21-ecosystem-passport-surface-not-reachable.memory-register.act.json",
+        "content_hash": "417e6d6831650e4c8fc56a731a3ca8181da21e9f0e46e20bce2b7d3aa8a0b620"
+      }
+    },
+    {
+      "finding": "f22-knowledge-note-lab-structure-scopes-docs-00-13",
+      "severity": "low",
+      "confirmed": true,
+      "memory_register": {
+        "file": "records/f22-knowledge-note-lab-structure-scopes-docs-00-13.memory-register.act.json",
+        "content_hash": "6aa355f005721bb94f6433bb77abbb2ad961849bf0a31ee742bd046fa751d9e0"
+      },
+      "evidence_closure": {
+        "file": "records/f22-knowledge-note-lab-structure-scopes-docs-00-13.evidence-closure.act.json",
+        "content_hash": "40f9cd8a63ac95428431cb6753df4fa02070ea4aaed336d00466e7a784dfddf5"
+      }
+    }
+  ],
+  "counts": {
+    "findings": 22,
+    "confirmed": 19,
+    "ghost": 3,
+    "memory_register_records": 22,
+    "evidence_closure_records": 19
+  }
+}

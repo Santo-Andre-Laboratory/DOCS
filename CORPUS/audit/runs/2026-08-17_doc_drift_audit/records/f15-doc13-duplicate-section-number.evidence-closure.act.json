@@ -1,0 +1,46 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "e582a0612e138a4e3a86e119e3955d91f03e95cdcd428d72949ffd4bc80654df",
+  "when": "2026-08-17T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-08-17T17:00:00Z",
+  "completed_at": "2026-08-17T17:00:00Z",
+  "subject_ref": "e582a0612e138a4e3a86e119e3955d91f03e95cdcd428d72949ffd4bc80654df",
+  "idempotency_key": "evclose-2026-08-17-f15-doc13-duplicate-section-number",
+  "evidence_closure": {
+    "input_record_hash": "e582a0612e138a4e3a86e119e3955d91f03e95cdcd428d72949ffd4bc80654df",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-08-17T17:00:00Z",
+    "completed_at": "2026-08-17T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:47",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:55",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:62"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f15-doc13-duplicate-section-number.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "e582a0612e138a4e3a86e119e3955d91f03e95cdcd428d72949ffd4bc80654df"
+    },
+    "verification_basis": "Internal to Santo-Andre-Laboratory/DOCS@958b9ec: heading listing captured in logs/audit_commands.md."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "12c9948506eee1995f63c31f3f85896a71e148af0ef11830fe9aad849c391c7f",
+    "content_hash": "a42ce8cc3ee60a07fbccfd24a2ea8828f59f69c82ddbe193f75fb5448388053b"
+  },
+  "id": "a42ce8cc3ee60a07fbccfd24a2ea8828f59f69c82ddbe193f75fb5448388053b"
+}
