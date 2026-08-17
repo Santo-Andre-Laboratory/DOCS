@@ -1,0 +1,177 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-3cc357e4ea9f4d34a91b12d8dd3d2723",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-08-17",
+  "when": "2026-08-17T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-3cc357e4ea9f4d34a91b12d8dd3d2723",
+  "playbook": "lab-morning-brief",
+  "skill": "lab-read-first",
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-08-17.md",
+  "observation_window": "2026-08-16T13:00:00Z/2026-08-17T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "verified first-hand this cycle: getent hosts ipfbjwhnhgbxoynqmfxz.supabase.co returns no result and GET https://ipfbjwhnhgbxoynqmfxz.supabase.co/rest/v1/logline_acts?select=id returns HTTP 000; no MCP server, no lab binary and no ledger credential in this session",
+  "evidence_surfaces": [
+    "git (fresh clones of all four repos; log --all --since; ls-tree; ls-files -s; archive into /tmp)",
+    "github_api via gh (pr list --state all, repo view, api commits/main/check-runs, api repos/.../CORPUS 404)",
+    "devin_automation_manage list + get (all 6 automations)",
+    "node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs over all 14 in-window .act.json files",
+    "getent hosts + curl against the ledger REST endpoint",
+    "devin_session_search (403), devin_schedule_manage list (403)"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "standalone Santo-Andre-Laboratory/CORPUS returns HTTP 404 to gh api and repository-not-found to git clone; gh repo list returns exactly DOCS (public), PROJECTIONS, AUTOMATION, ATLAS (private); the corpus is the CORPUS/ directory inside DOCS",
+  "silence_state": "the four-day silence reported on 2026-08-16 ended: 3 commits in the window, all in DOCS, all produced by Lab loops; PROJECTIONS, AUTOMATION and ATLAS remain untouched since June",
+  "in_window_commits": [
+    "8340afc 2026-08-16T13:07:24Z morning brief projection 2026-08-16 (3 files, 2 candidate Acts)",
+    "cdf5f38 2026-08-16T23:09:55Z doc drift audit DDA-2026-08-16-01 (16 files, 10 candidate Acts, run folder under runs/2026-08-16/)",
+    "28febee 2026-08-17T09:06:23Z weekly research synthesis 2026-08-17 (3 files, 2 candidate Acts incl. 1 Ghost)"
+  ],
+  "in_window_prs": [
+    "#57 2026-08-16T13:07:54Z morning brief 2026-08-16",
+    "#58 2026-08-16T23:11:25Z doc drift audit DDA-2026-08-16-01",
+    "#59 2026-08-17T09:06:40Z weekly synthesis 2026-08-17"
+  ],
+  "pr_totals": "59 open / 0 merged / 0 closed all-time in DOCS; reviews array empty on 59 of 59; review_comments 0 on #57, #58 and #59",
+  "main_head": "958b9ec unchanged since 2026-06-21 (57 days); main is still a single-commit branch; 61 remote branches; DOCS pushed_at 2026-08-17T09:06:24Z; visibility public",
+  "other_repos_unchanged": "PROJECTIONS e12f6cb, AUTOMATION 9b16775, ATLAS d3e1e57 - no in-window commits on any branch",
+  "card_1_event_ring_bound_to_nonexistent_repo": {
+    "claim": "three of six automations trigger on a repository that does not exist, so the verification link of the Lab's own operating chain has never executed",
+    "automations": [
+      "auto-c702967bb2f84525b5bbd008c05ef4bc PR Opened -> Verification, filter repository.full_name eq Santo-Andre-Laboratory/CORPUS, last invocation 2026-06-16T04:10:08Z",
+      "auto-81f4d9313f634a21a07678a78ff8fbc8 CI Failure Investigation, same filter, no invocation reported",
+      "auto-cb85040954fa496f8e2d15e752c15601 Release Tag -> Evidence Bundle, same filter, no invocation reported"
+    ],
+    "corroborating_surface": "59 PRs opened in DOCS since 2026-06-16 with reviews empty on all 59 and review_comments 0 on the three newest",
+    "consequence_stated": "every zero-admission number in the brief series is downstream of this repository name; the loop did not fail, it was never addressed",
+    "remedy_not_executed": "one string per automation (CORPUS -> DOCS), or create the CORPUS repository; routed to Dan, no automation or trigger changed by this session"
+  },
+  "card_2_candidate_shape_failure": {
+    "claim": "12 of the 12 candidate Acts produced by the two non-brief loops in this window have no content address",
+    "verifier": "node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs (vendored, pinned at 958b9ec)",
+    "results": {
+      "morning_brief_2026_08_16": "2/2 receipt OK",
+      "doc_drift_audit_DDA_2026_08_16_01": "0/10 - missing required field id",
+      "weekly_synthesis_2026_08_17": "0/2 - missing required field id"
+    },
+    "missing_fields_observed": [
+      "receipt_version",
+      "json_canonicalization",
+      "hashes",
+      "id"
+    ],
+    "consequence_stated": "without id == content_hash these records cannot be cited by target_content_hash, cannot be composed, and could not be admitted even if the ledger were restored today; they are legitimately registered but structurally pending_completion",
+    "explicitly_not_meant": "no judgement on the substantive correctness of any audit finding or synthesis statement; only record form was checked"
+  },
+  "card_3_branch_isolation_projection_lie": {
+    "claim": "the 59-PR backlog is now producing false statements inside Lab artifacts",
+    "instance": "28febee (2026-08-17T09:06Z) states 'No runs/YYYY-MM-DD/... run folders exist anywhere in the repo', while cdf5f38 created runs/2026-08-16/doc-drift-audit/DDA-2026-08-16-01/ ten hours earlier on a sibling branch",
+    "mechanism": "both in-window commits are parented directly on 958b9ec; main has never advanced, so each loop's notion of 'the repo' is 2026-06-21",
+    "run_folders_across_all_branches": [
+      "runs/2026-06-22/pre-ghost-immune-recognition/EXP-001",
+      "runs/2026-06-23/pre-ghost-immune-recognition/EXP-001",
+      "runs/2026-06-24/pre-ghost-immune-recognition/exp-001",
+      "runs/2026-07-26/doc-drift-audit/DA-001",
+      "runs/2026-08-16/doc-drift-audit/DDA-2026-08-16-01"
+    ],
+    "research_front_touched": "projection-lies-and-rebuild-tests (lane C, M08) - this window produced a production instance of its declared failure mode"
+  },
+  "run_folder_convention_ghost": {
+    "conventions_observed": {
+      "CORPUS/audit/runs/<date>_doc_drift_audit/ with F-numbering": "2026-07-19, 07-20, 07-27, 08-03, 08-10",
+      "runs/<date>/<program>/<task-id>/": "2026-06-22, 06-23, 06-24, 07-26, 08-16"
+    },
+    "standard_says": "Lab Run Folder Standard specifies runs/YYYY-MM-DD/<program>/<task-id>/, i.e. the second convention",
+    "correction_of_prior_brief": "the 2026-08-16 brief recommended canonising CORPUS/audit/runs/ + F-numbering, which points away from the standard; this brief supersedes that recommendation",
+    "doubt": "whether the 08-16 audit's switch back to the standard path was a deliberate correction or accidental drift is unknown, not decided",
+    "discriminating_evidence_unavailable": "the producing session's transcript; org.sessions.view returns 403",
+    "partial_conformance_2026_08_16": {
+      "present": [
+        "README.md",
+        "input/",
+        "output/",
+        "logs/",
+        "candidate_acts/",
+        "admission/"
+      ],
+      "absent": [
+        "trace/trace.logline.jsonl",
+        "artifacts/",
+        "experiment_card.act.json",
+        "agent_assignment.act.json",
+        "sandbox_provision.act.json"
+      ]
+    }
+  },
+  "cadence_state": {
+    "series": "26 brief artifacts from 2026-06-22 to 2026-08-16",
+    "weekday_tally": "Sun 6, Mon 7, Tue 6, Wed 3, Thu 3, Fri 0, Sat 0",
+    "trigger": "auto-0ab89ae8e202422aa600b9b66d0a222b rrule FREQ=DAILY;BYHOUR=13;BYMINUTE=0, max_acu_limit 10, 1 invocation per 86400s, run as organization",
+    "automation_is_alive": "last invocation 2026-08-17T13:01:01Z succeeded (this session)",
+    "hypotheses_not_discriminated": [
+      "the automation does not fire on Fridays and Saturdays",
+      "it fires and its sessions produce no artifact"
+    ],
+    "limit": "only the last invocation is exposed and org.sessions.view is 403, so the loop cannot audit its own cadence"
+  },
+  "unattributed_producers": "cdf5f38 (2026-08-16T23:09Z) and 28febee (2026-08-17T09:06Z) match no automation in this org: the weekly doc drift audit auto-ea47f2ec (FREQ=WEEKLY;BYDAY=MO;BYHOUR=17) last fired 2026-08-10T17:00:43Z and no automation carries a 09:00 or 23:00 trigger",
+  "ci_state": "gh api repos/Santo-Andre-Laboratory/DOCS/commits/main/check-runs returns total_count 0; no .github/workflows directory in any of the four repos",
+  "exposed_credential_state": "DOCS/.devin/config.local.json still tracked on main, blob fafe705fa80330bd8e43829d6aac1464a40e8723, byte-identical for a tenth consecutive brief, 57 days since initial commit 958b9ec; .gitignore contains no .devin entry; DOCS visibility public. No value was printed, copied, rotated or deleted by this session.",
+  "ledger_state_first_hand": "ipfbjwhnhgbxoynqmfxz.supabase.co does not resolve (NXDOMAIN) and its REST endpoint returns HTTP 000 from this session; the reported Supabase project status INACTIVE remains second-hand",
+  "automation_state": [
+    "auto-0ab89ae8 Morning Brief (daily 13:00Z) last invocation 2026-08-17T13:01:01Z succeeded - this session",
+    "auto-8b82c1aa Lab Pulse (every 6h) last invocation 2026-08-17T12:00:10Z succeeded; still no observable artifact in any repo; prompt still clones lab-bootstrap and calls macro !war_room",
+    "auto-ea47f2ec Weekly Doc Drift Audit last invocation 2026-08-10T17:00:43Z succeeded; next due 2026-08-17T17:00Z",
+    "auto-c702967b PR Opened -> Verification last invocation 2026-06-16T04:10:08Z; filters a 404 repository",
+    "auto-81f4d931 CI Failure Investigation - same 404 repository filter, no invocation reported",
+    "auto-cb850409 Release Tag -> Evidence Bundle - same 404 repository filter, no invocation reported"
+  ],
+  "permission_denials": [
+    "devin_session_search created_after 1786968000 -> HTTP 403 missing org.sessions.view",
+    "devin_schedule_manage list -> HTTP 403 missing org.schedules.manage"
+  ],
+  "cards": [
+    "Card 1 blocker (new, mechanical): three automations trigger on Santo-Andre-Laboratory/CORPUS, which is 404, so PR verification has never fired against any of the 59 PRs and the verification link of the Lab's operating chain has never executed",
+    "Card 2 blocker (new): 12 of 12 candidate Acts produced in-window by the audit and synthesis loops fail the pinned reference verifier for missing id, so they have no content address and cannot be composed or admitted regardless of the ledger",
+    "Card 3 ghost (demonstrated): the 59-PR backlog made the 08-17 synthesis assert that no run folders exist ten hours after one was created on a sibling branch; main is still the single June 21 commit"
+  ],
+  "ghosts": [
+    "ghost.run-folder-convention-intent.2026-08-16 (new: two live conventions, the standard names one, the switch's intent is unknown not decided)",
+    "ghost.verification-fleet-404.2026-06-16 (carried and now measured: 62 days, 59 unverified PRs)",
+    "ghost.candidate-shape-fork.2026-08-16-to-2026-08-17 (new: only the brief lineage emits verifier-passing shape)",
+    "ghost.brief-cadence-systematic.2026-06-22-to-2026-08-16 (carried: Fri 0, Sat 0 under FREQ=DAILY; non-fire vs empty-fire not discriminated)",
+    "ghost.unattributed-session-surface.2026-08-03-to-2026-08-17 (carried and extended: cdf5f38 and 28febee match no automation)",
+    "ghost.token-exposure-window.2026-06-21-to-2026-08-17 (carried, 57 days)",
+    "ghost.ledger-window-unreadable.2026-08-17 (carried: in-window Act movement unknown, not zero)",
+    "ghost.lab-pulse-invisible-work.2026-06-to-2026-08 (carried: succeeded fires with zero observable artifacts)"
+  ],
+  "decisions_for_dan": [
+    "1 - rebind auto-c702967b, auto-81f4d931 and auto-cb850409 from Santo-Andre-Laboratory/CORPUS to Santo-Andre-Laboratory/DOCS (or create the CORPUS repository); one string per automation, restores the verification link absent for 62 days and 59 PRs",
+    "2 - rotate the mcp.devin.ai bearer token and untrack .devin/config.local.json; tenth cycle, 57 days, public repo, control-plane scope",
+    "3 - fix shape and destination before adding producers: make verify-receipt.mjs over **/*.act.json the org's first CI check, declare runs/YYYY-MM-DD/<program>/<task-id>/ canonical per the Run Folder Standard and retire the CORPUS/audit/runs/ variant, merge or close the 59-PR backlog, and either restore ipfbjwhnhgbxoynqmfxz with read-scoped access or declare the ledger intentionally cold"
+  ],
+  "external_consequences_created": "none",
+  "admission_claimed": false,
+  "AUX_notes": "Morning brief projection candidate for the 2026-08-16T13:00Z/2026-08-17T13:00Z window. Candidate material only, not a hidden source of truth. No document on main was modified, no PR merged or closed, no branch merged, no CI added, no automation, trigger, permission, schedule or MCP configuration changed, no Supabase project restored, no credential rotated or printed. Verifier runs were performed on copies extracted into /tmp and were not committed.",
+  "hashes": {
+    "tuple_hash": "70c6f47e57356cbf88b4c326c0bebfd0dd8bcbee5ecb4d3e1e085f3fd5f09249",
+    "content_hash": "b6d82c572e4efa5943eeefe104cd4b8aeba07e2494a38dc93c078978fe2a5ae8",
+    "algorithm": "sha256"
+  },
+  "id": "b6d82c572e4efa5943eeefe104cd4b8aeba07e2494a38dc93c078978fe2a5ae8"
+}

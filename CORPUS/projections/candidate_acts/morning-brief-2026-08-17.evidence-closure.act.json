@@ -1,0 +1,61 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-3cc357e4ea9f4d34a91b12d8dd3d2723",
+  "did": "attached.evidence_for_morning_brief.v1",
+  "this": "evidence:morning-brief-2026-08-17",
+  "when": "2026-08-17T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_evidence_scope",
+  "if_doubt": "re_run_listed_commands",
+  "if_not": "discard_evidence_claim",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "scope": "form and observable state only; no semantic truth, no admission, no Gate evaluation",
+  "target_projection": "projection:morning-brief-2026-08-17",
+  "claims_verified": [
+    "exactly 3 commits exist on any branch of DOCS, PROJECTIONS, AUTOMATION or ATLAS in the window 2026-08-16T13:00Z/2026-08-17T13:00Z: 8340afc, cdf5f38 and 28febee, all in DOCS",
+    "both cdf5f38 and 28febee are parented directly on 958b9ec, and 28febee's tree contains zero paths under runs/2026-08-16/",
+    "five run folders of the form runs/YYYY-MM-DD/<program>/<task-id>/ exist across all branches (2026-06-22, 06-23, 06-24, 07-26, 08-16) and five of the form CORPUS/audit/runs/<date>_doc_drift_audit/ (07-19, 07-20, 07-27, 08-03, 08-10)",
+    "DOCS has 59 open, 0 merged and 0 closed pull requests all-time; the reviews array is empty for 59 of 59; review_comments is 0 for #57, #58 and #59",
+    "DOCS main is 958b9ec, a single-commit branch unchanged since 2026-06-21; 61 remote branches; pushed_at 2026-08-17T09:06:24Z; visibility public",
+    "gh api commits/main/check-runs returns total_count 0 and no repository contains a .github/workflows directory",
+    "gh api repos/Santo-Andre-Laboratory/CORPUS returns HTTP 404 and git clone returns repository-not-found; gh repo list returns exactly DOCS, PROJECTIONS, AUTOMATION, ATLAS",
+    "auto-c702967b, auto-81f4d931 and auto-cb850409 each carry the condition repository.full_name eq Santo-Andre-Laboratory/CORPUS; auto-c702967b's last invocation is 2026-06-16T04:10:08Z",
+    "the Morning Brief automation's last invocation is 2026-08-17T13:01:01Z succeeded and its trigger rrule is FREQ=DAILY;BYHOUR=13;BYMINUTE=0",
+    "Lab Pulse's last invocation is 2026-08-17T12:00:10Z succeeded and the Weekly Doc Drift Audit's is 2026-08-10T17:00:43Z succeeded; no automation in this org carries a 09:00 or 23:00 trigger",
+    "the 2 candidate records of the 2026-08-16 brief pass the vendored verifier (receipt OK) when extracted into a clean path in this independent session",
+    "all 10 candidate records of runs/2026-08-16/doc-drift-audit/DDA-2026-08-16-01/candidate_acts/ and both candidate records of 10_research/synthesis/2026-08-17/ fail the same verifier with 'missing required field id', and none of them contains receipt_version, json_canonicalization, hashes or id",
+    "ipfbjwhnhgbxoynqmfxz.supabase.co does not resolve via getent hosts and its REST endpoint returns HTTP 000 from this session",
+    "DOCS/.devin/config.local.json is tracked on main with blob fafe705fa80330bd8e43829d6aac1464a40e8723 and .gitignore contains no .devin entry",
+    "the brief series contains 26 artifacts from 2026-06-22 to 2026-08-16 with weekday coverage Sun 6, Mon 7, Tue 6, Wed 3, Thu 3, Fri 0, Sat 0"
+  ],
+  "claims_not_verified": [
+    "any statement about rows in public.logline_acts for this window: the ledger was not queried and Act movement is unknown, not zero",
+    "the reported INACTIVE state of supabase project ipfbjwhnhgbxoynqmfxz: second-hand; this session observed only DNS and HTTP failure",
+    "whether the Morning Brief automation fired on 2026-08-14 or 2026-08-15: only the last invocation is exposed, so non-fire and empty-fire are not discriminated",
+    "which surface produced cdf5f38 and 28febee: no automation matches their timestamps and org.sessions.view is 403",
+    "whether the 2026-08-16 audit's switch to runs/<date>/ was a deliberate correction or accidental drift",
+    "the substantive correctness of any audit finding, synthesis statement or drift claim in the in-window artifacts: only record form was checked",
+    "whether the exposed credential is still valid or was ever fetched: no access-log surface",
+    "whether off-platform review of the 59 open PRs exists"
+  ],
+  "commands_run": [
+    "git clone of all four repos; git log --all --since --name-status; git ls-tree -r; git ls-files -s; git archive into /tmp; git branch -r",
+    "gh pr list --state all --json number,state,createdAt,reviews,statusCheckRollup; gh repo list; gh api repos/Santo-Andre-Laboratory/DOCS; gh api repos/Santo-Andre-Laboratory/DOCS/commits/main/check-runs; gh api repos/Santo-Andre-Laboratory/DOCS/pulls/{57,58,59}; gh api repos/Santo-Andre-Laboratory/CORPUS (404)",
+    "devin_automation_manage list and get for all six automations",
+    "node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs over the 14 .act.json files committed in the window",
+    "getent hosts ipfbjwhnhgbxoynqmfxz.supabase.co; curl -o /dev/null -w %{http_code} against its REST endpoint",
+    "python3 weekday tally over the brief artifacts found in git history",
+    "devin_session_search and devin_schedule_manage (both HTTP 403)"
+  ],
+  "mutations_performed": "none in any repository other than this branch's three new files; verifier runs operated on copies extracted under /tmp and were not committed",
+  "admission_claimed": false,
+  "AUX_notes": "Evidence closure for the 2026-08-17 morning brief projection candidate. Scoped closure, not omniscient truth: it closes what was observed and names what was not.",
+  "hashes": {
+    "tuple_hash": "5264cd239a2a2a9468dbae510e096cbcbff6b77ba828deb5094e0f87c1f9e1c7",
+    "content_hash": "502bcfbf22eed7fa69c1aea86c4621aedd8e05359fa4c128f8f25456550896fa",
+    "algorithm": "sha256"
+  },
+  "id": "502bcfbf22eed7fa69c1aea86c4621aedd8e05359fa4c128f8f25456550896fa"
+}
