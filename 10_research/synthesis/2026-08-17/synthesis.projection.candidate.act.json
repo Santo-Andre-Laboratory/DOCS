@@ -1,0 +1,46 @@
+{
+  "who": "devin_web_session",
+  "did": "projected",
+  "this": "projection.weekly-research-synthesis.2026-08-17",
+  "when": "2026-08-17T09:00:00Z",
+  "confirmed_by": "repo:Santo-Andre-Laboratory/DOCS@10_research;ledger:unavailable",
+  "if_ok": "Dan may read the synthesis as a projection candidate and select next experiments",
+  "if_doubt": "hold projection as non-rebuildable until public.logline_acts is reachable and the synthesis is rebuilt and hash-compared",
+  "if_not": "discard projection as derived from repository material only",
+  "status": "candidate",
+  "process": "activate.projection_build.v1",
+  "lab_process_class": "projection",
+  "composable": true,
+  "projection": {
+    "kind": "weekly_research_synthesis",
+    "window_start": "2026-08-10T00:00:00Z",
+    "window_end": "2026-08-17T09:00:00Z",
+    "artifact": "10_research/synthesis/2026-08-17/Synthesis.md",
+    "source_of_truth": "public.logline_acts",
+    "source_read": false,
+    "source_read_failure": "supabase project ipfbjwhnhgbxoynqmfxz status INACTIVE; db and rest endpoints unreachable",
+    "inputs_actually_read": [
+      "10_research/01_RESEARCH_PROFILE.act.json",
+      "10_research/02_RESEARCH_MILESTONES.act.json",
+      "10_research/03_SHORT_TERM_ACTIONS.act.json",
+      "10_research/fronts/*/profile.md",
+      "10_research/fronts/*/MILESTONE_001.candidate.act.json",
+      "10_research/fronts/*/SHORT_TERM_ACTION_001.candidate.act.json",
+      "10_research/fronts/pre-ghost-immune-recognition/EXP-001.candidate.act.json"
+    ],
+    "fronts_covered": 10,
+    "fronts_with_ledger_evidence": 0,
+    "rebuildable": false,
+    "ghosts": [
+      "ghost.ledger-unreachable.2026-08-17"
+    ]
+  },
+  "research": {
+    "profile_ref": "santo-andre.research-profile.v1",
+    "milestone_ref": "santo-andre.research-milestones.v1",
+    "short_term_action_ref": "santo-andre.short-term-actions.v1"
+  },
+  "law": {
+    "shape": "flat_nine_slots_plus_aux"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "who": "devin_web_session",
+  "did": "registered",
+  "this": "ghost.ledger-unreachable.2026-08-17",
+  "when": "2026-08-17T09:00:00Z",
+  "confirmed_by": "",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "lab_process_class": "content",
+  "composable": true,
+  "ghost": {
+    "kind": "missing_evidence",
+    "doubt": "Whether any experiments, evidence-closures, or projections were registered in public.logline_acts between 2026-08-10 and 2026-08-17 is unknown, not false.",
+    "target": "public.logline_acts",
+    "project_ref": "ipfbjwhnhgbxoynqmfxz",
+    "observations": [
+      "supabase list_projects and get_project report status INACTIVE",
+      "execute_sql failed: Connection terminated due to connection timeout (2 attempts)",
+      "list_tables failed: Connection terminated due to connection timeout",
+      "GET https://ipfbjwhnhgbxoynqmfxz.supabase.co/rest/v1/logline_acts?limit=1 -> curl exit 6, http 000"
+    ],
+    "blocked_step": "Lab Weekly Synthesis step 2: query logline_acts for the last 7 days",
+    "resolution_path": "restore the supabase project, then rebuild projection.weekly-research-synthesis and hash-compare against this candidate",
+    "resolution_owner": "dan",
+    "affects": [
+      "projection.weekly-research-synthesis.2026-08-17"
+    ]
+  },
+  "law": {
+    "shape": "flat_nine_slots_plus_aux"
+  }
+}
