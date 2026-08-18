@@ -1,0 +1,62 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-5cd8a5d59f10490e9e97cbfd088f9446",
+  "did": "attached.evidence_for_morning_brief.v1",
+  "this": "evidence:morning-brief-2026-08-18",
+  "when": "2026-08-18T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_evidence_scope",
+  "if_doubt": "re_run_listed_commands",
+  "if_not": "discard_evidence_claim",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "scope": "form and observable state only; no semantic truth, no admission, no Gate evaluation",
+  "target_projection": "projection:morning-brief-2026-08-18",
+  "claims_verified": [
+    "exactly 2 commits exist on any branch of DOCS, PROJECTIONS, AUTOMATION or ATLAS in the window 2026-08-17T13:00Z/2026-08-18T13:00Z: 96a9b53 (13:08:47Z) and 4a0ee26 (17:09:24Z), both in DOCS, each on its own devin/ branch",
+    "all 43 .act.json files committed in the window pass node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs with receipt OK: 2 from 96a9b53 and 41 from 4a0ee26",
+    "the audit lineage committed its own verifier output at CORPUS/audit/runs/2026-08-17_doc_drift_audit/logs/verify-receipt.out and this session independently reproduced its result",
+    "CORPUS/audit/runs/2026-08-17_doc_drift_audit/ contains README.md, gen_records.py, manifest.json, logs/ and records/ and contains no candidate_acts/, input/, output/, trace/, artifacts/, admission/, experiment_card.act.json, agent_assignment.act.json or sandbox_provision.act.json",
+    "six run folders of the form CORPUS/audit/runs/<date>_doc_drift_audit/ exist across all branches (2026-07-19, 07-20, 07-27, 08-03, 08-10, 08-17) and five of the form runs/YYYY-MM-DD/<program>/<task-id>/ (2026-06-22, 06-23, 06-24, 07-26, 08-16)",
+    "DOCS has 61 open, 0 merged and 0 closed pull requests all-time; the reviews array is empty for 61 of 61; each of the 61 PRs was queried individually and holds exactly one comment, the devin-ai-integration[bot] PR-monitoring boilerplate, with review_comments 0",
+    "DOCS main is 958b9ec, a single-commit branch unchanged since 2026-06-21; 63 remote branches; 0 git tags; visibility public",
+    "gh api commits/main/check-runs and commits/4a0ee26/check-runs both return total_count 0 and no repository contains a .github/workflows directory",
+    "gh api repos/Santo-Andre-Laboratory/CORPUS returns HTTP 404; gh repo list returns exactly DOCS, PROJECTIONS, AUTOMATION, ATLAS",
+    "auto-c702967b, auto-81f4d931 and auto-cb850409 each carry the condition repository.full_name eq Santo-Andre-Laboratory/CORPUS; auto-c702967b's last invocation is 2026-06-16T04:10:08Z and the other two report none",
+    "auto-ea47f2ec (FREQ=WEEKLY;BYDAY=MO;BYHOUR=17) last fired 2026-08-17T17:00:22Z succeeded, which precedes commit 4a0ee26 by 9 minutes",
+    "auto-0ab89ae8's last invocation is 2026-08-18T13:01:02Z succeeded and its trigger rrule is FREQ=DAILY;BYHOUR=13;BYMINUTE=0; auto-8b82c1aa's is 2026-08-18T12:00:08Z succeeded",
+    "PROJECTIONS, AUTOMATION and ATLAS have latest commits e12f6cb (2026-06-22), 9b16775 (2026-06-21) and d3e1e57 (2026-06-16)",
+    "ipfbjwhnhgbxoynqmfxz.supabase.co does not resolve via getent hosts and its REST endpoint returns HTTP 000 from this session",
+    "DOCS/.devin/config.local.json is tracked on main with blob fafe705fa80330bd8e43829d6aac1464a40e8723 and .gitignore contains no .devin entry",
+    "the brief series contains 28 artifacts from 2026-06-22 to 2026-08-17 with weekday coverage Mon 8, Tue 7, Sun 6, Wed 4, Thu 3, Fri 0, Sat 0"
+  ],
+  "claims_not_verified": [
+    "any statement about rows in public.logline_acts for this window: the ledger was not queried and Act movement is unknown, not zero",
+    "the substantive correctness of the audit's 22 findings, including F16 and F6 cited in this brief: only record form and the audit's own stated evidence were inspected, the findings were not re-derived",
+    "whether the audit lineage's shape improvement was intentional or incidental: the producing session's transcript is not readable, org.sessions.view is 403",
+    "which run-folder convention is intended by the Lab",
+    "whether the Morning Brief automation fired on the Friday and Saturday slots: only the last invocation is exposed, so non-fire and empty-fire are not discriminated",
+    "which surface produced cdf5f38 (2026-08-16T23:09Z) and 28febee (2026-08-17T09:06Z), the two commits of the previous window that match no automation",
+    "whether the exposed credential is still valid or was ever fetched: no access-log surface",
+    "whether any off-platform review of the 61 open PRs exists"
+  ],
+  "commands_run": [
+    "git clone of DOCS; git log --all --since --until; git show --name-only; git ls-tree -r origin/main; git branch -r --contains; git tag",
+    "gh pr list --state all --json number,state,createdAt,reviews; gh api repos/.../pulls/{60,61}; gh api repos/.../issues/N/comments for N in 1..61; gh api repos/.../commits/{main,4a0ee26}/check-runs; gh repo list; gh api repos/Santo-Andre-Laboratory/CORPUS (404); gh api commits for PROJECTIONS, AUTOMATION, ATLAS",
+    "devin_automation_manage action=list and action=get for all six automations",
+    "node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs over each of the 43 in-window .act.json blobs extracted into /tmp",
+    "getent hosts ipfbjwhnhgbxoynqmfxz.supabase.co; curl -o /dev/null -w %{http_code} against its REST endpoint",
+    "weekday tally over the brief artifacts found in git history via date -d",
+    "devin_schedule_manage action=list (HTTP 403)"
+  ],
+  "mutations_performed": "none in any repository other than this branch's three new files; verifier runs operated on copies extracted under /tmp and were not committed",
+  "admission_claimed": false,
+  "AUX_notes": "Evidence closure for the 2026-08-18 morning brief projection candidate. Scoped closure, not omniscient truth: it closes what was observed and names what was not.",
+  "hashes": {
+    "tuple_hash": "2f7870d54f11db852ceebe0c888f3d276054835ed29be0aa2ee79e897bbd4408",
+    "content_hash": "747a157321cb4ea94ff83ed08a18623c6f6c13bf4cca666866d30d58400e291d",
+    "algorithm": "sha256"
+  },
+  "id": "747a157321cb4ea94ff83ed08a18623c6f6c13bf4cca666866d30d58400e291d"
+}
