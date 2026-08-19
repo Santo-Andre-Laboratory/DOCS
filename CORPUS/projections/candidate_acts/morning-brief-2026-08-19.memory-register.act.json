@@ -1,0 +1,114 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-b472f6ea09ab46aca16b70569f3a26c3",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-08-19",
+  "when": "2026-08-19T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-b472f6ea09ab46aca16b70569f3a26c3",
+  "playbook": "lab_morning_brief",
+  "skills_invoked": [
+    "lab-read-first",
+    "lab-critic"
+  ],
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-08-19.md",
+  "observation_window": "2026-08-18T13:00:00Z/2026-08-19T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "verified first-hand this cycle: getent hosts ipfbjwhnhgbxoynqmfxz.supabase.co returns no result (exit 2) and GET https://ipfbjwhnhgbxoynqmfxz.supabase.co/rest/v1/logline_acts?select=id&limit=1 returns HTTP 000; no ledger MCP server, no lab binary and no ledger credential in this session",
+  "evidence_surfaces": [
+    "git (fresh clones of all four repos; log --since/--until over every remote branch; show --name-only; ls-tree -r origin/main; branch -r; tag)",
+    "github_api via gh (pr list --state all; api pulls/N/reviews for N in 1..62; api pulls/62; api commits/{958b9ec,994084e}/check-runs; repo list; api repos/Santo-Andre-Laboratory/CORPUS 404)",
+    "devin_automation_manage list + get for all 6 automations; devin_playbook_manage list (16 playbooks)",
+    "node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs over both in-window .act.json files extracted into /tmp",
+    "getent hosts + curl against the ledger REST endpoint",
+    "this session's own skill surface: 8 lab skills loaded from CORPUS/.agents/skills/, lab-read-first and lab-critic invoked"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "standalone Santo-Andre-Laboratory/CORPUS still returns HTTP 404; gh repo list returns exactly DOCS (public), PROJECTIONS, AUTOMATION, ATLAS (private); the corpus is the CORPUS/ directory inside DOCS",
+  "in_window_commits": [
+    "994084e 2026-08-18T13:08:34Z morning brief projection 2026-08-18 (3 files, 2 candidate Acts), on branch devin/1787058346-lab-morning-brief-2026-08-18"
+  ],
+  "in_window_prs": [
+    "#62 2026-08-18T13:09:07Z morning brief 2026-08-18, mergeable_state clean, 1 comment (PR-open bot boilerplate), review_comments 0, reviews 0"
+  ],
+  "pr_totals": "62 open / 0 merged / 0 closed all-time in DOCS; reviews length 0 on 62 of 62, each PR queried individually",
+  "main_head": "958b9ec unchanged since 2026-06-21 (59 days); still a single-commit branch; 63 remote branches; 0 tags; visibility public",
+  "other_repos_unchanged": "PROJECTIONS e12f6cb (2026-06-22), AUTOMATION 9b16775 (2026-06-21), ATLAS d3e1e57 (2026-06-16) - no in-window commits",
+  "card_1_movement_self_referential": {
+    "claim": "the window contains exactly one commit and one PR, and both are the brief that reports on the window",
+    "producer": "auto-0ab89ae8 (Morning Brief, FREQ=DAILY;BYHOUR=13;BYMINUTE=0), last invocation 2026-08-19T13:01:12Z succeeded",
+    "verifier": "node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs (vendored, pinned at 958b9ec)",
+    "verifier_outcome": "2/2 receipt OK for the 08-18 brief's candidate Acts, re-extracted into /tmp",
+    "bound_on_the_cycle": "the only non-brief producer in the org is weekly (FREQ=WEEKLY;BYDAY=MO;BYHOUR=17, next 2026-08-24), so this cycle supplies no evidence about any lineage other than the brief's own"
+  },
+  "card_2_enforcement_surface_empty": {
+    "claim": "the Lab has produced 29 brief artifacts and 62 pull requests and has never evaluated one of them; nothing in the org can fail",
+    "measurements": {
+      "pr_reviews_total_across_62_prs": 0,
+      "prs_merged": 0,
+      "prs_closed": 0,
+      "prs_open": 62,
+      "check_runs_on_main": 0,
+      "check_runs_on_in_window_head": 0,
+      "workflow_directories_in_org": 0,
+      "git_tags_in_org": 0,
+      "main_age_days": 59,
+      "unmerged_remote_branches": 63
+    },
+    "configuration_defects_sustaining_it": [
+      "auto-c702967b, auto-81f4d931 and auto-cb850409 each filter repository.full_name eq Santo-Andre-Laboratory/CORPUS, which returns HTTP 404; auto-c702967b's last invocation is 2026-06-16T04:10:08Z (64 days, 62 PRs, zero verification fires); the other two report no invocation ever",
+      "macro namespace split: 11 hyphenated !lab-... references in the repo (including !lab-morning-brief in the two schedule JSONs) against 34 underscore !lab_... ones, while the live org exposes 16 playbooks all with underscore macros - independent confirmation of the weekly audit's F16"
+    ],
+    "why_not_fixable_from_a_loop": "automation triggers, macros and CI installation are control-plane state; no automation, trigger, permission, schedule, playbook or MCP configuration was changed by this session"
+  },
+  "card_3_ghosts": {
+    "carried_ghost_run_folder_convention": {
+      "state": "unchanged, no discriminating evidence this window because no run folder was produced",
+      "convention_a": "CORPUS/audit/runs/<date>_doc_drift_audit/ - 6 instances (07-19, 07-20, 07-27, 08-03, 08-10, 08-17), produced by the better-verified lineage",
+      "convention_b": "runs/YYYY-MM-DD/<program>/<task-id>/ - 5 instances (06-22, 06-23, 06-24, 07-26, 08-16), the shape the written Run Folder Standard names",
+      "not_coerced": "which convention is intended remains open; only Dan can settle it"
+    },
+    "self_refuted_candidate_blocker": {
+      "drafted_claim": "that the Lab's 8 skills were unreachable to sessions because they sit under CORPUS/.agents/skills/ rather than a repo-root scan path, on the evidence that this session's early skill inventory listed only the 6 platform built-ins",
+      "verdict": "false",
+      "discriminating_test": "the full set of 8 lab skills loaded once the clone settled, and lab-read-first and lab-critic were invoked via the skill tool rather than hand-read",
+      "preserved_lesson": "an early tool inventory is not evidence of absence, and a mechanism drawn from documentation is not evidence that the mechanism fired",
+      "residual_ghost": "whether the documented method is binding or merely habitually followed cannot be established from inside a loop; the surface that would settle it is the enforcement surface of card 2, and it is empty"
+    }
+  },
+  "carried_state": {
+    "credential_on_public_main": "DOCS/.devin/config.local.json still tracked on main, blob fafe705fa80330bd8e43829d6aac1464a40e8723, byte-identical for a twelfth consecutive brief; repo visibility public; .gitignore contains only .DS_Store entries; 59 days; no value printed, copied, rotated or deleted by this session",
+    "cadence": "29 brief artifacts 2026-06-22 to 2026-08-18; weekday coverage Mon 8, Tue 8, Sun 6, Wed 4, Thu 3, Fri 0, Sat 0 against FREQ=DAILY;BYHOUR=13; non-fire and fire-without-artifact still not discriminated because only the last invocation is exposed",
+    "lab_pulse_invisible": "auto-8b82c1aa reports succeeded at 2026-08-19T12:00:12Z; its prompt still clones lab-bootstrap (not among the org's four repos) and calls !war_room; no observable artifact in any repo",
+    "ledger_cold": "approximately 26 consecutive cycles unreachable; no restore, no read-scoped credential, no written decision that the coldness is intentional",
+    "unattributed_producers": "none new; the single in-window commit maps to auto-0ab89ae8; cdf5f38 (08-16T23:09Z) and 28febee (08-17T09:06Z) remain unexplained"
+  },
+  "decisions_for_dan": [
+    "rebind auto-c702967b, auto-81f4d931 and auto-cb850409 from Santo-Andre-Laboratory/CORPUS to Santo-Andre-Laboratory/DOCS (or create the CORPUS repo) and correct the 11 hyphenated !lab-... macro references to the underscore macros that exist",
+    "rotate the mcp.devin.ai bearer token and untrack DOCS/.devin/config.local.json via .gitignore plus git rm --cached; history rewrite separate and optional",
+    "install one check so that something in the Lab can fail: verify-receipt.mjs over **/*.act.json as the org's first CI check, settle the run-folder convention fork, drain the 62-PR backlog, and either restore ipfbjwhnhgbxoynqmfxz with read-scoped access or write down that the ledger is intentionally cold"
+  ],
+  "external_consequences_created": "none",
+  "admission_claimed": false,
+  "AUX_notes": "Morning brief projection candidate for 2026-08-19. Projection, not authority: if it diverges from public.logline_acts, the projection is wrong. Ledger was not queried because it is unreachable; in-window Act movement is unknown, not zero.",
+  "hashes": {
+    "tuple_hash": "3bfe242b81e83171a6ad693b63e62f1835e3d877ed866ab3ca2bb9ea2cdecb5e",
+    "content_hash": "2443364a0fb16b352a5abde7ab6c280615daa1591873a6ea152078e9e904e0fb",
+    "algorithm": "sha256"
+  },
+  "id": "2443364a0fb16b352a5abde7ab6c280615daa1591873a6ea152078e9e904e0fb"
+}
