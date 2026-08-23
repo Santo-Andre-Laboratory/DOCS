@@ -1,0 +1,35 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-36ee189780694a188401c86351ce01eb",
+  "did": "registered_doc_audit_finding",
+  "this": "Doc-audit finding D-05: 13_DEVIN_WEB_LAB_INTEGRATION.md reports 19 knowledge notes, mostly ActGraph-era, and proposes a Lab-era rewrite that has already been carried out: all 16 notes proposed in its Tier 0/1/2 tables exist, and no ActGraph-era note remains.",
+  "when": {
+    "registered_at": "2026-08-23T23:10:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc_drift_audit",
+    "finding_id": "D-05",
+    "severity": "medium",
+    "drift_class": "stale_current_state+completed_work_presented_as_proposed",
+    "audited_repo": "Santo-Andre-Laboratory/DOCS",
+    "audited_commit": "958b9ec",
+    "run_id": "DOC-AUDIT-2026-08-23",
+    "evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:43 ('19 notes currently exist, mostly ActGraph-era')",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:299-336 (Section 8, 'Proposed Knowledge Base Rewrite', 16 notes across Tier 0/1/2)",
+      "Devin Web knowledge listing observed 2026-08-23: 24 notes = the 16 proposed Lab-* notes + 8 auto-generated repo index notes; zero ActGraph-era notes"
+    ],
+    "tags": [
+      "drift",
+      "stale-state",
+      "knowledge-base"
+    ],
+    "notes": "Section 8 is implemented; section 2.4 still reports the pre-rewrite count. Verified against the live knowledge listing available to this session, not against a repo artifact."
+  }
+}

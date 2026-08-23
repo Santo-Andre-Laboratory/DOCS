@@ -1,0 +1,5 @@
+{
+  "run_id": "DOC-AUDIT-2026-08-23",
+  "fixture_acts": [],
+  "note": "Read-only doc audit consumes no fixture Acts. Source pointers are in source_refs.json."
+}

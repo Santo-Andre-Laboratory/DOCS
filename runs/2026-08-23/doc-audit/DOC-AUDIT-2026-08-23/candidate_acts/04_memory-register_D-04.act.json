@@ -1,0 +1,38 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-36ee189780694a188401c86351ce01eb",
+  "did": "registered_doc_audit_finding",
+  "this": "Doc-audit finding D-04: the Devin Web automation checklist and the ACP agent plan wire GitHub triggers to Santo-Andre-Laboratory/Meu-Lab, a repository that does not exist; the repo the docs call Meu-Lab is Santo-Andre-Laboratory/DOCS.",
+  "when": {
+    "registered_at": "2026-08-23T23:10:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc_drift_audit",
+    "finding_id": "D-04",
+    "severity": "medium",
+    "drift_class": "wiring_to_nonexistent_target",
+    "audited_repo": "Santo-Andre-Laboratory/DOCS",
+    "audited_commit": "958b9ec",
+    "run_id": "DOC-AUDIT-2026-08-23",
+    "evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:251,252,253 (automations 1-3 target Santo-Andre-Laboratory/Meu-Lab)",
+      "14_LAB_ACP_AGENT_PLAN.md:185,197",
+      "GET /repos/Santo-Andre-Laboratory/Meu-Lab -> HTTP 404",
+      "gh repo list Santo-Andre-Laboratory -> DOCS, PROJECTIONS, AUTOMATION, ATLAS",
+      "git remote of audited checkout -> Santo-Andre-Laboratory/DOCS"
+    ],
+    "tags": [
+      "drift",
+      "fake-wiring",
+      "automations",
+      "repo-identity"
+    ],
+    "notes": "Any automation created from this checklist binds to nothing. Ghost: CORPUS/.devin/instructions.md:17 references Santo-Andre-Laboratory/CORPUS, which also returns 404 under this session's token; that may be private rather than nonexistent, so it is not asserted as drift."
+  }
+}

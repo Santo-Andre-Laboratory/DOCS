@@ -1,0 +1,115 @@
+CHECK 2: PROCESS-CONTRACT INVENTORY VS CATALOG
+
+CONTRACT FILES AND FRONTMATTER
+FILE: 09_processes/lab/processes/TEMPLATE.md
+process_id: activate.example.v1
+status: draft | active | experimental | disabled | deprecated
+process_class: content | envelope | effect | evidence | projection
+kind: memory | execution | external_effect | schedule | evidence | notification | projection | research
+wakes:
+  - none | local_worker | devin_mcp | github_app | scheduler | notifier | projector | evidence_store
+
+FILE: 09_processes/lab/processes/devin-session.v1.md
+process_id: activate.devin_session.v1
+status: active
+process_class: content
+kind: external_execution
+wakes:
+  - devin_mcp
+
+FILE: 09_processes/lab/processes/evidence-closure.v1.md
+process_id: activate.evidence_closure.v1
+status: active
+process_class: evidence
+kind: evidence
+wakes:
+  - evidence_store
+
+FILE: 09_processes/lab/processes/github-check.v1.md
+process_id: activate.github_check.v1
+status: active
+process_class: effect
+kind: external_effect
+wakes:
+  - github_app
+
+FILE: 09_processes/lab/processes/memory-register.v1.md
+process_id: activate.memory_register.v1
+status: active
+process_class: content
+kind: memory
+wakes:
+  - none
+
+FILE: 09_processes/lab/processes/notification.v1.md
+process_id: activate.notification.v1
+status: active
+process_class: effect
+kind: notification
+wakes:
+  - notifier
+
+FILE: 09_processes/lab/processes/research-experiment.v1.md
+process_id: activate.research_experiment.v1
+status: experimental
+process_class: content
+kind: research
+wakes:
+  - local_worker
+  - evidence_store
+
+FILE: 09_processes/lab/processes/route-to-devin.v1.md
+process_id: activate.route_to_devin.v1
+status: active
+process_class: envelope
+kind: external_execution_route
+wakes:
+  - devin_mcp
+
+FILE: 09_processes/lab/processes/schedule-target.v1.md
+process_id: activate.schedule_target.v1
+status: active
+process_class: envelope
+kind: schedule
+wakes:
+  - scheduler
+
+FILE: 09_processes/lab/processes/worker-run.v1.md
+process_id: activate.worker_run.v1
+status: active
+process_class: content
+kind: execution
+wakes:
+  - local_worker
+
+CATALOG/RUNNABLE activate.* OCCURRENCES
+09_processes/lab/PROCESS_CATALOG.md:12:   - `activate.memory_register.v1` | class: `content` | kind: `memory` | wakes: `none`
+09_processes/lab/PROCESS_CATALOG.md:20:   - `activate.route_to_devin.v1` | class: `envelope` | kind: `external_execution_route` | wakes: `devin_mcp`
+09_processes/lab/PROCESS_CATALOG.md:24:   - `activate.evidence_closure.v1` | class: `evidence` | kind: `evidence` | wakes: `evidence_store`
+09_processes/lab/PROCESS_CATALOG.md:32:   - `activate.github_check.v1` | class: `effect` | kind: `external_effect` | wakes: `github_app`
+09_processes/lab/PROCESS_CATALOG.md:36:   - `activate.worker_run.v1` | class: `content` | kind: `execution` | wakes: `local_worker`
+09_processes/lab/PROCESS_CATALOG.md:40:   - `activate.schedule_target.v1` | class: `envelope` | kind: `schedule` | wakes: `scheduler`
+09_processes/lab/PROCESS_CATALOG.md:44:   - `activate.notification.v1` | class: `effect` | kind: `notification` | wakes: `notifier`
+09_processes/lab/PROCESS_CATALOG.md:52:   - `activate.research_experiment.v1` | class: `content` | kind: `research` | wakes: `local_worker`, `evidence_store`
+09_processes/lab/PROCESS_CATALOG.md:70:   - `activate.devin_session.v1` | class: `content` | kind: `external_execution`
+09_processes/lab/PROCESS_CATALOG.md:71:   - Superseded by `activate.route_to_devin.v1`. Kept for audit only.
+09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:16: | `activate.memory_register.v1` | Memory Registration | memory | none | active |
+09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:17: | `activate.devin_session.v1` | Start Devin Session | external_execution | devin_mcp | active |
+09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:18: | `activate.evidence_closure.v1` | Evidence Closure | evidence | evidence_store | active |
+09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:24: | `activate.github_check.v1` | Publish GitHub Check | external_effect | github_app | github_app_not_configured |
+09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:25: | `activate.worker_run.v1` | Local Worker Run | execution | local_worker | worker_runtime_not_started |
+09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:26: | `activate.schedule_target.v1` | Schedule Target | schedule | scheduler | scheduler_not_started |
+09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:27: | `activate.notification.v1` | Send Notification | notification | notifier | notifier_not_configured |
+09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:33: | `activate.research_experiment.v1` | Research Experiment Run | research | local_worker | experiment_worker_not_started |
+
+(a) CONTRACT PROCESS IDS ABSENT FROM PROCESS_CATALOG.md
+- activate.example.v1
+
+(b) IDS NAMED IN PROCESS_CATALOG.md OR CURRENT_RUNNABLE_PROCESSES.md WITH NO CONTRACT FILE
+- none
+
+(c) CONTRACT/CATALOG FIELD DISAGREEMENTS
+- activate.devin_session.v1 :: status
+  CONTRACT 09_processes/lab/processes/devin-session.v1.md: status: active
+  CATALOG 09_processes/lab/PROCESS_CATALOG.md:65: ## Deprecated
+  CATALOG 09_processes/lab/PROCESS_CATALOG.md:70:   - `activate.devin_session.v1` | class: `content` | kind: `external_execution`

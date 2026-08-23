@@ -1,0 +1,29 @@
+CHECK 4: NUMERIC SELF-CLAIMS
+
+CLAIM HITS
+00_STRUCTURE.md:3: 309 arquivos úteis. Sem `.DS_Store`. Sem lixo.
+00_STRUCTURE.md:20: │   ├── 11_VISION.md                             ← visão canônica (8 seções)
+00_STRUCTURE.md:98:     ├── .agents/skills/                          ← 8 skills
+01_UNIVERSAL_INBOX_V1.md:121: 2. **The goblin loop** — a goblin process on 512: pull unhandled `did=inbox` rows → hand raw text + the verb list to local inference → get back `{verb, args}` → run it through the cage → `lab emit inbox.routed --status handled`. ~40 lines around the model call.
+02_UNIVERSAL_INBOX_V2.md:105: Auditing `src/main.rs` (1899 lines) showed the inbox is ~80% built, never called an inbox. v2's job is to *not* rebuild it.
+02_UNIVERSAL_INBOX_V2.md:221: | membrane shim | ~10 lines TS | `fetch` upstream · `lab emit` capture · `exec lab <verb>` — no logic |
+06_CLI_FOUNDERS_GUIDE.md:114: All of this is in `~/cli/src/main.rs` (1684 lines) and proven running on lab-256:
+13_DEVIN_WEB_LAB_INTEGRATION.md:9: - Meu-Lab has a clean process layer (`09_processes/lab/`) with 9 process contracts. The professional CORPUS layer contains 8 Lab skills that can be mapped to the new doctrine.
+13_DEVIN_WEB_LAB_INTEGRATION.md:27: ### 2.1 Playbooks
+13_DEVIN_WEB_LAB_INTEGRATION.md:32: ### 2.2 Automations
+13_DEVIN_WEB_LAB_INTEGRATION.md:37: ### 2.3 Schedules
+13_DEVIN_WEB_LAB_INTEGRATION.md:43: - 19 notes currently exist, mostly ActGraph-era.
+13_DEVIN_WEB_LAB_INTEGRATION.md:245: Create the following 9 automations in the Devin Web UI at `https://app.devin.ai/automations`.
+17_LAB_FOUNDERS_GUIDE.md:162: A single Rust binary (`~/cli/src/main.rs`, ~3200 lines). It is the **only** thing that holds Supabase credentials and the **only** thing that writes to `logline_acts`. Every other tool, script, and agent calls `lab`.
+17_LAB_FOUNDERS_GUIDE.md:882: | `~/cli/src/main.rs` | The `lab` CLI source (single file, ~3200 lines) |
+CORPUS/.devin/instructions.md:25: - **Ecosystem map**: 8 sections in `ECOSYSTEM.md` — irreducible core (Act, Gate, Ledger, Canon), reactive loop (Bell, Clock, Selectors, Reactors, Projections), identity, bodies, surfaces, doors, research nation, places
+CORPUS/.devin/rules/research-method.md:12: - Autonomy budget: max 3 cycles, max 4h wall time, max 30 files changed
+external/LogLine-Foundation/conformance/hash-profiles/jcs-rfc8785.md:60: - A conformant JCS implementation can be ~30 lines in any modern language, but edge cases (Unicode normalization, negative zero, exponent boundaries) are where production-grade libraries earn their keep.
+
+ACTUAL MEASURED NUMBERS
+total files tracked by git ls-files: 313
+.md files (tracked by git ls-files): 144
+files in 09_processes/lab/processes/: 10 (real contracts: 9; TEMPLATE.md: 1)
+directories in CORPUS/.agents/skills/: 8
+*.candidate.act.json files in CORPUS/contracts/ (recursive): 13
+subdirectories in 10_research/fronts/: 10

@@ -1,0 +1,59 @@
+{
+  "experiment_id": "doc-audit",
+  "run_id": "DOC-AUDIT-2026-08-23",
+  "created_at": "2026-08-23T23:00:00Z",
+  "subject_ref": "Santo-Andre-Laboratory/DOCS@958b9ec",
+  "required_outputs": [
+    "run.log",
+    "score.json",
+    "invariant_report.json",
+    "replay_hash.txt",
+    "report.md"
+  ],
+  "missing_required_outputs": [
+    "test.log",
+    "terminal.json"
+  ],
+  "missing_required_outputs_reason": "no test suite is executed by a read-only doc audit, and no interactive terminal capture was produced; commands and outputs are in logs/run.log. Not fabricated.",
+  "hashes": {
+    "README.md": "9b3615800968ca38f13c5317f4b603961fcb6ef10f55b9fb7eea5199bf67cbb2",
+    "admission/admitted_refs.json": "b88d01b86f489c15f3d5b8c46dc540c9a7a9ce92d7511cf811242fed9bf63268",
+    "admission/pending_refs.json": "2b02c2db7c768ec32139cbe4e3a71d71698944a86be6a5d15368b878fe1ef764",
+    "admission/rejected_refs.json": "0a153935842e623c3f5a1e21d7a540a54ad50ee57f6f76fae0e0953ec82e2b3b",
+    "agent_assignment.act.json": "29d5ced5876b83b4f3323a0276bb2c582b8c408fcab2957cd66377fea019bb42",
+    "artifacts/report.md": "97657c9599a4696c3a6ac9ccadecda0e599c3f6a08e25b15be705c16b82efe4f",
+    "candidate_acts/01_memory-register_D-01.act.json": "498166fdaa7121bf7ad0124c08b08733367bb49f1cf506648de20515fa564318",
+    "candidate_acts/02_memory-register_D-02.act.json": "7c8005ab825373eff1979c2bf6ca6e00f1029d28ff71515ff7c282d8fa41efe0",
+    "candidate_acts/03_memory-register_D-03.act.json": "e60ae3f564cebd94ddff1797abf651f5b399b5d7e7716e9e6e0819121ffe5304",
+    "candidate_acts/04_memory-register_D-04.act.json": "427c7c0ce202dd9ce2a891a8bc2a08a26e2a881138c159a5b704896139a70c50",
+    "candidate_acts/05_memory-register_D-05.act.json": "bda404e2fe3ca3d823d7a5ba9c164e518dfc2b38250304e4a8a88dd18836a465",
+    "candidate_acts/06_memory-register_D-06.act.json": "3976ff2bccb8d2167430128236c10b661926eac0a5eb9836d37ab4dd6e4fa399",
+    "candidate_acts/07_memory-register_D-07.act.json": "a7b4dad28355c381ca62d970184a8c659112ce792992020de1b70afbb0b4122b",
+    "candidate_acts/08_memory-register_D-08.act.json": "55577630d5df4bb6cf0f05d7a462be60e882c49a308ce27bca4d76b856b5fe9a",
+    "candidate_acts/09_memory-register_D-09.act.json": "c8d10b25e20b17f5750669c4fa74a38af657f1e36a103b3bf2efdefce15d7434",
+    "candidate_acts/10_evidence-closure_DOC-AUDIT-2026-08-23.act.json": "6a691cbaf37b4a73e68834bd6f42b134b079b337953226adcd171c07cbb4c492",
+    "candidate_acts/hashes.json": "6b415b35ad8a4f30d91085f1b4c89d6550b588573a84c12effb855b1d7da0319",
+    "experiment_card.act.json": "d92b19dc2edb5167d68c785fb78a65002a2efdec777e928705c45160aa5cc664",
+    "input/fixture_acts.json": "f2a80650c5d3a9e20acbf0709ebb3617ee0f1cc4b82de2bd309b7a0aa3a92132",
+    "input/source_refs.json": "c084f6a9c5b56d4053d3b8c799b61505f99ffcfb7f6db898f96bf77ea4101951",
+    "logs/evidence/SUMMARY.txt": "1035ce876ee110b82ea91fcc0d3bee3b5e0a109016fd75ce7ea6d6225157fa1f",
+    "logs/evidence/check1_paths.txt": "2c8414301ce14be1a5c2e9e711c2ad251b145ae63837c22f7fb3877536503eaa",
+    "logs/evidence/check2_process_catalog.txt": "e4af848d7c8934c0b1e67d9954ee30ceb7605ee7c28508773c0ea3b7701e6968",
+    "logs/evidence/check3_dates_staleness_excerpt.txt": "b3976e244cd3485797a32c8a34992219058848dfa6f3eab71b5bc367da534a5c",
+    "logs/evidence/check3_dates_staleness_full.txt": "07e7808a850b0790938d7750417864f33685b09e8d929fdbbeb0e6d07ff807cc",
+    "logs/evidence/check4_numeric_claims.txt": "1ce1489b4f27c0aa434c19d827c772029f6f7af688d23f8f6254a34524f1e151",
+    "logs/run.log": "af6c889b7dd657c91ca94ef2227ad402bdc09e9f4222b2a71f7b5adf26e745c5",
+    "output/critic.json": "5d3e7e306a3a88eb48ffe73f42a43c96c80bec66642c2247cdc90c50696a88f5",
+    "output/final_state.json": "fba1848ee51e691431f9f5a99d3eea0dcf70343588eeee3c3f78441009a993bd",
+    "output/invariant_report.json": "9c87551b1e977d3179e7fe9514c5b9510145afb9ad941fe5520be0bf84131eff",
+    "output/replay_hash.txt": "2b065f1ed9b11d03ec608efef539428291d183efda302a23be577a9fb5fb769f",
+    "output/score.json": "526549bbfe15df3870a8ba38e99f01888c68a48ad4643ff8f36f7ec1b320d50a",
+    "trace/trace.logline.jsonl": "867e013d764728b59f6d1661c46f79257ccd97f0edabbee27b384db4a671567e"
+  },
+  "admission_refs": {
+    "admitted": "admission/admitted_refs.json",
+    "rejected": "admission/rejected_refs.json",
+    "pending": "admission/pending_refs.json"
+  },
+  "ledger_status": "unreachable (project INACTIVE); nothing registered"
+}

@@ -1,0 +1,13 @@
+# replay_hash — DOC-AUDIT-2026-08-23
+# sha256 over the per-file sha256 lines below, in order.
+# Covers the deterministic mechanical sweeps and the report only. The two external-surface
+# reads (ledger state, Devin Web knowledge listing) are not replayable from this folder.
+2c8414301ce14be1a5c2e9e711c2ad251b145ae63837c22f7fb3877536503eaa  logs/evidence/check1_paths.txt
+e4af848d7c8934c0b1e67d9954ee30ceb7605ee7c28508773c0ea3b7701e6968  logs/evidence/check2_process_catalog.txt
+07e7808a850b0790938d7750417864f33685b09e8d929fdbbeb0e6d07ff807cc  logs/evidence/check3_dates_staleness_full.txt
+b3976e244cd3485797a32c8a34992219058848dfa6f3eab71b5bc367da534a5c  logs/evidence/check3_dates_staleness_excerpt.txt
+1ce1489b4f27c0aa434c19d827c772029f6f7af688d23f8f6254a34524f1e151  logs/evidence/check4_numeric_claims.txt
+1035ce876ee110b82ea91fcc0d3bee3b5e0a109016fd75ce7ea6d6225157fa1f  logs/evidence/SUMMARY.txt
+97657c9599a4696c3a6ac9ccadecda0e599c3f6a08e25b15be705c16b82efe4f  artifacts/report.md
+
+replay_hash: 24fcaf509f0796d3c5b5e9f2b7fcd8ed7b05958833a22b38de772063a29b7a20

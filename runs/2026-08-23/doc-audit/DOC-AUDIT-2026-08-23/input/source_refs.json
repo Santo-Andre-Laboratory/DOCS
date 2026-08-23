@@ -1,0 +1,49 @@
+{
+  "run_id": "DOC-AUDIT-2026-08-23",
+  "subject_repo": "Santo-Andre-Laboratory/DOCS",
+  "subject_commit": "958b9ec",
+  "doctrine_read": [
+    "00_STRUCTURE.md",
+    "12_TERMINOLOGY_TRANSITION.md",
+    "09_processes/lab/PROCESS_CATALOG.md",
+    "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md",
+    "09_processes/lab/processes/memory-register.v1.md",
+    "09_processes/lab/processes/evidence-closure.v1.md",
+    "09_processes/lab/processes/route-to-devin.v1.md",
+    "09_processes/lab/processes/devin-session.v1.md",
+    "CORPUS/run_folder_standard/RUN_FOLDER_STANDARD.md"
+  ],
+  "knowledge_read": [
+    "Lab Structure",
+    "Lab Terminology Transition",
+    "Lab Vision",
+    "Lab Doctrine",
+    "Lab Process Catalog",
+    "Lab Content vs Envelope",
+    "Lab Activation States",
+    "Lab Field Completion Rules",
+    "Lab No Fake Green",
+    "Lab Devin Boundary",
+    "Lab Verification & Critique",
+    "Lab Formal Foundations",
+    "Lab Run Folder Standard",
+    "Lab Security & Trust"
+  ],
+  "scope_excluded": [
+    "_archive/ (per 00_STRUCTURE.md rule 9)",
+    ".git/"
+  ],
+  "sweep_outputs": [
+    "logs/evidence/check1_paths.txt",
+    "logs/evidence/check2_process_catalog.txt",
+    "logs/evidence/check3_dates_staleness_full.txt",
+    "logs/evidence/check3_dates_staleness_excerpt.txt",
+    "logs/evidence/check4_numeric_claims.txt",
+    "logs/evidence/SUMMARY.txt"
+  ],
+  "external_surfaces_read": [
+    "supabase list_projects / execute_sql (project ipfbjwhnhgbxoynqmfxz)",
+    "github repo existence checks (Santo-Andre-Laboratory)",
+    "Devin Web knowledge note listing"
+  ]
+}

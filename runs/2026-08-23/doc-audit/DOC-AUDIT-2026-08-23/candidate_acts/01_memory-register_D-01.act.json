@@ -1,0 +1,39 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-36ee189780694a188401c86351ce01eb",
+  "did": "registered_doc_audit_finding",
+  "this": "Doc-audit finding D-01: activate.devin_session.v1 is filed as Deprecated in PROCESS_CATALOG.md but its own contract frontmatter says status: active, CURRENT_RUNNABLE_PROCESSES.md lists it as runnable while omitting its successor activate.route_to_devin.v1, and two examples still activate it as if route-to-devin were a future process.",
+  "when": {
+    "registered_at": "2026-08-23T23:10:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc_drift_audit",
+    "finding_id": "D-01",
+    "severity": "high",
+    "drift_class": "stale_doc+contradictory_activation_status",
+    "audited_repo": "Santo-Andre-Laboratory/DOCS",
+    "audited_commit": "958b9ec",
+    "run_id": "DOC-AUDIT-2026-08-23",
+    "evidence_refs": [
+      "09_processes/lab/PROCESS_CATALOG.md:65-71 (Deprecated section; 'Do not activate new records against these')",
+      "09_processes/lab/processes/devin-session.v1.md:3 (status: active)",
+      "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:17 (Runnable Now, status active; no route_to_devin row anywhere in file)",
+      "09_processes/lab/examples/research-experiment.route-to-devin.md:63,70",
+      "09_processes/lab/examples/composition-by-hash.md:262",
+      "09_processes/lab/processes/route-to-devin.v1.md:137 (states the supersession)"
+    ],
+    "tags": [
+      "drift",
+      "process-layer",
+      "deprecation",
+      "activation-status"
+    ],
+    "notes": "The contract frontmatter is the machine-readable field a contract evaluator reads, so an evaluator honoring frontmatter would activate a deprecated process. Intent is unambiguous in route-to-devin.v1.md:137; the surrounding layer was not updated with it. No doc was modified by this audit."
+  }
+}

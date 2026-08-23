@@ -1,0 +1,40 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-36ee189780694a188401c86351ce01eb",
+  "did": "registered_doc_audit_finding",
+  "this": "Doc-audit finding D-02: 13_DEVIN_WEB_LAB_INTEGRATION.md declares public.lab_log the single ledger and instructs reading and writing to it, while the same document two lines under that heading, 00_STRUCTURE.md rule 10, and the drop migration all state the ledger is public.logline_acts and that lab_log is deprecated.",
+  "when": {
+    "registered_at": "2026-08-23T23:10:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc_drift_audit",
+    "finding_id": "D-02",
+    "severity": "high",
+    "drift_class": "doctrine_contradiction+stale_ledger_reference",
+    "audited_repo": "Santo-Andre-Laboratory/DOCS",
+    "audited_commit": "958b9ec",
+    "run_id": "DOC-AUDIT-2026-08-23",
+    "evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:10 ('table public.lab_log')",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:16 ('lab_log table remains the single source of Lab memory')",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:21 ('consult lab_log ... write back to lab_log')",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:62 (section heading 'Single Ledger - Supabase lab_log')",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:64,66 (logline_acts is canonical; lab_log deprecated)",
+      "00_STRUCTURE.md:138 (rule 10)",
+      "migrations/2026-06-21_drop_legacy_lab_log.sql"
+    ],
+    "tags": [
+      "drift",
+      "ledger",
+      "self-contradiction",
+      "doctrine"
+    ],
+    "notes": "The rule at :21 is an activation-time instruction, so it is the most harmful of the stale references: it points process traffic at a table slated for removal."
+  }
+}
