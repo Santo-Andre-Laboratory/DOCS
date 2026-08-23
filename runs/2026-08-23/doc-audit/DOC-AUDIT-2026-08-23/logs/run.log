@@ -1,0 +1,108 @@
+# run.log — DOC-AUDIT-2026-08-23
+
+Machine: Devin session 36ee189780694a188401c86351ce01eb
+Checkout: /home/ubuntu/repos/DOCS @ 958b9ec (clean before this run; this run adds only runs/)
+All checks are read-only. No repo file outside runs/ was created, modified or deleted.
+
+## 0. Doctrine load (!lab_read_first)
+
+Tier 0 knowledge read: Lab Structure, Lab Terminology Transition, Lab Vision, Lab Doctrine.
+Tier 1 knowledge read: Lab Process Catalog, Lab Content vs Envelope, Lab Activation States,
+Lab Field Completion Rules.
+Also read: Lab No Fake Green, Lab Devin Boundary, Lab Verification & Critique,
+Lab Formal Foundations, Lab Run Folder Standard, Lab Security & Trust.
+Repo doctrine read: 00_STRUCTURE.md, 12_TERMINOLOGY_TRANSITION.md,
+09_processes/lab/PROCESS_CATALOG.md, CURRENT_RUNNABLE_PROCESSES.md,
+processes/memory-register.v1.md, processes/evidence-closure.v1.md,
+processes/route-to-devin.v1.md, processes/devin-session.v1.md,
+CORPUS/run_folder_standard/RUN_FOLDER_STANDARD.md.
+
+## 1. Ledger reachability
+
+  supabase list_projects
+    -> project ipfbjwhnhgbxoynqmfxz, status INACTIVE
+  supabase execute_sql "select count(*) as total, min(created_at), max(created_at) from public.logline_acts"
+    -> error: Connection terminated due to connection timeout
+  supabase execute_sql "select count(*) from public.logline_acts"
+    -> error: Connection terminated due to connection timeout
+  which lab
+    -> not found; no ~/.lab on this machine
+
+Result: ledger unreachable, and the only sanctioned ledger I/O path (the lab CLI,
+00_STRUCTURE.md rule 10) is unavailable. Registration blocked. Writing to the ledger via the
+Supabase MCP server would create a second write path into logline_acts and was deliberately
+not attempted.
+
+## 2. Repo identity and inventory
+
+  gh repo list Santo-Andre-Laboratory   -> DOCS, PROJECTIONS, AUTOMATION, ATLAS
+  gh api repos/Santo-Andre-Laboratory/Meu-Lab -> HTTP 404
+  gh api repos/Santo-Andre-Laboratory/CORPUS  -> HTTP 404 (may be private; recorded as Ghost)
+  git remote -v -> Santo-Andre-Laboratory/DOCS
+  git ls-files | wc -l          -> 313
+  git ls-files '*.md' | wc -l   -> 144
+  ls 09_processes/lab/processes/ -> 10 files (9 contracts + TEMPLATE.md)
+  ls CORPUS/.agents/skills/      -> 8
+  find CORPUS/contracts -name '*.candidate.act.json' -> 13
+  ls -d 10_research/fronts/*/    -> 10
+
+## 3. Mechanical sweeps
+
+Raw output kept alongside this log in logs/evidence/:
+
+  check1_paths.txt              56 backticked path references (outside _archive/) that resolve
+                                against neither the containing dir nor the repo root  -> D-06, D-09
+  check2_process_catalog.txt    10 process files, 18 distinct activate.* occurrences,
+                                0 catalogued/runnable ids without a contract file,
+                                1 contract id absent from the catalog (activate.example.v1,
+                                from TEMPLATE.md — benign, not reported as drift),
+                                28 status disagreement rows across catalog / contract
+                                frontmatter / runnable snapshot  -> D-01
+  check3_dates_staleness_full.txt (178 hits) / _excerpt.txt (120 inline hits)
+                                date, "currently", "already exists", "in sync on build",
+                                "not yet" indicators  -> D-03, D-05, D-06
+  check4_numeric_claims.txt     18 numeric self-claims (file counts, line counts, note counts)
+                                -> D-06, D-07
+
+  markdown relative-link check (custom, excludes _archive/ and .git/)
+    -> total broken relative links: 0   (recorded as a clean result in the report)
+
+## 4. Targeted confirmations (grep -n, exact lines cited in artifacts/report.md)
+
+  PROCESS_CATALOG.md:65 "## Deprecated", :70 activate.devin_session.v1
+  processes/devin-session.v1.md:2-10 process_id activate.devin_session.v1, status: active
+  CURRENT_RUNNABLE_PROCESSES.md:4,6,12,17,46 — generated-snapshot claims; devin_session listed
+    active under "Runnable Now"; no activate.route_to_devin.v1 row anywhere in the file
+  13_DEVIN_WEB_LAB_INTEGRATION.md:10,16,21,62 lab_log as single ledger
+                                  :64,66 logline_acts canonical, lab_log deprecated
+                                  :43,301 "19 notes ... mostly ActGraph-era"
+                                  :118-119 draft process ids and kinds
+                                  :202 "Not yet created"
+                                  :251,252,253 automations target Santo-Andre-Laboratory/Meu-Lab
+  migrations/2026-06-21_drop_legacy_lab_log.sql exists (agrees with logline_acts)
+  00_STRUCTURE.md:3,10,136,138; test_hello.txt tracked (contents "hello")
+  12_TERMINOLOGY_TRANSITION.md:14 "Root docs (00-11)" vs existing 14_-17_ root docs
+  15_LAB_CLOCK.md:216-220,264; HANDOFF.md:9-45,46; 14_LAB_ACP_AGENT_PLAN.md:185,197,252-257
+  06_CLI_FOUNDERS_GUIDE.md:114 (1684 lines); 02_UNIVERSAL_INBOX_V2.md:105 (1899 lines);
+  17_LAB_FOUNDERS_GUIDE.md:162,882 (~3200 lines)
+  external/LogLine-Foundation/conformance/README.md:115-117
+
+## 5. Knowledge-base state (D-05)
+
+  Devin Web knowledge listing, read 2026-08-23
+    -> 24 notes: the 16 Lab-* notes proposed in 13_...:299-336 (Tier 0/1/2) + 8 auto-generated
+       repo index notes. Zero ActGraph-era notes.
+
+  Devin Web playbook listing
+    -> HTTP 403, missing required permission 'org.devins.use'
+  Devin Web automation listing
+    -> not readable with this session's credentials
+  Consequence: playbook/automation/schedule implementation state in 13_... sections 5-7 is
+  UNVERIFIED and is reported as a Ghost, in neither direction. !lab_read_first and
+  !lab_doc_drift_audit demonstrably exist, since they drove this session.
+
+## 6. Output
+
+  9 memory-register doc-audit candidates + 1 evidence-closure candidate written to
+  candidate_acts/, hashed in candidate_acts/hashes.json, listed as pending in
+  admission/pending_refs.json. Nothing registered. No doc fixed.

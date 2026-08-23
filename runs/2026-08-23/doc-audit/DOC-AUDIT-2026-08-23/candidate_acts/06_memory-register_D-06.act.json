@@ -1,0 +1,41 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-36ee189780694a188401c86351ce01eb",
+  "did": "registered_doc_audit_finding",
+  "this": "Doc-audit finding D-06: the lab CLI, documented as the only writer to logline_acts, has no source in this repo and no doc naming the repo that holds it, while three docs give three different sizes for the same main.rs and three docs give three incompatible module layouts.",
+  "when": {
+    "registered_at": "2026-08-23T23:10:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc_drift_audit",
+    "finding_id": "D-06",
+    "severity": "medium",
+    "drift_class": "claim_without_evidence+unresolvable_wiring",
+    "audited_repo": "Santo-Andre-Laboratory/DOCS",
+    "audited_commit": "958b9ec",
+    "run_id": "DOC-AUDIT-2026-08-23",
+    "evidence_refs": [
+      "17_LAB_FOUNDERS_GUIDE.md:162 ('~/cli/src/main.rs, ~3200 lines'; 'the only thing that writes to logline_acts')",
+      "17_LAB_FOUNDERS_GUIDE.md:882-883",
+      "06_CLI_FOUNDERS_GUIDE.md:114 ('~/cli/src/main.rs (1684 lines) and proven running on lab-256')",
+      "02_UNIVERSAL_INBOX_V2.md:105 ('src/main.rs (1899 lines)')",
+      "15_LAB_CLOCK.md:216-220 (crates/lab-clock/src/*.rs, cli/src/commands/*.rs)",
+      "15_LAB_CLOCK.md:264 and HANDOFF.md:9-45 (all code in a single cli/src/main.rs)",
+      "14_LAB_ACP_AGENT_PLAN.md:252-257 (src/commands/*.rs, lab-acp/src/main.rs)",
+      "None of these 7 paths exist in the audited repo; which lab -> not found on the audit machine"
+    ],
+    "tags": [
+      "drift",
+      "no-evidence",
+      "cli",
+      "missing-source-layer"
+    ],
+    "notes": "The line counts cannot all describe one file, so at most one is current. 'Proven running on lab-256' cites no run folder, log or receipt. Resolvable only against the CLI repo, which no doc names."
+  }
+}

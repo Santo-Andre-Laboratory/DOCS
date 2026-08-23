@@ -1,0 +1,35 @@
+{
+  "run_id": "DOC-AUDIT-2026-08-23",
+  "critique_of": "the audited docs, and this run itself",
+  "unsupported_claims_in_subject": [
+    "D-03: 'Generated snapshot' from readiness checks — no generator, CI job or probe artifact exists",
+    "D-06: '1684 lines' / '1899 lines' / '~3200 lines' for the same main.rs; 'proven running on lab-256' cites no run folder, log or receipt",
+    "D-07: '309 arquivos uteis. Sem lixo.' — 313 tracked files, one of them test_hello.txt",
+    "D-08: two draft processes 'exist in design' with no contract or design artifact",
+    "D-09: 00_STRUCTURE.md rule 8 'dependencia normativa espelhada' overstates a partial mirror"
+  ],
+  "invented_wiring_in_subject": [
+    "D-04: automations bound to Santo-Andre-Laboratory/Meu-Lab, which returns 404",
+    "D-06: 7 documented CLI source paths, none of which exist in this repo, and no doc naming the repo that holds them",
+    "D-03: an unexecutable 'regenerate this file' instruction"
+  ],
+  "fake_green_in_subject": [
+    "D-01: a deprecated process presented as status active and runnable, with its successor absent from the runnable snapshot",
+    "D-02: an activation-time rule pointing at a table that is deprecated and slated for removal"
+  ],
+  "hidden_sources_of_truth_in_subject": [
+    "D-02: lab_log described as the single source of Lab memory alongside logline_acts in the same document"
+  ],
+  "ghosts": [
+    "Santo-Andre-Laboratory/CORPUS: 404 under this session's token; may be private rather than nonexistent",
+    "Which of the three CLI line counts is current — resolvable only against the CLI repo, which no doc names",
+    "Implementation state of the proposed Devin Web playbooks, automations and schedules — playbook API returned 403",
+    "Whether an evidence store is available for activate.evidence_closure.v1"
+  ],
+  "critique_of_this_run": [
+    "D-05 is confirmed against a live external listing, not a repo artifact, so it is not replayable from this run folder",
+    "The 56-path sweep is a heuristic on backticked strings: conceptual and template references are included, so the individual lines need human triage even though the vendoring pattern behind them is confirmed",
+    "candidate_acts hashes were computed locally by this session and are not ledger-authoritative; the lab CLI recomputes them at registration",
+    "Nothing here has semantic consequence: no candidate was admitted and this session has no admission authority"
+  ]
+}

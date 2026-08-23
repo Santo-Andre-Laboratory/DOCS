@@ -1,0 +1,13 @@
+{"ts": "2026-08-23T23:00:00Z", "run_id": "DOC-AUDIT-2026-08-23", "step": "load_doctrine", "detail": "Tier 0/1 knowledge + repo doctrine read", "outcome": "ok", "note": "local trace, not ledger"}
+{"ts": "2026-08-23T23:01:00Z", "run_id": "DOC-AUDIT-2026-08-23", "step": "probe_ledger", "detail": "supabase list_projects -> ipfbjwhnhgbxoynqmfxz INACTIVE", "outcome": "blocked", "note": "local trace, not ledger"}
+{"ts": "2026-08-23T23:01:30Z", "run_id": "DOC-AUDIT-2026-08-23", "step": "probe_ledger", "detail": "execute_sql count(*) public.logline_acts -> connection timeout", "outcome": "blocked", "note": "local trace, not ledger"}
+{"ts": "2026-08-23T23:02:00Z", "run_id": "DOC-AUDIT-2026-08-23", "step": "probe_cli", "detail": "which lab -> not found", "outcome": "blocked", "note": "local trace, not ledger"}
+{"ts": "2026-08-23T23:03:00Z", "run_id": "DOC-AUDIT-2026-08-23", "step": "identify_repo", "detail": "Meu-Lab 404; audited repo is Santo-Andre-Laboratory/DOCS@958b9ec", "outcome": "ok", "note": "local trace, not ledger"}
+{"ts": "2026-08-23T23:04:00Z", "run_id": "DOC-AUDIT-2026-08-23", "step": "sweep", "detail": "check1_paths: 56 unresolved backticked paths", "outcome": "ok", "note": "local trace, not ledger"}
+{"ts": "2026-08-23T23:05:00Z", "run_id": "DOC-AUDIT-2026-08-23", "step": "sweep", "detail": "check2_process_catalog: 0 missing contracts, 28 status disagreements", "outcome": "ok", "note": "local trace, not ledger"}
+{"ts": "2026-08-23T23:06:00Z", "run_id": "DOC-AUDIT-2026-08-23", "step": "sweep", "detail": "check3_dates_staleness: 178 hits", "outcome": "ok", "note": "local trace, not ledger"}
+{"ts": "2026-08-23T23:07:00Z", "run_id": "DOC-AUDIT-2026-08-23", "step": "sweep", "detail": "check4_numeric_claims: 18 hits", "outcome": "ok", "note": "local trace, not ledger"}
+{"ts": "2026-08-23T23:08:00Z", "run_id": "DOC-AUDIT-2026-08-23", "step": "sweep", "detail": "markdown relative links: 0 broken", "outcome": "ok", "note": "local trace, not ledger"}
+{"ts": "2026-08-23T23:09:00Z", "run_id": "DOC-AUDIT-2026-08-23", "step": "confirm", "detail": "grep -n confirmation of every cited file:line", "outcome": "ok", "note": "local trace, not ledger"}
+{"ts": "2026-08-23T23:10:00Z", "run_id": "DOC-AUDIT-2026-08-23", "step": "write_candidates", "detail": "9 memory-register + 1 evidence-closure written to candidate_acts/", "outcome": "ok", "note": "local trace, not ledger"}
+{"ts": "2026-08-23T23:11:00Z", "run_id": "DOC-AUDIT-2026-08-23", "step": "register", "detail": "registration in public.logline_acts not attempted: ledger unreachable and lab CLI absent; MCP write path refused", "outcome": "blocked", "note": "local trace, not ledger"}

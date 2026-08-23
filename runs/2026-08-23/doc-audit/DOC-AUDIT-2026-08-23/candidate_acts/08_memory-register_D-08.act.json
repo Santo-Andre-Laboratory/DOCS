@@ -1,0 +1,37 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-36ee189780694a188401c86351ce01eb",
+  "did": "registered_doc_audit_finding",
+  "this": "Doc-audit finding D-08: the two Draft processes are named and typed differently in the catalog and in the integration doc, no contract or design artifact backs the catalog's claim that they 'exist in design', and 12_TERMINOLOGY_TRANSITION.md still locates current root doctrine in docs 00-11 although it now runs 00-17.",
+  "when": {
+    "registered_at": "2026-08-23T23:10:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc_drift_audit",
+    "finding_id": "D-08",
+    "severity": "low",
+    "drift_class": "inconsistent_identity+claim_without_evidence",
+    "audited_repo": "Santo-Andre-Laboratory/DOCS",
+    "audited_commit": "958b9ec",
+    "run_id": "DOC-AUDIT-2026-08-23",
+    "evidence_refs": [
+      "09_processes/lab/PROCESS_CATALOG.md:55-63 (projection-build.v1, external-effect-airlock.v1; 'exist in design but are not yet implemented'; unlinked)",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:118-119 (activate.projection_build.v1 with kind rebuildable_read_model vs catalog kind projection)",
+      "No contract file or design doc for either id anywhere in 09_processes/lab/",
+      "12_TERMINOLOGY_TRANSITION.md:14 ('Root docs (00-11)') vs existing 14_, 15_, 16_, 17_ root docs"
+    ],
+    "tags": [
+      "drift",
+      "draft-processes",
+      "terminology",
+      "no-evidence"
+    ],
+    "notes": "The kind mismatch means the same draft process has two machine-readable identities."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "DOC-AUDIT-2026-08-23",
+  "json_canonicalization": "jcs-rfc8785",
+  "canonicalization_note": "content_hash and tuple_hash were computed locally by Devin over a sorted-key, minimal-separator UTF-8 serialization of the receipt (content_hash) and of its 9 slots (tuple_hash). All values are ASCII strings, objects and arrays with no numeric or Unicode edge cases, so this serialization is equivalent to RFC 8785 for these documents. These hashes are candidate values: they are not ledger-authoritative and the lab CLI recomputes them at registration time.",
+  "file_sha256_note": "file_sha256 is the sha256 of the on-disk bytes, including indentation.",
+  "candidates": [
+    {
+      "file": "candidate_acts/01_memory-register_D-01.act.json",
+      "finding_id": "D-01",
+      "severity": "high",
+      "content_hash": "a6f609b7ebd7bf96b78c4c17f0aa88b92e08cee1dc6ba0ff169c26b1835efffa",
+      "tuple_hash": "77f7aae5586c2d96618e61e0f83b45a873089d4cad888f3fd3f7b01df2368a5f",
+      "file_sha256": "498166fdaa7121bf7ad0124c08b08733367bb49f1cf506648de20515fa564318"
+    },
+    {
+      "file": "candidate_acts/02_memory-register_D-02.act.json",
+      "finding_id": "D-02",
+      "severity": "high",
+      "content_hash": "761325a61d35323a67b89ebbba911700c24fac2e6499a17f5219fcec64467ac9",
+      "tuple_hash": "caee7d372e8703193e8dd45caae4f61c9fe3374de04661c6c09ee52a6c50d3b7",
+      "file_sha256": "7c8005ab825373eff1979c2bf6ca6e00f1029d28ff71515ff7c282d8fa41efe0"
+    },
+    {
+      "file": "candidate_acts/03_memory-register_D-03.act.json",
+      "finding_id": "D-03",
+      "severity": "medium",
+      "content_hash": "9c461d0f85b2df00f83072e57facb79bf78f087c51d3201cfb5ba721e12ef5c6",
+      "tuple_hash": "6662392a3ad08a8ce01fbee04fea0803c14ec01dbcbceafdc03dbc7095be6c7b",
+      "file_sha256": "e60ae3f564cebd94ddff1797abf651f5b399b5d7e7716e9e6e0819121ffe5304"
+    },
+    {
+      "file": "candidate_acts/04_memory-register_D-04.act.json",
+      "finding_id": "D-04",
+      "severity": "medium",
+      "content_hash": "a893b5bd21adf4899859f609b608a825ac1da90c3498e8041ddf3448e51fe080",
+      "tuple_hash": "487b7922181ad6a75d86656fe408bb51e89a9f648fab3f29aca4270e228d5dcb",
+      "file_sha256": "427c7c0ce202dd9ce2a891a8bc2a08a26e2a881138c159a5b704896139a70c50"
+    },
+    {
+      "file": "candidate_acts/05_memory-register_D-05.act.json",
+      "finding_id": "D-05",
+      "severity": "medium",
+      "content_hash": "47fba019b234e0a4a9a9f923b06e40d41d457d840e3661e2af0188ad1e32b5f4",
+      "tuple_hash": "74277ca79608581df9f30b6ba5b11e17c442ce4ec205ed3e3d89c5975c684225",
+      "file_sha256": "bda404e2fe3ca3d823d7a5ba9c164e518dfc2b38250304e4a8a88dd18836a465"
+    },
+    {
+      "file": "candidate_acts/06_memory-register_D-06.act.json",
+      "finding_id": "D-06",
+      "severity": "medium",
+      "content_hash": "0452c0726e7a4266fb02f89f480f41d1a28e8c10a6387ab2e9b2cc0ec6e36cc7",
+      "tuple_hash": "2bef5f5913e0d4d579bdcaf4ee2eebd2d09740a4596cf2a507668a71fa6d75ca",
+      "file_sha256": "3976ff2bccb8d2167430128236c10b661926eac0a5eb9836d37ab4dd6e4fa399"
+    },
+    {
+      "file": "candidate_acts/07_memory-register_D-07.act.json",
+      "finding_id": "D-07",
+      "severity": "low",
+      "content_hash": "fdd6511b006ad145cadd29e644fa9085c269ca7f1a7c8f011da084f4bcdca4d7",
+      "tuple_hash": "fabcb0f9a9195a909709289b517be7336836fdd753688d533532460e60fa0895",
+      "file_sha256": "a7b4dad28355c381ca62d970184a8c659112ce792992020de1b70afbb0b4122b"
+    },
+    {
+      "file": "candidate_acts/08_memory-register_D-08.act.json",
+      "finding_id": "D-08",
+      "severity": "low",
+      "content_hash": "4d22b1d937b62a21769d821eb8e1c397f680afe5bbe6b6b1e6908abf832480b9",
+      "tuple_hash": "9b723df38e89bbcd9f98e32c2c408362a0bbb21ce86ef1d6d82b89228b4a110b",
+      "file_sha256": "55577630d5df4bb6cf0f05d7a462be60e882c49a308ce27bca4d76b856b5fe9a"
+    },
+    {
+      "file": "candidate_acts/09_memory-register_D-09.act.json",
+      "finding_id": "D-09",
+      "severity": "low",
+      "content_hash": "78559066b0d95df03c0107c3760639d6bd5c6467c9609ce7d47c40bbdcc0e3c9",
+      "tuple_hash": "e8dba7747ccc65139d7a369a2acea756ac61426396eb3112aabf12affba0ef16",
+      "file_sha256": "c8d10b25e20b17f5750669c4fa74a38af657f1e36a103b3bf2efdefce15d7434"
+    }
+  ],
+  "closure": {
+    "file": "candidate_acts/10_evidence-closure_DOC-AUDIT-2026-08-23.act.json",
+    "content_hash": "83cb4ad907daf1cd941fd1931f2f92295429e84f23eceef5c281fa65c92c4a67",
+    "tuple_hash": "1f45c77e4b6708509e41b63289b2731b184bb4b53ce08eeafefb08fc1c43b189",
+    "file_sha256": "6a691cbaf37b4a73e68834bd6f42b134b079b337953226adcd171c07cbb4c492"
+  },
+  "artifacts": {
+    "artifacts/report.md": "97657c9599a4696c3a6ac9ccadecda0e599c3f6a08e25b15be705c16b82efe4f"
+  }
+}

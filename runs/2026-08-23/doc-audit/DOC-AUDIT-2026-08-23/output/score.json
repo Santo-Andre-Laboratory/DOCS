@@ -1,0 +1,70 @@
+{
+  "run_id": "DOC-AUDIT-2026-08-23",
+  "findings_total": 9,
+  "by_severity": {
+    "high": 2,
+    "medium": 4,
+    "low": 3
+  },
+  "by_drift_class": {
+    "stale_doc": 3,
+    "contradiction_within_repo": 3,
+    "invented_or_unresolvable_wiring": 3,
+    "claim_without_evidence": 3,
+    "note": "classes overlap; a finding may count in more than one class"
+  },
+  "findings": [
+    {
+      "id": "D-01",
+      "severity": "high",
+      "title": "activate.devin_session.v1 deprecation not honored in the process layer"
+    },
+    {
+      "id": "D-02",
+      "severity": "high",
+      "title": "wrong single ledger declared (lab_log) and self-contradiction"
+    },
+    {
+      "id": "D-03",
+      "severity": "medium",
+      "title": "CURRENT_RUNNABLE_PROCESSES.md claims a generator that does not exist"
+    },
+    {
+      "id": "D-04",
+      "severity": "medium",
+      "title": "automations wired to nonexistent repo Santo-Andre-Laboratory/Meu-Lab"
+    },
+    {
+      "id": "D-05",
+      "severity": "medium",
+      "title": "knowledge-base state stale; completed rewrite still presented as proposed"
+    },
+    {
+      "id": "D-06",
+      "severity": "medium",
+      "title": "lab CLI source layer absent; three incompatible sizes and layouts"
+    },
+    {
+      "id": "D-07",
+      "severity": "low",
+      "title": "00_STRUCTURE.md no longer maps the repo"
+    },
+    {
+      "id": "D-08",
+      "severity": "low",
+      "title": "draft process identity inconsistent; 'exists in design' unsupported"
+    },
+    {
+      "id": "D-09",
+      "severity": "low",
+      "title": "unrebased vendored paths; overstated external mirror"
+    }
+  ],
+  "candidates_written": {
+    "memory_register": 9,
+    "evidence_closure": 1
+  },
+  "candidates_registered": 0,
+  "docs_modified": 0,
+  "ghosts_open": 4
+}

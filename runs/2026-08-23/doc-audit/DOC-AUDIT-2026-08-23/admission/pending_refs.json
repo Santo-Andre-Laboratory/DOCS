@@ -1,0 +1,72 @@
+{
+  "run_id": "DOC-AUDIT-2026-08-23",
+  "ledger": "public.logline_acts @ supabase:ipfbjwhnhgbxoynqmfxz",
+  "registered": [],
+  "admitted": [],
+  "rejected": [],
+  "pending": [
+    {
+      "file": "candidate_acts/01_memory-register_D-01.act.json",
+      "process": "activate.memory_register.v1",
+      "finding_id": "D-01",
+      "content_hash": "a6f609b7ebd7bf96b78c4c17f0aa88b92e08cee1dc6ba0ff169c26b1835efffa"
+    },
+    {
+      "file": "candidate_acts/02_memory-register_D-02.act.json",
+      "process": "activate.memory_register.v1",
+      "finding_id": "D-02",
+      "content_hash": "761325a61d35323a67b89ebbba911700c24fac2e6499a17f5219fcec64467ac9"
+    },
+    {
+      "file": "candidate_acts/03_memory-register_D-03.act.json",
+      "process": "activate.memory_register.v1",
+      "finding_id": "D-03",
+      "content_hash": "9c461d0f85b2df00f83072e57facb79bf78f087c51d3201cfb5ba721e12ef5c6"
+    },
+    {
+      "file": "candidate_acts/04_memory-register_D-04.act.json",
+      "process": "activate.memory_register.v1",
+      "finding_id": "D-04",
+      "content_hash": "a893b5bd21adf4899859f609b608a825ac1da90c3498e8041ddf3448e51fe080"
+    },
+    {
+      "file": "candidate_acts/05_memory-register_D-05.act.json",
+      "process": "activate.memory_register.v1",
+      "finding_id": "D-05",
+      "content_hash": "47fba019b234e0a4a9a9f923b06e40d41d457d840e3661e2af0188ad1e32b5f4"
+    },
+    {
+      "file": "candidate_acts/06_memory-register_D-06.act.json",
+      "process": "activate.memory_register.v1",
+      "finding_id": "D-06",
+      "content_hash": "0452c0726e7a4266fb02f89f480f41d1a28e8c10a6387ab2e9b2cc0ec6e36cc7"
+    },
+    {
+      "file": "candidate_acts/07_memory-register_D-07.act.json",
+      "process": "activate.memory_register.v1",
+      "finding_id": "D-07",
+      "content_hash": "fdd6511b006ad145cadd29e644fa9085c269ca7f1a7c8f011da084f4bcdca4d7"
+    },
+    {
+      "file": "candidate_acts/08_memory-register_D-08.act.json",
+      "process": "activate.memory_register.v1",
+      "finding_id": "D-08",
+      "content_hash": "4d22b1d937b62a21769d821eb8e1c397f680afe5bbe6b6b1e6908abf832480b9"
+    },
+    {
+      "file": "candidate_acts/09_memory-register_D-09.act.json",
+      "process": "activate.memory_register.v1",
+      "finding_id": "D-09",
+      "content_hash": "78559066b0d95df03c0107c3760639d6bd5c6467c9609ce7d47c40bbdcc0e3c9"
+    },
+    {
+      "file": "candidate_acts/10_evidence-closure_DOC-AUDIT-2026-08-23.act.json",
+      "process": "activate.evidence_closure.v1",
+      "content_hash": "83cb4ad907daf1cd941fd1931f2f92295429e84f23eceef5c281fa65c92c4a67"
+    }
+  ],
+  "blocked_by": [
+    "supabase project ipfbjwhnhgbxoynqmfxz status INACTIVE; all queries fail with connection timeout",
+    "lab CLI not installed on the audit machine; 00_STRUCTURE.md rule 10 makes it the only ledger I/O path"
+  ]
+}

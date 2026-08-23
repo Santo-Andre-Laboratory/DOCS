@@ -1,0 +1,11 @@
+AUDIT EVIDENCE FILES
+check1_paths.txt: 56 missing references
+check2_process_catalog.txt: 10 process files; 18 activate.* occurrences; 1 missing catalog; 0 missing contracts; 28 disagreements
+check3_dates_staleness_full.txt: 178 hits; check3_dates_staleness_excerpt.txt: 120 inline hits
+check4_numeric_claims.txt: 18 claim hits
+total files tracked by git ls-files: 313
+.md files (tracked by git ls-files): 144
+files in 09_processes/lab/processes/: 10 (real contracts: 9; TEMPLATE.md: 1)
+directories in CORPUS/.agents/skills/: 8
+*.candidate.act.json files in CORPUS/contracts/ (recursive): 13
+subdirectories in 10_research/fronts/: 10

@@ -1,0 +1,82 @@
+CHECK 1: MISSING BACKTICKED PATH REFERENCES
+
+[CLI-SOURCE-TREE]
+count: 7
+15_LAB_CLOCK.md:
+  15_LAB_CLOCK.md:216 -> crates/lab-clock/src/lib.rs
+  15_LAB_CLOCK.md:217 -> crates/lab-clock/src/time.rs
+  15_LAB_CLOCK.md:218 -> crates/lab-clock/src/ruler.rs
+  15_LAB_CLOCK.md:219 -> cli/src/commands/clock.rs
+  15_LAB_CLOCK.md:220 -> cli/src/commands/executor.rs
+  15_LAB_CLOCK.md:264 -> cli/src/main.rs
+HANDOFF.md:
+  HANDOFF.md:45 -> cli/src/main.rs
+
+[OTHER]
+count: 49
+01_UNIVERSAL_INBOX_V1.md:
+  01_UNIVERSAL_INBOX_V1.md:124 -> commands/
+  01_UNIVERSAL_INBOX_V1.md:213 -> commands/
+02_UNIVERSAL_INBOX_V2.md:
+  02_UNIVERSAL_INBOX_V2.md:46 -> commands/
+  02_UNIVERSAL_INBOX_V2.md:105 -> src/main.rs
+  02_UNIVERSAL_INBOX_V2.md:111 -> commands/
+  02_UNIVERSAL_INBOX_V2.md:143 -> tools/parsers/mod.rs
+  02_UNIVERSAL_INBOX_V2.md:154 -> src/agents/sandbox/
+  02_UNIVERSAL_INBOX_V2.md:275 -> tools/parsers/mod.rs
+  02_UNIVERSAL_INBOX_V2.md:276 -> tools/parsers/gemma4_strict.rs
+  02_UNIVERSAL_INBOX_V2.md:277 -> mistralrs-server-core/src/openai.rs
+  02_UNIVERSAL_INBOX_V2.md:278 -> src/agents/sandbox/
+03_UNIVERSAL_INBOX_V3.md:
+  03_UNIVERSAL_INBOX_V3.md:223 -> src/main.rs
+14_LAB_ACP_AGENT_PLAN.md:
+  14_LAB_ACP_AGENT_PLAN.md:252 -> src/commands/scheduler.rs
+  14_LAB_ACP_AGENT_PLAN.md:253 -> src/commands/bridge.rs
+  14_LAB_ACP_AGENT_PLAN.md:254 -> src/commands/evaluate.rs
+  14_LAB_ACP_AGENT_PLAN.md:255 -> src/commands/activate.rs
+  14_LAB_ACP_AGENT_PLAN.md:257 -> lab-acp/src/main.rs
+  14_LAB_ACP_AGENT_PLAN.md:261 -> CORPUS/configs/acp/registry.json
+CORPUS/.devin/REVIEW.md:
+  CORPUS/.devin/REVIEW.md:30 -> run_folder_standard/RUN_FOLDER_STANDARD.md
+  CORPUS/.devin/REVIEW.md:39 -> docs/security/SECURITY_AND_TRUST_POLICY.md
+CORPUS/.devin/instructions.md:
+  CORPUS/.devin/instructions.md:11 -> docs/
+  CORPUS/.devin/instructions.md:20 -> runs/YYYY-MM-DD/<program>/<task-id>/
+  CORPUS/.devin/instructions.md:78 -> docs/RESEARCH_METHOD_AND_AUTONOMY.md
+  CORPUS/.devin/instructions.md:79 -> docs/VERIFICATION_CRITIQUE_BRIEF_DECISION.md
+  CORPUS/.devin/instructions.md:80 -> docs/DAILY_WEEKLY_MONTHLY_CYCLES.md
+  CORPUS/.devin/instructions.md:81 -> docs/devin/DEVIN_PLATFORM_STRATEGY.md
+  CORPUS/.devin/instructions.md:82 -> docs/security/SECURITY_AND_TRUST_POLICY.md
+  CORPUS/.devin/instructions.md:83 -> docs/quality/LAB_QUALITY_MANUAL.md
+CORPUS/.devin/rules/research-method.md:
+  CORPUS/.devin/rules/research-method.md:9 -> runs/YYYY-MM-DD/<program>/<task-id>/
+CORPUS/docs/devin/DEVIN_DESKTOP_VSCODE_CUSTOMIZATION.md:
+  CORPUS/docs/devin/DEVIN_DESKTOP_VSCODE_CUSTOMIZATION.md:51 -> configs/agent-plugin/plugin.json
+CORPUS/docs/devin/DEVIN_EXTENSION_AND_ENVIRONMENT_POLICY.md:
+  CORPUS/docs/devin/DEVIN_EXTENSION_AND_ENVIRONMENT_POLICY.md:16 -> .vscode/
+  CORPUS/docs/devin/DEVIN_EXTENSION_AND_ENVIRONMENT_POLICY.md:24 -> devin/blueprints/santo-andre-lab.blueprint.yaml
+  CORPUS/docs/devin/DEVIN_EXTENSION_AND_ENVIRONMENT_POLICY.md:25 -> .vscode/extensions.json
+  CORPUS/docs/devin/DEVIN_EXTENSION_AND_ENVIRONMENT_POLICY.md:26 -> .vscode/settings.json
+  CORPUS/docs/devin/DEVIN_EXTENSION_AND_ENVIRONMENT_POLICY.md:27 -> .devcontainer/devcontainer.json
+  CORPUS/docs/devin/DEVIN_EXTENSION_AND_ENVIRONMENT_POLICY.md:28 -> mcp/lab.mcp.json
+CORPUS/docs/devin/DEVIN_SKILLS_PLAYBOOKS_SCHEDULES.md:
+  CORPUS/docs/devin/DEVIN_SKILLS_PLAYBOOKS_SCHEDULES.md:7 -> .agents/skills/<skill-name>/SKILL.md
+CORPUS/docs/devin/DEVIN_WEB_ORG_SETUP.md:
+  CORPUS/docs/devin/DEVIN_WEB_ORG_SETUP.md:44 -> devin/playbooks/
+CORPUS/packs/santo-andre-lab/README.md:
+  CORPUS/packs/santo-andre-lab/README.md:30 -> valid/
+  CORPUS/packs/santo-andre-lab/README.md:30 -> invalid/
+  CORPUS/packs/santo-andre-lab/README.md:30 -> ambiguous/
+  CORPUS/packs/santo-andre-lab/README.md:54 -> valid/
+  CORPUS/packs/santo-andre-lab/README.md:56 -> invalid/
+  CORPUS/packs/santo-andre-lab/README.md:58 -> ambiguous/
+CORPUS/run_folder_standard/RUN_FOLDER_STANDARD.md:
+  CORPUS/run_folder_standard/RUN_FOLDER_STANDARD.md:40 -> candidate_acts/
+external/LogLine-Foundation/conformance/README.md:
+  external/LogLine-Foundation/conformance/README.md:115 -> tools/verify-receipt.rs
+  external/LogLine-Foundation/conformance/README.md:116 -> compatibility/
+  external/LogLine-Foundation/conformance/README.md:117 -> .github/workflows/conformance.yml
+external/LogLine-Foundation/conformance/vectors/receipt/legacy-fixtures/README.md:
+  external/LogLine-Foundation/conformance/vectors/receipt/legacy-fixtures/README.md:14 -> vectors/receipt/valid/
+
+TOTAL COUNT: 56

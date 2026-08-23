@@ -1,0 +1,39 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-36ee189780694a188401c86351ce01eb",
+  "did": "registered_doc_audit_finding",
+  "this": "Doc-audit finding D-09: 56 backticked path references outside _archive/ resolve against neither their containing directory nor the repo root, mostly because CORPUS docs still address paths from the CORPUS package root; and the conformance mirror references files that were not mirrored, which overstates 00_STRUCTURE.md rule 8.",
+  "when": {
+    "registered_at": "2026-08-23T23:10:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc_drift_audit",
+    "finding_id": "D-09",
+    "severity": "low",
+    "drift_class": "unrebased_vendored_paths+overstated_mirror",
+    "audited_repo": "Santo-Andre-Laboratory/DOCS",
+    "audited_commit": "958b9ec",
+    "run_id": "DOC-AUDIT-2026-08-23",
+    "evidence_refs": [
+      "CORPUS/.devin/instructions.md:78-83 ('docs/...' resolves only as CORPUS/docs/...)",
+      "CORPUS/.devin/REVIEW.md:30,39",
+      "CORPUS/docs/devin/DEVIN_EXTENSION_AND_ENVIRONMENT_POLICY.md:16-28",
+      "external/LogLine-Foundation/conformance/README.md:115-117 (tools/verify-receipt.rs, compatibility/, .github/workflows/conformance.yml not mirrored)",
+      "00_STRUCTURE.md:136 (rule 8, 'dependencia normativa espelhada')",
+      "audit sweep: 56 missing backticked path references; 0 broken markdown relative links"
+    ],
+    "tags": [
+      "drift",
+      "vendoring",
+      "path-references",
+      "external-mirror"
+    ],
+    "notes": "Markdown links are clean: 0 of the repo's relative [](...) links are broken. Full list in logs/run.log and the evidence files it names."
+  }
+}

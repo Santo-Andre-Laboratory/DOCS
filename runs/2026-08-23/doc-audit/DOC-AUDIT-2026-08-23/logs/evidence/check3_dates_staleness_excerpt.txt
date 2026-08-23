@@ -1,0 +1,122 @@
+00_STRUCTURE.md:82: │   └── 2026-06-21_drop_legacy_lab_log.sql       ← drop da tabela legada lab_log
+01_UNIVERSAL_INBOX_V1.md:6: **Fleet:** LAB 8GB · LAB 512 · LAB 256, all currently in sync on build `39b08de`.
+01_UNIVERSAL_INBOX_V1.md:13: Capture every inbound request as raw text in an append-only ledger, let a small grammar-constrained model read the raw text and pick one verb from the CLI we already have, and let the CLI's tools do the work — so the agent's only job is to point, and the toolbox is what makes it deterministic.
+01_UNIVERSAL_INBOX_V1.md:23: The moment you write a parser per source, you have quietly conceded that the LLM can't read raw text — which kills the entire premise. The universality is not in the code. An LLM is *already* the universal adapter; they are all just text. Writing one in Rust is insulting it. So the design inverts the usual shape: capture raw, hand the model the toolbox, and get out of the way.
+01_UNIVERSAL_INBOX_V1.md:49: The fleet already has a working nervous system, established (with real digging) over the build sessions:
+01_UNIVERSAL_INBOX_V1.md:87: The keystone realization: this already exists. `lab emit inbox <source> "<raw body>"` lands a row in `lab_log` with `did=inbox status=raw`, auto-stamped who/when, JCS-hashed. The door is not something to build; it is one existing verb behind a tunnel.
+01_UNIVERSAL_INBOX_V1.md:91: `lab_log`: append-only, content-hashed, already the fleet's spine. Capture writes here. The goblin reads here. The goblin's decision and the tool's result are written back here. There is one source of truth and it only ever grows.
+01_UNIVERSAL_INBOX_V1.md:99: 512 already serves the model (`mistralrs-serve`). The prompt is just: *"here is raw text, here is the verb list, return one verb + args, or park."*
+01_UNIVERSAL_INBOX_V1.md:103: The toolbox is **the CLI we already have.** `lab` is not a tool layer built *for* the goblin; it *is* the goblin's entire world. Auditing the source showed the inbox is ~80% already built — built without being called an inbox:
+01_UNIVERSAL_INBOX_V1.md:105: | Inbox piece | What it already is in `lab` | New code? |
+01_UNIVERSAL_INBOX_V1.md:122: 3. **The inference call** — already served on 512; just a constrained-decode request.
+01_UNIVERSAL_INBOX_V1.md:159: - **`LAB_BIN`-as-cage, transitive for free.** `run_external` already injects `LAB_BIN` into every plugin's env (source line ~1608). Set `LAB_BIN=lab-goblin` instead of `lab` when the goblin runs anything; then even a plugin the goblin triggers — which calls `$LAB` internally — gets routed back through the cage. The boundary follows the goblin all the way down; it can't escape by going through a tool that happens to have more reach.
+02_UNIVERSAL_INBOX_V2.md:3: *A private-infrastructure ingress that turns any inbound text into a bounded, auditable action — using an LLM as the universal adapter, the CLI as the deterministic capability layer, and a grammar as the agent's cage. v2 folds in the cable-as-inference-bus topology, the policy membrane on 8GB, a three-layer cage built from features that already exist, and a Rust-native replacement for Docker.*
+02_UNIVERSAL_INBOX_V2.md:19: | **The door** | a bespoke ~10-line HTTP receiver | the **Routing Middleware already on 8GB** — door, censored-CLI surface, and policy in one membrane |
+02_UNIVERSAL_INBOX_V2.md:24: The throughline of all four corrections: **push the work down to things that already exist** — the cable, the middleware, the model's grammar engine, the agent's own sandbox, and above all the `lab` kernel.
+02_UNIVERSAL_INBOX_V2.md:30: Capture every inbound request as raw text in the append-only ledger, let a small grammar-constrained model on 512 read the raw text over the cable and pick one verb from the CLI we already have, and let `lab`'s tools do the work — so the agent's only job is to point, the toolbox is what makes it deterministic, and the one membrane on 8GB holds the keys.
+02_UNIVERSAL_INBOX_V2.md:46: 6. **New logic goes to the CLI first.** Before writing a receiver, a daemon, or a middleware handler, ask: *can this be a `lab` verb or a `commands/` plugin?* The kernel already owns identity, hashing, creds, and the ledger. The membrane and the goblin must stay thin shims that **call `lab`** — never reimplement it. This keeps every action testable, auditable, and hashed through the one path.
+02_UNIVERSAL_INBOX_V2.md:87: The Vercel/Next **Routing Middleware** already running on 8GB (`next-server v16`) runs *before* any request is processed and returns a `Response`. That makes it the one place where putting rules actually *enforces* them. It plays three roles, kept distinct:
+02_UNIVERSAL_INBOX_V2.md:103: ## 5. The machine, end to end — mostly verbs that already exist
+02_UNIVERSAL_INBOX_V2.md:107: | Inbox piece | What it already is in `lab` | Evidence | New code? |
+02_UNIVERSAL_INBOX_V2.md:137: The cage's "decode-time impossibility" is real and already implemented. mistral.rs's constraint type (`mistralrs-core/src/request.rs:24`):
+02_UNIVERSAL_INBOX_V2.md:162: - The agent runs as a **dedicated user that cannot read the two creds files** (`<lab-root>/.env`, `~/.radar/sync.env`, already `600`) and has no `SUPABASE_*` in env. Its `lab` is inert by `exit 2`.
+02_UNIVERSAL_INBOX_V2.md:163: - The membrane is the **only** process holding creds; it hands them to the censored exec per-call via env, exactly as `run_external` already passes `LAB_SUPABASE_URL/KEY` (`main.rs:1606`).
+02_UNIVERSAL_INBOX_V2.md:223: Deferred / unchanged: the ledger, hashing, identity, `read`/`emit`/`commands`/`new-command` — all already in `lab`.
+02_UNIVERSAL_INBOX_V2.md:304: *v2 principle, in one line: push every constraint down to something that already exists — the cable, the membrane, the model's grammar, the kernel's keys — and put every new capability in the CLI first.*
+03_UNIVERSAL_INBOX_V3.md:8: **Date:** 2026-06-21
+03_UNIVERSAL_INBOX_V3.md:65: Confirmed against the live project on 2026-06-21:
+03_UNIVERSAL_INBOX_V3.md:171: Everything else — hashing, identity, the ledger, the cage, the membrane — already exists.
+03_UNIVERSAL_INBOX_V3.md:177: - **The record governs, the message triggers.** The receiver never derives behavior from the incoming message — only from the entity's own `awaken-spec`. A maliciously- or badly-written sender can at most *ring a bell that is already wired*.
+03_UNIVERSAL_INBOX_V3.md:179: - **Inference wakes never execute** — they ask the membrane for a verb under a strict grammar, and that verb is itself re-validated against the cage. (This is exactly the goblin's proven path.)
+03_UNIVERSAL_INBOX_V3.md:181: - **Idempotency.** Every wake writes an `awakened` receipt citing the tap's `content_hash`; a tap already receipted is skipped. At-least-once delivery + derived handled-ness = exactly-once effect.
+03_UNIVERSAL_INBOX_V3.md:222: **Verified live (2026-06-21):**
+03_UNIVERSAL_INBOX_V3.md:245: **Sequencing choice (the one live decision):** the receiver can start as a **poll loop** (`lab mine` on a launchd timer — same outbound HTTPS the CLI already makes, breathing *today*, zero socket) and upgrade to the **realtime websocket** with no row-format change (the trigger's `realtime.send` is already firing). Lean: poll first, socket as the clean drop-in.
+04_DYNAMIC_PROJECTIONS.md:8: **Date:** 2026-06-21
+04_DYNAMIC_PROJECTIONS.md:105: > Delete every projection in the fleet. If the system cannot rebuild each one, byte-for-byte (stable) or candidate-for-candidate (dynamic, via its pinned transform), from L0 alone — then some projection had quietly become a **second source of truth**, and the invariant is already broken.
+04_DYNAMIC_PROJECTIONS.md:119: **3. It makes exact dedup free — and this is where JCS earns its place.** The `100,000 → 1,200` collapse is exact-duplicate removal, and it is only exact if *semantic* sameness equals *byte* sameness. A naive hash breaks the instant two sources emit the same fact as `{"a":1,"b":2}` vs `{"b":2,"a":1}` — same meaning, different bytes, two hashes, and the dedup leaks silently. **JCS-RFC8785 closes that gap by construction**: keys sorted, numbers in canonical I-JSON/ECMAScript form, insignificant whitespace gone, UTF-8 settled. Semantic identity *is* byte identity *is* hash identity. The model does the *interesting* compression (intent); JCS already did the *boring* compression (exact dedup), correctly, for free.
+04_DYNAMIC_PROJECTIONS.md:158: Deferred / unchanged: the ledger, JCS hashing, identity, the wake, the cage, the membrane — all already proved in v1–v3. Mongo is *only* the materialization target for `lab project`; it holds no authority and every Mongo document is rebuildable from L0 by `lab rebuild`.
+04_DYNAMIC_PROJECTIONS.md:179: 2. **Mongo as the only materialization target** vs. a pluggable view-store. Lean: Mongo for v1 (it is already the shaped shadow), kept strictly downstream of `lab rebuild`.
+05_ATTENTION_FIELD.md:8: **Date:** 2026-06-21
+05_ATTENTION_FIELD.md:88: The **attention field** is the small, active set of things the Lab is currently allowed to bring forward to a person, agent, workflow, or surface.
+05_ATTENTION_FIELD.md:123:   "when": "2026-06-21T18:00:00Z",
+05_ATTENTION_FIELD.md:494: is not already suppressed
+06_CLI_FOUNDERS_GUIDE.md:31: - `curl` (already on macOS)
+06_CLI_FOUNDERS_GUIDE.md:77: # Symlink to cargo bin (which is already on PATH via ~/.cargo/env)
+06_CLI_FOUNDERS_GUIDE.md:114: All of this is in `~/cli/src/main.rs` (1684 lines) and proven running on lab-256:
+06_CLI_FOUNDERS_GUIDE.md:149: Manhattan still owns local inspection and repair. `lab` owns custody. Receipts stay full-fidelity under `/usr/local/project-manhattan/var/receipts`; the ledger gets compact, hashed summaries so local truth can be proven later without turning Supabase into the primary sensor.
+06_CLI_FOUNDERS_GUIDE.md:195: `danvoulez` already exists on lab-256 and is already admin. FileVault is OFF. This is low-risk.
+06_CLI_FOUNDERS_GUIDE.md:220: cp -r /Users/ubl-ops/.radar ~/ # creds already there; overwrite scripts only
+06_CLI_FOUNDERS_GUIDE.md:248: - Feed into `control.minilab.work` (the control UI already exists on 8gb)
+06_CLI_FOUNDERS_GUIDE.md:265: | Notify | Rust `lab notify` + `~/.radar/.notify.env` | ✅ Tested, working |
+06_CLI_FOUNDERS_GUIDE.md:286: ## Ledger Migration — 2026-06-21
+06_CLI_FOUNDERS_GUIDE.md:290: **Decision:** The `lab` CLI now writes exclusively to `public.logline_acts` as `logline.receipt.v0`. Old-format acts (who/did/this/when/status/data) are bridged into canonical receipts using the same JCS + sha256 hash the CLI already used. The `lab_log` table is deprecated and will be dropped.
+06_CLI_FOUNDERS_GUIDE.md:302: *Source: `~/.claude/projects/-Users-ubl-ops-Downloads-lab-cli-packaging/97eef6e3-f039-4c2a-8f08-adf497020783.jsonl` + memory files. Session ran 2026-06-20, last user prompt at 15:51: "first make a founder's guide starting from how I install the cli on danvoulez account".*
+10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:44: | Workflow engines | Task transitions and execution paths | Truth boundary between proposed, executed, proven, and doubted | LogLine distinguishes admission, execution, worker report, receipt, and ghost. |
+10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:55: This document separates **implemented M1/M2 behavior** from **long-term doctrine**.
+10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:57: | Area | Implemented / present in current corpus | Long-term doctrine or open work |
+10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:86: Let \(\mathbb{T}\) be the set of timestamp strings accepted by the canon or policy. The `when` slot is a string in \(\Sigma^*\), with time validity checked by policy where implemented.
+10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:378: All conformant hashing implementations must use the canon-approved JCS path. Alternative Bash, SQL, Python, or ad hoc canonicalizers are non-conformant unless admitted as canon-equivalent and proven by vectors.
+10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:474: All doors that can produce admitted Acts must converge on one admission path or on formally equivalent paths proven by conformance.
+10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:575: \(\pi_{live}(T)\) is the materialized or served projection currently used by an interface, worker, query, dashboard, or view.
+10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:590: **Axiom A23 — Projection provenance.**  
+10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:616: Every official projection must expose its provenance: source Acts, referenced artifacts, projection code/version, and rebuild method.
+10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:1105: **LogLine adds.** A semantic admission boundary, nine-slot consequence form, Ghosts, Receipts, and projection provenance.
+10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:1209: 17. **LoRA or agent training is not assumed effective.** It is a research hypothesis to be tested by Protocol C.
+10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:1220: 3. **Selector language.** Selectors need a formal query model over Lab memory and declared projections with provenance and determinism.
+12_TERMINOLOGY_TRANSITION.md:3: This document maps terms across three eras of the Santo André Laboratory.
+13_DEVIN_WEB_LAB_INTEGRATION.md:7: **Current state:**
+13_DEVIN_WEB_LAB_INTEGRATION.md:43: - 19 notes currently exist, mostly ActGraph-era.
+13_DEVIN_WEB_LAB_INTEGRATION.md:82: ### What is already there
+13_DEVIN_WEB_LAB_INTEGRATION.md:202: **Status:** Not yet created. Devin automations are currently created through the Devin Web UI. The `/v3beta1/organizations/{org_id}/automations` API rejects service-user keys; it requires a human Personal Access Token (PAT), which is in closed beta.
+13_DEVIN_WEB_LAB_INTEGRATION.md:342: The local `lab` CLI already talks to Supabase. These MCP tools expose Lab state to Devin Web:
+13_DEVIN_WEB_LAB_INTEGRATION.md:460: - **2026-06-21** — Deleted 17 legacy playbooks via `devin_playbook_manage`.
+13_DEVIN_WEB_LAB_INTEGRATION.md:461: - **2026-06-21** — Deleted 19 legacy knowledge notes via `devin_knowledge_manage`.
+13_DEVIN_WEB_LAB_INTEGRATION.md:462: - **2026-06-21** — Created 16 Lab-era playbooks via `devin_playbook_manage`.
+13_DEVIN_WEB_LAB_INTEGRATION.md:463: - **2026-06-21** — Created 16 Lab-era knowledge notes (4 Tier 0 + 4 Tier 1 + 8 Tier 2) via `devin_knowledge_manage`.
+13_DEVIN_WEB_LAB_INTEGRATION.md:464: - **2026-06-21** — Created 5 Lab-era schedules via `devin_schedule_manage`.
+14_LAB_ACP_AGENT_PLAN.md:159:   "this": "morning-brief-2026-06-22",
+14_LAB_ACP_AGENT_PLAN.md:160:   "when": "2026-06-22T09:00:00Z",
+14_LAB_ACP_AGENT_PLAN.md:166:     "idempotency_key": "lab-256/morning-brief/2026-06-22",
+14_LAB_ACP_AGENT_PLAN.md:193:   "when": "2026-06-22T10:00:00Z",
+15_LAB_CLOCK.md:39:   "this": "daily-morning-brief-2026-06-22",
+15_LAB_CLOCK.md:40:   "when": "2026-06-22T09:00:00Z",
+15_LAB_CLOCK.md:50:     "idempotency_key": "lab-256/morning-brief/2026-06-22",
+15_LAB_CLOCK.md:61: - `route_to_devin` — an envelope already ready to execute;
+15_LAB_CLOCK.md:70:   2026-06-22T09:00:00Z-<content_hash>.json
+15_LAB_CLOCK.md:71:   2026-06-22T09:00:00Z-<content_hash>.json
+15_LAB_CLOCK.md:132:     if act.aux.idempotency_key already in queue or already executed:
+15_LAB_CLOCK.md:146: - **UTC synchronization:** the clock uses `SystemTime` and the Howard Hinnant civil-date math (already in `lab` CLI). It never sleeps more than one tick.
+15_LAB_CLOCK.md:264: Implemented in the `lab` CLI (`cli/src/main.rs`):
+15_LAB_CLOCK.md:278: - `lab executor` currently passes the playbook macro literally in the `devin -p` prompt. Macros like `!lab_read_first` only expand inside Devin Web; for headless Devin CLI or ACP, the executor should resolve the playbook content locally or use a direct prompt. This is acceptable for the MVP and will be fixed when the ACP agent is built.
+16_LAB_PRODUCTION_RUNBOOK.md:65: ### Phase 0: Today (current state)
+16_LAB_PRODUCTION_RUNBOOK.md:143: lab emit schedule_target "morning-brief-2026-06-30" \
+16_LAB_PRODUCTION_RUNBOOK.md:144:   '{"target_process":"activate.projection_build.v1","playbook_macro":"!lab_morning_brief","idempotency_key":"lab-256/morning-brief/2026-06-30","box":"lab-256","acu_limit":2.0,"status":"scheduled"}' \
+16_LAB_PRODUCTION_RUNBOOK.md:151: lab send schedule_target "morning-brief-2026-06-30" \
+16_LAB_PRODUCTION_RUNBOOK.md:159: lab schedule --at "2026-06-30T09:00:00Z" --process activate.projection_build.v1 --playbook "!lab_morning_brief" --this "morning-brief-2026-06-30"
+16_LAB_PRODUCTION_RUNBOOK.md:192:   "last_reset": "2026-06-21T00:00:00Z"
+17_LAB_FOUNDERS_GUIDE.md:213:   "last_reset": "2026-06-21T00:00:00Z"
+17_LAB_FOUNDERS_GUIDE.md:245:   2026-06-22T09:00:00Z-<content_hash>.json
+17_LAB_FOUNDERS_GUIDE.md:338:   clock.state.json         ← idempotency keys already queued/executed
+17_LAB_FOUNDERS_GUIDE.md:351: lab schedule --at 2026-06-22T08:00:00Z \
+17_LAB_FOUNDERS_GUIDE.md:357:   --idempotency-key "standup-2026-06-22"
+17_LAB_FOUNDERS_GUIDE.md:367:   "when": "2026-06-22T08:00:00Z",
+17_LAB_FOUNDERS_GUIDE.md:374:     "idempotency_key": "standup-2026-06-22"
+17_LAB_FOUNDERS_GUIDE.md:383: At `2026-06-22T08:00:00Z` (or shortly after), `lab clock daemon` ticks:
+17_LAB_FOUNDERS_GUIDE.md:388: 3. Checks `clock.state.json` for idempotency — already seen? Skip.
+17_LAB_FOUNDERS_GUIDE.md:390: 5. Writes `~/.lab/queue/2026-06-22T08:00:00Z-<hash>.json`.
+17_LAB_FOUNDERS_GUIDE.md:413:   "when": "2026-06-22T08:15:00Z",
+17_LAB_FOUNDERS_GUIDE.md:435: lab schedule --at 2026-06-23T09:00:00Z schedule_target "exp-001" \
+17_LAB_FOUNDERS_GUIDE.md:574: lab schedule --at 2026-06-22T08:00:00Z \
+17_LAB_FOUNDERS_GUIDE.md:580:   --idempotency-key "standup-2026-06-22"
+17_LAB_FOUNDERS_GUIDE.md:587: lab schedule --at 2026-06-23T08:00:00Z route_to_devin "weekly planning" --acu-limit 3 --idempotency-key "weekly-plan-2026-06-23"
+17_LAB_FOUNDERS_GUIDE.md:590: lab schedule --at 2026-06-24T09:00:00Z route_to_devin "deep work block" --acu-limit 5 --idempotency-key "deep-work-2026-06-24"
+17_LAB_FOUNDERS_GUIDE.md:593: lab schedule --at 2026-06-28T18:00:00Z route_to_devin "weekly synthesis" --acu-limit 4 --idempotency-key "weekly-synth-2026-06-28"
+17_LAB_FOUNDERS_GUIDE.md:610: If the box was offline, missed beats are caught up on the next tick (or via `lab clock backfill`).
+17_LAB_FOUNDERS_GUIDE.md:642: | `missed_beat` | Box offline when act was due | `{"reason":"box offline","original_when":"2026-06-22T08:00:00Z"}` |
+17_LAB_FOUNDERS_GUIDE.md:668: The clock tracks already-seen acts in `~/.lab/clock.state.json` by `idempotency_key` (falls back to `content_hash`). An act is queued only once per key. If you reschedule the same act with the same key, the second one is ignored.
+17_LAB_FOUNDERS_GUIDE.md:800: 5. **Idempotent?** — Has this `content_hash` or `idempotency_key` already run?
+09_processes/lab/CONTENT_ADDRESSABLE_COMPOSITION.md:139:   requested_at: 2026-06-21T10:00:00Z
+09_processes/lab/CONTENT_ADDRESSABLE_COMPOSITION.md:173:   scheduled_for: 2026-06-22T09:00:00Z
+09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:6: **Generated at:** 2026-06-21T17:00:00Z  
+
+[TRIMMED: full hit count 178; excerpt contains 120 lines]

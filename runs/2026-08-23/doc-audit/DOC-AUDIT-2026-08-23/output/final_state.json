@@ -1,0 +1,13 @@
+{
+  "run_id": "DOC-AUDIT-2026-08-23",
+  "state": "stopped_at_registration_boundary",
+  "docs_modified": 0,
+  "candidates_pending": 10,
+  "candidates_registered": 0,
+  "blockers": [
+    "Supabase project ipfbjwhnhgbxoynqmfxz status INACTIVE; every query fails with a connection timeout",
+    "lab CLI not installed on the audit machine; 00_STRUCTURE.md rule 10 makes it the only ledger I/O path",
+    "Devin Web playbook/automation inventory unreadable (HTTP 403, missing org.devins.use)"
+  ],
+  "next_action": "Restore the ledger project and install lab, register the 10 candidates in public.logline_acts, then open one doc-fix PR per finding starting with D-01, D-02, D-03."
+}

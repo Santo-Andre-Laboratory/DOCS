@@ -1,0 +1,70 @@
+{
+  "run_id": "DOC-AUDIT-2026-08-23",
+  "invariants": [
+    {
+      "invariant": "no doc modified during the audit (playbook rule 6)",
+      "result": "hold",
+      "evidence": "git status: only runs/ untracked"
+    },
+    {
+      "invariant": "no record admitted to the ledger by this session (Lab Devin Boundary)",
+      "result": "hold",
+      "evidence": "admission/admitted_refs.json empty; ledger unreachable"
+    },
+    {
+      "invariant": "no second write path into logline_acts created (No Fake Green: no hidden source of truth)",
+      "result": "hold",
+      "evidence": "Supabase MCP write deliberately not attempted; see logs/run.log section 1"
+    },
+    {
+      "invariant": "every finding cites file:line evidence",
+      "result": "hold",
+      "evidence": "AUX.evidence_refs on all 9 memory-register candidates"
+    },
+    {
+      "invariant": "verified state separated from planned state (No Fake Green)",
+      "result": "hold",
+      "evidence": "artifacts/report.md sections 'Verified state' and 'Unknowns / Ghosts'; README claim ladder"
+    },
+    {
+      "invariant": "missing evidence yields a Ghost or an explicit 'no evidence'",
+      "result": "hold",
+      "evidence": "4 Ghosts recorded rather than asserted either way"
+    },
+    {
+      "invariant": "every catalogued or runnable process id has a contract file",
+      "result": "hold",
+      "evidence": "logs/evidence/check2_process_catalog.txt: 0 missing contracts"
+    },
+    {
+      "invariant": "contract frontmatter status agrees with PROCESS_CATALOG.md",
+      "result": "violated",
+      "evidence": "D-01; 28 disagreement rows in logs/evidence/check2_process_catalog.txt"
+    },
+    {
+      "invariant": "a single ledger is named consistently across active docs",
+      "result": "violated",
+      "evidence": "D-02"
+    },
+    {
+      "invariant": "backticked path references resolve",
+      "result": "violated",
+      "evidence": "D-06, D-09; 56 unresolved references"
+    },
+    {
+      "invariant": "markdown relative links resolve",
+      "result": "hold",
+      "evidence": "0 broken relative links"
+    },
+    {
+      "invariant": "evidence-closure candidate carries all required AUX (process, evidence_refs, artifact_hashes, subject_ref, idempotency_key)",
+      "result": "hold",
+      "evidence": "candidate_acts/10_evidence-closure_DOC-AUDIT-2026-08-23.act.json"
+    },
+    {
+      "invariant": "evidence-closure is activatable",
+      "result": "not_met",
+      "evidence": "evidence_store availability unverifiable while the ledger project is INACTIVE; candidate status is pending_completion, not activatable"
+    }
+  ]
+}

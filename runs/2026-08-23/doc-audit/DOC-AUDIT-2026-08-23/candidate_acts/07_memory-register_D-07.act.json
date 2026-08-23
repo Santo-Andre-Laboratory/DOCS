@@ -1,0 +1,37 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-36ee189780694a188401c86351ce01eb",
+  "did": "registered_doc_audit_finding",
+  "this": "Doc-audit finding D-07: 00_STRUCTURE.md, the repo's own map, states a file count and a no-junk claim that the tree contradicts, mislabels its first layer's range, and omits the two newest root docs plus a tracked scratch file.",
+  "when": {
+    "registered_at": "2026-08-23T23:10:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "source": "doc_drift_audit",
+    "finding_id": "D-07",
+    "severity": "low",
+    "drift_class": "stale_doc",
+    "audited_repo": "Santo-Andre-Laboratory/DOCS",
+    "audited_commit": "958b9ec",
+    "run_id": "DOC-AUDIT-2026-08-23",
+    "evidence_refs": [
+      "00_STRUCTURE.md:3 ('309 arquivos uteis. Sem .DS_Store. Sem lixo.') vs git ls-files -> 313 tracked files",
+      "test_hello.txt (tracked; contents 'hello') contradicts 'sem lixo'",
+      "00_STRUCTURE.md:10 ('Belief Layer (00-08, 11)') labels a block that lists 12-16",
+      "00_STRUCTURE.md tree omits 17_LAB_FOUNDERS_GUIDE.md, HANDOFF.md, test_hello.txt, CORPUS/CODEX_HANDOFF_PROMPT.md, CORPUS/CODEX_INSTALL_PROFESSIONAL_LAB_V3.md",
+      "HANDOFF.md:46 claims 00_STRUCTURE.md was 'updated file counts and new docs'"
+    ],
+    "tags": [
+      "drift",
+      "structure-map",
+      "stale-count"
+    ],
+    "notes": "HANDOFF.md:46 claims as done exactly the update that is missing."
+  }
+}

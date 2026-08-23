@@ -1,0 +1,24 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-36ee189780694a188401c86351ce01eb",
+  "did": "assigned_agent",
+  "this": "doc drift audit of Santo-Andre-Laboratory/DOCS@958b9ec for run DOC-AUDIT-2026-08-23",
+  "when": {
+    "registered_at": "2026-08-23T23:00:00Z"
+  },
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "AUX": {
+    "process": "activate.memory_register.v1",
+    "run_id": "DOC-AUDIT-2026-08-23",
+    "agent": "Devin (cloud staff chassis)",
+    "session": "https://app.devin.ai/sessions/36ee189780694a188401c86351ce01eb",
+    "authority": "none. Per Lab Devin Boundary, all output of this session is material/candidate/evidence, not truth; this session may not admit Acts.",
+    "scope": "read-only audit of tracked docs outside _archive/; write only under runs/",
+    "kill_switch": "session stop; run folder is inert without ledger admission",
+    "budget": "single session"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-36ee189780694a188401c86351ce01eb",
+  "did": "attach_evidence",
+  "this": "runs/2026-08-23/doc-audit/DOC-AUDIT-2026-08-23",
+  "when": {
+    "observed_at": "2026-08-23T23:10:00Z",
+    "completed_at": "2026-08-23T23:20:00Z"
+  },
+  "confirmed_by": "hashes",
+  "if_ok": "mark_evidence_attached",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "pending_completion",
+  "AUX": {
+    "process": "activate.evidence_closure.v1",
+    "subject_ref": "doc_drift_audit:Santo-Andre-Laboratory/DOCS@958b9ec",
+    "idempotency_key": "doc-audit:Santo-Andre-Laboratory/DOCS:958b9ec:2026-08-23",
+    "evidence_refs": [
+      "runs/2026-08-23/doc-audit/DOC-AUDIT-2026-08-23/artifacts/report.md",
+      "runs/2026-08-23/doc-audit/DOC-AUDIT-2026-08-23/logs/run.log",
+      "runs/2026-08-23/doc-audit/DOC-AUDIT-2026-08-23/admission/pending_refs.json",
+      "candidate_acts/01_memory-register_D-01.act.json",
+      "candidate_acts/02_memory-register_D-02.act.json",
+      "candidate_acts/03_memory-register_D-03.act.json",
+      "candidate_acts/04_memory-register_D-04.act.json",
+      "candidate_acts/05_memory-register_D-05.act.json",
+      "candidate_acts/06_memory-register_D-06.act.json",
+      "candidate_acts/07_memory-register_D-07.act.json",
+      "candidate_acts/08_memory-register_D-08.act.json",
+      "candidate_acts/09_memory-register_D-09.act.json"
+    ],
+    "artifact_hashes": {},
+    "result_status": "9_drift_findings_registered_as_candidates",
+    "findings": [
+      {
+        "finding_id": "D-01",
+        "severity": "high",
+        "candidate_content_hash": "a6f609b7ebd7bf96b78c4c17f0aa88b92e08cee1dc6ba0ff169c26b1835efffa"
+      },
+      {
+        "finding_id": "D-02",
+        "severity": "high",
+        "candidate_content_hash": "761325a61d35323a67b89ebbba911700c24fac2e6499a17f5219fcec64467ac9"
+      },
+      {
+        "finding_id": "D-03",
+        "severity": "medium",
+        "candidate_content_hash": "9c461d0f85b2df00f83072e57facb79bf78f087c51d3201cfb5ba721e12ef5c6"
+      },
+      {
+        "finding_id": "D-04",
+        "severity": "medium",
+        "candidate_content_hash": "a893b5bd21adf4899859f609b608a825ac1da90c3498e8041ddf3448e51fe080"
+      },
+      {
+        "finding_id": "D-05",
+        "severity": "medium",
+        "candidate_content_hash": "47fba019b234e0a4a9a9f923b06e40d41d457d840e3661e2af0188ad1e32b5f4"
+      },
+      {
+        "finding_id": "D-06",
+        "severity": "medium",
+        "candidate_content_hash": "0452c0726e7a4266fb02f89f480f41d1a28e8c10a6387ab2e9b2cc0ec6e36cc7"
+      },
+      {
+        "finding_id": "D-07",
+        "severity": "low",
+        "candidate_content_hash": "fdd6511b006ad145cadd29e644fa9085c269ca7f1a7c8f011da084f4bcdca4d7"
+      },
+      {
+        "finding_id": "D-08",
+        "severity": "low",
+        "candidate_content_hash": "4d22b1d937b62a21769d821eb8e1c397f680afe5bbe6b6b1e6908abf832480b9"
+      },
+      {
+        "finding_id": "D-09",
+        "severity": "low",
+        "candidate_content_hash": "78559066b0d95df03c0107c3760639d6bd5c6467c9609ce7d47c40bbdcc0e3c9"
+      }
+    ],
+    "process_id": "activate.evidence_closure.v1",
+    "input_record_hash": "none",
+    "started_at": "2026-08-23T23:00:00Z",
+    "logs_or_trace": "runs/2026-08-23/doc-audit/DOC-AUDIT-2026-08-23/logs/run.log",
+    "pending_completion_reason": "evidence_store availability could not be verified: Supabase project ipfbjwhnhgbxoynqmfxz reports status INACTIVE and every query failed with a connection timeout, and the lab CLI (the only sanctioned ledger I/O path) is not installed on the audit machine. Not registered in public.logline_acts. Registering via the Supabase MCP server would create a second write path and was deliberately not done.",
+    "notes": "Candidate evidence, not admitted truth. No doc was modified by this audit; findings are registered before any fix, per the audit playbook."
+  }
+}
