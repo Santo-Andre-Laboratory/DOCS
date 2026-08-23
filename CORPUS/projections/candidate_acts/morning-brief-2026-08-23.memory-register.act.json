@@ -1,0 +1,125 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-3707de2ede244979bc11ed5d4e73b893",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-08-23",
+  "when": "2026-08-23T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-3707de2ede244979bc11ed5d4e73b893",
+  "playbook": "lab_morning_brief",
+  "skills_invoked": [
+    "lab-read-first",
+    "lab-critic"
+  ],
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-08-23.md",
+  "observation_window": "2026-08-22T13:00:00Z/2026-08-23T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "verified first-hand this cycle: getent hosts ipfbjwhnhgbxoynqmfxz.supabase.co returns no result (exit 2) and GET https://ipfbjwhnhgbxoynqmfxz.supabase.co/rest/v1/logline_acts?select=id returns HTTP 000; no ledger MCP server, no lab binary and no ledger credential in this session",
+  "evidence_surfaces": [
+    "git (fresh clones of all four repos; log --all --since/--until over every remote branch; log --diff-filter=A --name-only for the full brief and run-folder inventory; show; rev-parse; branch -r; tag)",
+    "github_api via gh (pr list --state all; api pulls/N/reviews for N in 1..63; api commits/{958b9ec,9633f46}/check-runs; repo list; api repos/Santo-Andre-Laboratory/CORPUS 404; api repos/Santo-Andre-Laboratory/lab-bootstrap 404)",
+    "devin_automation_manage list + get; devin_playbook_manage list (16 playbooks); devin_session_search 403 org.sessions.view",
+    "node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs over the 08-19 candidate Acts extracted into /tmp, and --fill over this brief's own two records",
+    "getent hosts + curl against the ledger REST endpoint",
+    "the shared automation scratchpad directory lab_morning_briefs/ (26 files), compared date-by-date against the 30 brief artifacts in git"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "corpus_repo_status": "standalone Santo-Andre-Laboratory/CORPUS still returns HTTP 404; gh repo list returns exactly DOCS (public), PROJECTIONS, AUTOMATION, ATLAS (private); the corpus is the CORPUS/ directory inside DOCS",
+  "in_window_commits": [],
+  "in_window_prs": [],
+  "in_window_candidate_acts": 0,
+  "in_window_run_folders": 0,
+  "last_org_artifact": "9633f46 2026-08-19T13:10:54Z (DOCS), the 08-19 morning brief; approximately 96h before this window closed; its 2 candidate Acts re-verified 2/2 receipt OK here",
+  "pr_totals": "63 open / 0 merged / 0 closed all-time in DOCS; gh api pulls/N/reviews queried for every N in 1..63 and the summed review count is 0",
+  "main_head": "958b9ec unchanged since 2026-06-21 (63 days); still a single-commit branch; 64 remote branches excluding HEAD; 0 tags; visibility public",
+  "other_repos_unchanged": "PROJECTIONS e12f6cb (2026-06-22), AUTOMATION 9b16775 (2026-06-21), ATLAS d3e1e57 (2026-06-16)",
+  "card_1_empty_window_is_periodic": {
+    "self_refuted_draft_claim": "that this was the first brief in the series whose 24h window contained no commit, PR, candidate Act or run folder",
+    "verdict": "false",
+    "discriminating_measurement": "in-window commit counts recomputed across all branches of all four repos for every one of the 30 brief dates: 0 for 07-05, 07-19, 07-26, 08-02, 08-09, 08-16 and 1 to 10 for the other 24",
+    "pattern": "every Sunday brief in the series has an empty window and every empty window is a Sunday brief; 2026-08-23 is the seventh Sunday and the seventh empty window",
+    "conclusion": "today's emptiness is the loop's expected periodic state, not a new failure; reporting it as new would have been fake alarm",
+    "weekday_coverage": "Mon 8, Tue 8, Sun 6, Wed 5, Thu 3, Fri 0, Sat 0 across 30 artifacts 2026-06-22 to 2026-08-19",
+    "one_genuine_deviation": "Thursday 2026-08-20 produced no artifact after Thursdays were covered three weeks running (07-23, 07-30, 08-06); one data point, not a trend",
+    "not_discriminated": "whether the 08-20/08-21/08-22 daily slots did not fire or fired and produced nothing: only the last invocation is exposed (now this session, 2026-08-23T13:01:07Z succeeded) and org.sessions.view is 403"
+  },
+  "card_2_enforcement_surface_still_empty": {
+    "claim": "nothing in this org can fail, and the event ring still addresses a repository that does not exist",
+    "measurements": {
+      "pr_reviews_total_across_63_prs": 0,
+      "prs_merged": 0,
+      "prs_closed": 0,
+      "prs_open": 63,
+      "check_runs_on_main": 0,
+      "check_runs_on_9633f46": 0,
+      "workflow_directories_in_org": 0,
+      "git_tags_in_org": 0,
+      "main_age_days": 63,
+      "unmerged_remote_branches": 64,
+      "days_since_last_verification_fire": 68
+    },
+    "configuration_defects_sustaining_it": [
+      "auto-c702967b, auto-81f4d931 and auto-cb850409 each filter repository.full_name eq Santo-Andre-Laboratory/CORPUS, which returns HTTP 404; auto-c702967b's last invocation remains 2026-06-16T04:10:08Z (68 days, 63 PRs, zero verification fires); the other two report no invocation ever and would have no event to receive after a rebind given 0 tags and 0 check-runs",
+      "macro namespace split unchanged: 13 files carry 33 hyphenated !lab-... occurrences (including !lab-morning-brief and !lab-doc-audit in the two files under CORPUS/devin/schedules/) against 59 underscore !lab_... occurrences, while the live org exposes 16 playbooks all underscore-formed; this session was invoked as !lab_morning_brief"
+    ],
+    "counting_note": "33 counts every hyphenated occurrence including the eight '# !lab-...' playbook headings; the 08-19 brief's figure of 11 counted a narrower set, so no change is claimed from the difference",
+    "why_not_fixable_from_a_loop": "automation triggers, macros and CI installation are control-plane state; no automation, trigger, permission, schedule, playbook or MCP configuration was changed by this session"
+  },
+  "card_3_ghost_two_memory_surfaces": {
+    "claim": "the brief series has two non-authoritative memory surfaces and they disagree, so 'the last brief' is not a well-defined object",
+    "git_surface": "30 artifacts under CORPUS/projections/morning-brief-*.md across all branches",
+    "scratchpad_surface": "26 files under the shared automation scratchpad lab_morning_briefs/",
+    "git_only_dates": [
+      "2026-06-22",
+      "2026-06-23",
+      "2026-07-05",
+      "2026-07-06",
+      "2026-07-07",
+      "2026-08-19"
+    ],
+    "scratchpad_only_dates": [
+      "2026-07-12",
+      "2026-07-15"
+    ],
+    "symmetric_difference": "8 of 32 distinct dates",
+    "operational_consequence": "the newest scratchpad file is 2026-08-18, so a cycle trusting the scratchpad alone carries the 08-18 state and silently skips 08-19; this session avoided that only by reading git as well",
+    "doctrine_mapping": "this is the failure mode the doctrine names hidden source of truth and drift; neither surface is authoritative, the ledger is",
+    "ghost_not_coerced": "which surface is intended as the series' continuity record, and whether the 8 divergent dates represent lost work or duplicate work, remains open; the evidence that would settle it is per-session transcripts and org.sessions.view is 403",
+    "carried_run_folder_ghost": "no discriminating evidence this window because no run folder was produced; CORPUS/audit/runs/<date>_doc_drift_audit/ has 6 instances (07-19, 07-20, 07-27, 08-03, 08-10, 08-17) against 5 for runs/YYYY-MM-DD/<program>/<task-id>/ (06-22, 06-23, 06-24, 07-26, 08-16), which is the shape the written Run Folder Standard names; the weekly audit's next slot is 2026-08-24"
+  },
+  "carried_state": {
+    "credential_on_public_main": "DOCS/.devin/config.local.json still tracked on main, blob fafe705fa80330bd8e43829d6aac1464a40e8723, byte-identical for a thirteenth consecutive brief; .gitignore on main contains only two .DS_Store entries; repo visibility public; 63 days; no value printed, copied, rotated or deleted by this session",
+    "lab_pulse_invisible": "auto-8b82c1aa reports succeeded at 2026-08-23T12:00:06Z; its prompt clones lab-bootstrap, which returns HTTP 404 in this org, and calls !war_room; no observable artifact in any repo",
+    "ledger_cold": "approximately 27 consecutive cycles unreachable; no restore, no read-scoped credential, no written decision that the coldness is intentional",
+    "unattributed_producers": "none new because nothing was produced; cdf5f38 (2026-08-16T23:09Z) and 28febee (2026-08-17T09:06Z) remain unexplained"
+  },
+  "decisions_for_dan": [
+    "rebind auto-c702967b, auto-81f4d931 and auto-cb850409 from Santo-Andre-Laboratory/CORPUS (404) to Santo-Andre-Laboratory/DOCS (or create the CORPUS repo), and correct the 33 hyphenated !lab-... macro references starting with the two files under CORPUS/devin/schedules/ that name macros which cannot resolve",
+    "rotate the mcp.devin.ai bearer token and untrack DOCS/.devin/config.local.json via .gitignore plus git rm --cached; history rewrite separate and optional",
+    "decide whether this loop keeps its current cadence, and give it one continuity surface and one check: install verify-receipt.mjs over **/*.act.json as the org's first CI check, name git or the scratchpad (not both) as the brief series' continuity record, drain or close the 63-PR backlog, and either restore ipfbjwhnhgbxoynqmfxz with read-scoped access or write down that the ledger is intentionally cold; moving the schedule to BYDAY=MO,TU,WE or pausing it are legitimate answers, silent degradation is not"
+  ],
+  "decisions_are_carried_not_new": true,
+  "external_consequences_created": "none",
+  "admission_claimed": false,
+  "AUX_notes": "Morning brief projection candidate for 2026-08-23. Projection, not authority: if it diverges from public.logline_acts, the projection is wrong. The ledger was not queried because it is unreachable; in-window Act movement is unknown, not zero. Card 1 records a claim this brief made and then refuted with its own measurement.",
+  "hashes": {
+    "tuple_hash": "e40219487d472085e5466589bf05c06574b4b05c336c0bc63b30edc7d2808483",
+    "content_hash": "fd89a516c4cef5b0095101feae022e8d67d6702671ac42989083ec82545c69d0",
+    "algorithm": "sha256"
+  },
+  "id": "fd89a516c4cef5b0095101feae022e8d67d6702671ac42989083ec82545c69d0"
+}
