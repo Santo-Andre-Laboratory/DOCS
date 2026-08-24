@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "14_LAB_ACP_AGENT_PLAN.md:264 promises 15_LAB_SCHEDULER_OPERATIONS.md, but slot 15 is taken by 15_LAB_CLOCK.md",
+  "when": "2026-08-24T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-24T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "low",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-24_doc_drift_audit",
+    "finding_slug": "f19-acp-plan-promises-taken-doc-number",
+    "drift_type": "stale path / document-number collision",
+    "severity": "low",
+    "expected": "A planned document's filename should not collide with an existing document, so the plan stays executable.",
+    "found": "14_LAB_ACP_AGENT_PLAN.md:264 lists `15_LAB_SCHEDULER_OPERATIONS.md` (runbook) as a file to create; `15_LAB_CLOCK.md` already occupies number 15 and `15_LAB_SCHEDULER_OPERATIONS.md` does not exist.",
+    "evidence_refs": [
+      "14_LAB_ACP_AGENT_PLAN.md:264"
+    ],
+    "counter_evidence_refs": [
+      "15_LAB_CLOCK.md (tracked at 958b9ec)",
+      "00_STRUCTURE.md:10-25"
+    ],
+    "confirmed": true,
+    "note": "Noted but deliberately NOT registered by the 2026-08-10 run (treated as correctly-labelled planned state); registered now because the collision, not the plan, is the defect. Cosmetic severity: the planned runbook is still legitimately unwritten. Independently matches D7 of the 2026-08-16 lineage.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "6468c6525324040fe84528808b3de406160ec16b4beb0dd7337907b545706dd1",
+    "content_hash": "10a6a1f2ac14b840ff24aa4d57f7dbedbdbc5cbeffce5bc7bd84a1c3ed643b12"
+  },
+  "id": "10a6a1f2ac14b840ff24aa4d57f7dbedbdbc5cbeffce5bc7bd84a1c3ed643b12"
+}

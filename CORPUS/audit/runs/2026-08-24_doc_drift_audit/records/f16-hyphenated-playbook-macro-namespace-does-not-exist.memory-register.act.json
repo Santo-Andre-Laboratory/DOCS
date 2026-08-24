@@ -1,0 +1,55 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "The whole CORPUS Devin layer documents a `!lab-…` playbook macro namespace that does not exist in the live Devin Web org",
+  "when": "2026-08-24T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-24T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "high",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-24_doc_drift_audit",
+    "finding_slug": "f16-hyphenated-playbook-macro-namespace-does-not-exist",
+    "drift_type": "stale wiring / unrunnable command / superseded namespace",
+    "severity": "high",
+    "expected": "Documented playbook macros should be the macros an operator can actually invoke. 13_DEVIN_WEB_LAB_INTEGRATION.md uses underscore macros (`!lab_read_first`, `!lab_morning_brief`, `!lab_doc_drift_audit`, …), which is what the live org exposes.",
+    "found": "CORPUS documents a parallel hyphenated namespace: 8 playbook files under CORPUS/devin/playbooks/ titled `# !lab-doc-audit`, `# !lab-morning-brief`, `# !lab-weekly-research-synthesis`, …, listed as the org's playbooks in CORPUS/docs/devin/DEVIN_WEB_ORG_SETUP.md:46-52, CORPUS/docs/devin/DEVIN_SKILLS_PLAYBOOKS_SCHEDULES.md:28-35 and CORPUS/.devin/instructions.md:55-59, and used as the `playbook` field of both schedule JSONs. Enumerating the live org (16 playbooks) returns only underscore macros; NO `!lab-…` macro exists. Any schedule or automation created from these documents references a macro that cannot resolve.",
+    "evidence_refs": [
+      "CORPUS/devin/playbooks/lab-doc-audit.devin.md:1",
+      "CORPUS/devin/playbooks/lab-morning-brief.devin.md:1",
+      "CORPUS/devin/playbooks/lab-weekly-research-synthesis.devin.md:1",
+      "CORPUS/docs/devin/DEVIN_WEB_ORG_SETUP.md:46-52",
+      "CORPUS/docs/devin/DEVIN_SKILLS_PLAYBOOKS_SCHEDULES.md:28-35",
+      "CORPUS/.devin/instructions.md:55-59",
+      "CORPUS/devin/schedules/weekly_doc_drift_audit.schedule.json:6",
+      "CORPUS/devin/schedules/daily_morning_brief.schedule.json:6"
+    ],
+    "counter_evidence_refs": [
+      "live Devin Web org playbook registry, 2026-08-24: 16 playbooks, macros !lab_read_first !lab_morning_brief !lab_weekly_synthesis !lab_doc_drift_audit !lab_custody_audit !lab_war_room !lab_run_experiment !lab_verify_run !lab_critic !lab_fix_red_gate !lab_release_evidence !lab_new_agent !lab_new_grammar !lab_ui_lineage !lab_incident_postmortem !lab_verify_and_criticize (no hyphenated macro present)",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:291-295"
+    ],
+    "confirmed": true,
+    "note": "New this week; generalises F14 (which only observed that the two schedule JSONs disagree with doc 13). The stronger fact is that the JSONs' macro does not exist at all, and the disagreement is not local to the schedules: an entire CORPUS-era namespace is documented as current. Scope of this finding is the macro namespace only; the playbook *bodies* under CORPUS/devin/playbooks/ were not compared with the live playbook texts. Register-only; which namespace is canonical is an owner decision.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "06557d0c41dbc938ae3754785da4ab022d47b5c71bce459c3f0162635bc75955",
+    "content_hash": "f884c9670381578b9a7ee27fa122a784b1f7c23fcd472d2e92752f03ad3a54d9"
+  },
+  "id": "f884c9670381578b9a7ee27fa122a784b1f7c23fcd472d2e92752f03ad3a54d9"
+}
