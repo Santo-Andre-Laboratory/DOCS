@@ -1,0 +1,51 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "13_DEVIN_WEB_LAB_INTEGRATION.md states a legacy Devin Web inventory in the present tense that its own rebuild log and the live org contradict",
+  "when": "2026-08-24T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-24T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "medium",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-24_doc_drift_audit",
+    "finding_slug": "f17-doc13-legacy-inventory-contradicts-own-rebuild-log",
+    "drift_type": "stale inventory / internal contradiction",
+    "severity": "medium",
+    "expected": "A document that records its own rebuild ('Deleted 17 legacy playbooks', 'Deleted 19 legacy knowledge notes', both dated 2026-06-21 and ticked Done) should not also describe those artifacts as currently present.",
+    "found": "Section 2.1 says 'Devin Web has 17 legacy playbooks that will be deleted and rebuilt' (:8) and section 2.4 says '19 notes currently exist, mostly ActGraph-era' (:43), while :460-465 logs both deletions plus the creation of 16 Lab-era playbooks and 16 Lab-era notes, and :471-475 marks them Done. The live org has exactly 16 playbooks and 16 knowledge notes, all Lab-era.",
+    "evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:8",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:43",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:301"
+    ],
+    "counter_evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:460-465",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:471-475",
+      "live Devin Web org, 2026-08-24: 16 playbooks (all Lab-era) and 16 knowledge notes (Lab Structure, Lab Terminology Transition, Lab Vision, Lab Doctrine, Lab Process Catalog, Lab Content vs Envelope, Lab Activation States, Lab Field Completion Rules, Lab Formal Foundations, Lab Run Folder Standard, Lab Devin Boundary, Lab No Fake Green, Lab Research Method, Lab Verification & Critique, Lab Security & Trust, Lab External References)"
+    ],
+    "confirmed": true,
+    "note": "New in this lineage. The parallel 2026-08-16 daily lineage registered this as Ghost D8 ('no evidence reference'); the live enumeration closes that doubt, so it is registered here as CONFIRMED drift. Note the direction: the rebuild claims are TRUE (16/16 exist as documented) — the drift is the stale pre-rebuild inventory left in place. Register-only.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "f790f3018b63860f2266d7513c82b356b953cb74e3109922b18773bfaa1db0e2",
+    "content_hash": "57b8388146dfc489500a3a55c4ed6d5d3a6c79c936dee6942da8d3c3284e2560"
+  },
+  "id": "57b8388146dfc489500a3a55c4ed6d5d3a6c79c936dee6942da8d3c3284e2560"
+}

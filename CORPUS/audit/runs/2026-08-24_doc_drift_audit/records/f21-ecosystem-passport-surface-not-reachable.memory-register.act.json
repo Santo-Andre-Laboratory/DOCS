@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "CORPUS/ECOSYSTEM.md:75 says record-an-act and a live feed are live on passport.minilab.work; that host returns 404",
+  "when": "2026-08-24T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "create_ghost_record",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-24T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "medium",
+    "ghost"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-24_doc_drift_audit",
+    "finding_slug": "f21-ecosystem-passport-surface-not-reachable",
+    "drift_type": "claim without evidence / ghost",
+    "severity": "medium",
+    "expected": "A `[partial]` tag that names a live surface should point at something reachable, or say which path is live.",
+    "found": "`GET https://passport.minilab.work/` -> HTTP 404 (unauthenticated, 2026-08-24; same result 2026-08-17). The neighbouring control surface named in 06_CLI_FOUNDERS_GUIDE.md:248,267 does answer: `GET https://control.minilab.work/` -> HTTP 200.",
+    "evidence_refs": [
+      "CORPUS/ECOSYSTEM.md:75"
+    ],
+    "counter_evidence_refs": [
+      "06_CLI_FOUNDERS_GUIDE.md:248",
+      "06_CLI_FOUNDERS_GUIDE.md:267"
+    ],
+    "confirmed": false,
+    "note": "Ghost, not confirmed drift: a 404 on `/` does not disprove a live feature on some other path or behind auth, and this audit has no credential for that host. What is registered is the observation plus the contrast with control.minilab.work answering 200 from the same network. Closing needs the exact URL or a receipt from the surface's owner. New this week.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "4da5c1ad667154a3de96621176790fa77e534993c67fe5749d10af8ce2835673",
+    "content_hash": "1a8dee39ef896d2d2e691df028eeda2e4097ba59ffd223cdf9f913637a738b39"
+  },
+  "id": "1a8dee39ef896d2d2e691df028eeda2e4097ba59ffd223cdf9f913637a738b39"
+}

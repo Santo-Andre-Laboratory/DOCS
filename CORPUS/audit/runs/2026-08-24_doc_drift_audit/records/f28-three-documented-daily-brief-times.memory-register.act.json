@@ -1,0 +1,52 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "Three tracked surfaces give three different times for the daily brief, and two different clocks for the Lab day",
+  "when": "2026-08-24T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-24T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "medium",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-24_doc_drift_audit",
+    "finding_slug": "f28-three-documented-daily-brief-times",
+    "drift_type": "contradiction / competing temporal surfaces",
+    "severity": "medium",
+    "expected": "One cadence per recurring obligation, or an explicit statement of which temporal surface governs.",
+    "found": "The daily brief is documented three times over: 13_DEVIN_WEB_LAB_INTEGRATION.md:239,291 as 09:00 UTC (`0 9 * * *`), CORPUS/devin/schedules/daily_morning_brief.schedule.json as `30 8 * * *` in Europe/Lisbon (07:30Z), and CORPUS/schedules/daily_research_clock.yaml:22-24 (documented in CORPUS/docs/DAILY_WEEKLY_MONTHLY_CYCLES.md:9-24) at 11:00 Europe/Lisbon as `reporter_agent / draft_daily_brief` inside an 11-slot role clock keyed `clock_id: santo-andre.daily-research-clock.v1`. The yaml clock is cited as authority by CORPUS/contracts/registered_daily_research_clock_v1.candidate.act.json:6, so it is not dead material. No doc says which of the three governs.",
+    "evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:239",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:291",
+      "CORPUS/devin/schedules/daily_morning_brief.schedule.json:3-5",
+      "CORPUS/schedules/daily_research_clock.yaml:1-24",
+      "CORPUS/docs/DAILY_WEEKLY_MONTHLY_CYCLES.md:9-24",
+      "CORPUS/contracts/registered_daily_research_clock_v1.candidate.act.json:6"
+    ],
+    "counter_evidence_refs": [
+      "15_LAB_CLOCK.md:264-275 describes a fourth mechanism (`lab clock` reading due acts from logline_acts), i.e. no tracked surface reconciles the three times"
+    ],
+    "confirmed": true,
+    "note": "New this week; generalises F14 (which compared only the Devin schedule JSONs with doc 13) by adding the CORPUS/schedules/*.yaml research clock, a temporal surface no previous run in this lineage had audited. Paired with F27: none of the three documented times is the observed one. Register-only — picking the governing clock is an owner decision.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "7288a082597369f40ce8da6d761e12a3dc22601135cc144209de1d8ca40915c9",
+    "content_hash": "bc9aba574f5f395ec32b7045edad1177639e0f89c0b4491bdbfbf9697d038b34"
+  },
+  "id": "bc9aba574f5f395ec32b7045edad1177639e0f89c0b4491bdbfbf9697d038b34"
+}

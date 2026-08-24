@@ -1,0 +1,49 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "GHOST: the 8 auto-generated repo index knowledge notes observed on 2026-08-23 are absent from this session's registry view, and one of them is scoped to a 404 repo",
+  "when": "2026-08-24T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "create_ghost_record",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-24T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "low",
+    "ghost"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-24_doc_drift_audit",
+    "finding_slug": "f29-ghost-autogen-repo-index-notes-not-in-registry-view",
+    "drift_type": "unverifiable external surface / conflicting observations (GHOST)",
+    "severity": "low",
+    "expected": "Two audit sessions one day apart should see the same Devin Web knowledge registry, and a repo-scoped note should be scoped to a repo that resolves.",
+    "found": "The 2026-08-23 daily lineage recorded 24 knowledge notes — the 16 Lab-era notes plus 8 auto-generated repo index notes, one of them an index of `Santo-Andre-Laboratory/CORPUS`, a repo that returns HTTP 404 under this session's org token (F6). This session's registry view shows 16 notes total, 0 notes pinned to `Santo-Andre-Laboratory/CORPUS` and 0 pinned to `Santo-Andre-Laboratory/DOCS`, and the folder listing reports 16 notes at root with no folders. Whether the 8 autogen notes were deleted between the two runs, or exist but are invisible to the listing this session can call, is NOT determined here.",
+    "evidence_refs": [
+      "2026-08-23 daily lineage report artifacts/report.md:69 (24 notes = 16 Lab-era + 8 autogen repo index)",
+      "live Devin Web knowledge registry, 2026-08-24: devin_knowledge_manage list -> 'Total: 16'; folders -> '0 folders, / (root) - 16 notes'; list pinned_repo=Santo-Andre-Laboratory/CORPUS -> 'No knowledge notes found'; list pinned_repo=Santo-Andre-Laboratory/DOCS -> 'No knowledge notes found'",
+      "GET https://api.github.com/repos/Santo-Andre-Laboratory/CORPUS -> HTTP 404 (authenticated, 2026-08-24)"
+    ],
+    "counter_evidence_refs": [
+      "4 of the 16 visible notes (Lab Structure, Lab Terminology Transition, Lab Vision, Lab Doctrine) carry trigger 'auto', so the registry does surface some auto-triggered notes to this session"
+    ],
+    "confirmed": false,
+    "note": "NOT confirmed drift, and deliberately NOT upgraded. The tempting finding — 'an autogen note indexes a 404 repo and mis-roots CORPUS paths' — cannot be made in this session: the note body was not readable here, so asserting its contents would be reporting another run's observation as this run's evidence. What IS this run's evidence is the registry-view discrepancy (24 vs 16), which is itself the reason weekly runs in this lineage count 16 notes while the daily lineage counted 24 — a methodological difference worth freezing before either count is cited as fact. Unknown is not false: preserved as a Ghost, do not close. To settle it, an owner-side view of the knowledge registry (or a session scoped to the autogen notes) is needed. Register-only: this audit does not edit or delete knowledge notes.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "34f24782795336d92b121717f7dec788ba2237cc99d14210ad3da89140dfafe3",
+    "content_hash": "df1d2d19ed7bc0c1bfaffbc11cbd68398d69c4efd7a27e75b335c32772cf41fc"
+  },
+  "id": "df1d2d19ed7bc0c1bfaffbc11cbd68398d69c4efd7a27e75b335c32772cf41fc"
+}

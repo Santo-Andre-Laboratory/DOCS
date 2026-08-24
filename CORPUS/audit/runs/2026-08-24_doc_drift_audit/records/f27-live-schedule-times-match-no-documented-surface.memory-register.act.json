@@ -1,0 +1,49 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "A live recurring schedule drives this audit weekly, while the tracked schedule files still say `draft_not_created` and document different times",
+  "when": "2026-08-24T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-24T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "high",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-24_doc_drift_audit",
+    "finding_slug": "f27-live-schedule-times-match-no-documented-surface",
+    "drift_type": "stale status / documented-vs-live drift",
+    "severity": "high",
+    "expected": "If a Devin Web schedule exists and fires, the tracked schedule files that describe it should not carry `status: draft_not_created`, and the documented cadence should match the firing cadence.",
+    "found": "This session was created by a recurring schedule whose window starts 2026-08-24T17:00:00Z (Monday). The same weekly slot has fired on six prior Mondays at ~17:04-17:09Z, corroborated by the commit timestamps of the resulting audit branches (2026-08-17 17:09Z, 2026-08-10 17:07Z, 2026-08-03 17:04Z, 2026-07-27 17:04Z, 2026-07-20 17:06Z, 2026-06-29 17:08Z). The tracked drafts say otherwise: CORPUS/devin/schedules/weekly_doc_drift_audit.schedule.json has `status: draft_not_created` and `cron: 0 10 * * 1` in Europe/Lisbon (09:00Z), while 13_DEVIN_WEB_LAB_INTEGRATION.md:241 documents the weekly audit as Sunday 23:00 UTC and :293 as `0 23 * * 0`. No tracked surface states ~17:00Z Monday, and no tracked surface acknowledges that the schedule exists at all.",
+    "evidence_refs": [
+      "this session's own trigger event: schedule:recurring, window_start 1787590800 = 2026-08-24T17:00:00Z",
+      "commit timestamps of the six prior weekly audit branches under origin/devin/*weekly-doc-drift-audit*: 2026-08-17T17:09:24Z, 2026-08-10T17:07:21Z, 2026-08-03T17:04:46Z, 2026-07-27T17:04:45Z, 2026-07-20T17:06:57Z, 2026-06-29T17:08:33Z",
+      "CORPUS/devin/schedules/weekly_doc_drift_audit.schedule.json:2-4",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:241",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:293"
+    ],
+    "counter_evidence_refs": [],
+    "confirmed": true,
+    "note": "New this week, and the first finding in this lineage backed by the audit's own trigger. Scope limit: this does NOT claim which schedules exist in Devin Web, nor anything about the daily brief's live time (not observed here) — only that a recurring one fires weekly at a time no tracked file states, while both tracked drafts still read `draft_not_created` and carry `max_acu_budget: \"TODO\"` (F16). Also note the drafts' `playbook` macro cannot resolve at all (F16), so whatever is actually scheduled is not configured from these files. Register-only: the audit does not edit or create schedules.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "d5e6a896659614a73bfae5167be469b96249a52b7338c13a76f9333973c565c7",
+    "content_hash": "2277950ec8c15476d0b05fdbc87f1b947eb3e89038eb525d51ef1c6e516dc119"
+  },
+  "id": "2277950ec8c15476d0b05fdbc87f1b947eb3e89038eb525d51ef1c6e516dc119"
+}
