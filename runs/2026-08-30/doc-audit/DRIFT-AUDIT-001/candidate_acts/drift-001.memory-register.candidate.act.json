@@ -1,0 +1,54 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin/438dd9395b074b12afe5c10ab46be247",
+  "did": "observed_doc_drift",
+  "this": "doc-audit:Santo-Andre-Laboratory/DOCS:13_DEVIN_WEB_LAB_INTEGRATION.md:single-ledger-declared-as-lab_log",
+  "when": "2026-08-30T23:00:00Z",
+  "confirmed_by": "repo_file_evidence",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "pending_completion",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "source": "lab_doc_drift_audit",
+  "run_id": "DRIFT-AUDIT-001",
+  "finding_id": "DRIFT-001",
+  "severity": "high",
+  "drift_class": "stale_doc",
+  "subject_repo": "Santo-Andre-Laboratory/DOCS",
+  "subject_revision": "958b9ec",
+  "claim": "13_DEVIN_WEB_LAB_INTEGRATION.md declares the single ledger to be public.lab_log (lines 10, 16, 21, 62, 348-352).",
+  "observed": "00_STRUCTURE.md rule 10 and the same doc's own line 66 state that lab_log is deprecated and that logline_acts is the single ledger; migrations/2026-06-21_drop_legacy_lab_log.sql drops lab_log.",
+  "evidence_refs": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:10",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:16",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:21",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:62",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:66",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:348-352",
+    "00_STRUCTURE.md:138",
+    "migrations/2026-06-21_drop_legacy_lab_log.sql"
+  ],
+  "registration_note": "Candidate material, not admitted truth. No documentation was modified by this audit. status stays pending_completion because no ledger write has occurred.",
+  "ledger_target": "public.logline_acts@ipfbjwhnhgbxoynqmfxz",
+  "ledger_state": "unwritten",
+  "pending_reason": "ledger_unreachable:supabase_project_inactive",
+  "when_modes": {
+    "registered_at": "2026-08-30T23:00:00Z",
+    "observed_at": "2026-08-30T23:00:00Z"
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "stale_doc"
+  ],
+  "hashes": {
+    "tuple_hash": "259d6d0c7d12241c9997c1d8f1729ae8041060c26f6bc44eff8eca0cde0db33a",
+    "content_hash": "37299a9bf39ed3cdd6ead58e6eed19ce8ac197234c7703ed601b7f6cdb37eda7",
+    "algorithm": "sha256"
+  },
+  "id": "37299a9bf39ed3cdd6ead58e6eed19ce8ac197234c7703ed601b7f6cdb37eda7"
+}

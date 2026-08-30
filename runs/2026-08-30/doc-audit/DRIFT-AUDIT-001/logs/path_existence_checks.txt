@@ -1,0 +1,16 @@
+# path existence checks — 2026-08-30T23:07:51Z — rev 958b9ec
+crates                                                       MISSING
+cli                                                          MISSING
+crates/lab-clock/src/lib.rs                                  MISSING
+cli/src/main.rs                                              MISSING
+cli/src/commands/clock.rs                                    MISSING
+CORPUS/configs/lab-clock.env.template                        MISSING
+CORPUS/configs/launchd                                       MISSING
+09_processes/lab/processes/projection-build.v1.md            MISSING
+09_processes/lab/processes/external-effect-airlock.v1.md     MISSING
+09_processes/lab/processes/route-to-devin.v1.md              EXISTS
+test_hello.txt                                               EXISTS
+.devin/config.local.json                                     EXISTS
+
+ls CORPUS/configs:
+agent-plugin

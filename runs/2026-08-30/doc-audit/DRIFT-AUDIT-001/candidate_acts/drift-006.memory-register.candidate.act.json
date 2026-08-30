@@ -1,0 +1,50 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin/438dd9395b074b12afe5c10ab46be247",
+  "did": "observed_doc_drift",
+  "this": "doc-audit:Santo-Andre-Laboratory/DOCS:cli-source-claims-unevidenced-and-contradictory",
+  "when": "2026-08-30T23:00:00Z",
+  "confirmed_by": "repo_file_evidence",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "pending_completion",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "source": "lab_doc_drift_audit",
+  "run_id": "DRIFT-AUDIT-001",
+  "finding_id": "DRIFT-006",
+  "severity": "medium",
+  "drift_class": "claim_without_evidence",
+  "subject_repo": "Santo-Andre-Laboratory/DOCS",
+  "subject_revision": "958b9ec",
+  "claim": "06_CLI_FOUNDERS_GUIDE.md:114 states the CLI is ~/cli/src/main.rs (1684 lines) and proven running on lab-256; 17_LAB_FOUNDERS_GUIDE.md:162 and :882 state the same file is a single Rust binary of ~3200 lines.",
+  "observed": "The two figures contradict each other, neither is dated, and the CLI source is not present in this repo nor cited by repository URL, commit or content hash, so no claim about it can be verified from the doc layer. HANDOFF.md attributes clock, executor, budget and MCP server code to the same single file with no verifiable reference.",
+  "evidence_refs": [
+    "06_CLI_FOUNDERS_GUIDE.md:114",
+    "17_LAB_FOUNDERS_GUIDE.md:162",
+    "17_LAB_FOUNDERS_GUIDE.md:882",
+    "HANDOFF.md:9-45"
+  ],
+  "registration_note": "Candidate material, not admitted truth. No documentation was modified by this audit. status stays pending_completion because no ledger write has occurred.",
+  "ledger_target": "public.logline_acts@ipfbjwhnhgbxoynqmfxz",
+  "ledger_state": "unwritten",
+  "pending_reason": "ledger_unreachable:supabase_project_inactive",
+  "when_modes": {
+    "registered_at": "2026-08-30T23:00:00Z",
+    "observed_at": "2026-08-30T23:00:00Z"
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "claim_without_evidence"
+  ],
+  "hashes": {
+    "tuple_hash": "1087fb73aff7bf24be31fcd5a375f6e31f8f26383587667933c13a86828d4c38",
+    "content_hash": "ca7976f69db7c30b06189f61dbacfe56b92395b041d692fe4dafbb1b40f1fdfb",
+    "algorithm": "sha256"
+  },
+  "id": "ca7976f69db7c30b06189f61dbacfe56b92395b041d692fe4dafbb1b40f1fdfb"
+}

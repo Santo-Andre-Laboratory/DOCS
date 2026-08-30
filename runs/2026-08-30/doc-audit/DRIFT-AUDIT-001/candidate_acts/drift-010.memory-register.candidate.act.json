@@ -1,0 +1,55 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin/438dd9395b074b12afe5c10ab46be247",
+  "did": "observed_doc_drift",
+  "this": "doc-audit:Santo-Andre-Laboratory/DOCS:CORPUS/.devin/rules:gate-as-current-admission-authority",
+  "when": "2026-08-30T23:00:00Z",
+  "confirmed_by": "repo_file_evidence",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "pending_completion",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "source": "lab_doc_drift_audit",
+  "run_id": "DRIFT-AUDIT-001",
+  "finding_id": "DRIFT-010",
+  "severity": "high",
+  "drift_class": "actgraph_term_in_active_doc",
+  "subject_repo": "Santo-Andre-Laboratory/DOCS",
+  "subject_revision": "958b9ec",
+  "claim": "Always-on rule files assert Gate authority as current law: CORPUS/.devin/rules/canon-boundary.md states 'Devin output is always candidate until it passes the Gate' and 'Only the Gate admits consequence'; CORPUS/.devin/instructions.md and CORPUS/.devin/REVIEW.md repeat it. Root docs 04, 05, 10 and 16 also use the gate as the acting admission authority.",
+  "observed": "12_TERMINOLOGY_TRANSITION.md maps Gate to 'activation boundary / process contract evaluator' and records that the heavy admission door was replaced by permissive registration plus contractual activation. Unlike _archive/ material, these rule files are injected into every Devin session working in this repo, so the ActGraph-era term is operationally active rather than historical.",
+  "evidence_refs": [
+    "CORPUS/.devin/rules/canon-boundary.md:14",
+    "CORPUS/.devin/rules/canon-boundary.md:15",
+    "CORPUS/.devin/instructions.md:25",
+    "CORPUS/.devin/instructions.md:34",
+    "CORPUS/.devin/instructions.md:37",
+    "CORPUS/.devin/REVIEW.md:10",
+    "12_TERMINOLOGY_TRANSITION.md:28",
+    "12_TERMINOLOGY_TRANSITION.md:9",
+    "16_LAB_PRODUCTION_RUNBOOK.md:177"
+  ],
+  "registration_note": "Candidate material, not admitted truth. No documentation was modified by this audit. status stays pending_completion because no ledger write has occurred.",
+  "ledger_target": "public.logline_acts@ipfbjwhnhgbxoynqmfxz",
+  "ledger_state": "unwritten",
+  "pending_reason": "ledger_unreachable:supabase_project_inactive",
+  "when_modes": {
+    "registered_at": "2026-08-30T23:00:00Z",
+    "observed_at": "2026-08-30T23:00:00Z"
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "actgraph_term_in_active_doc"
+  ],
+  "hashes": {
+    "tuple_hash": "f2eb1f85e5628a004e32437bd9723d7a759fc612ef299864a7c9c2ea0e455388",
+    "content_hash": "8206ffb7c560f5f091f2dc2d00bca144249be56396b6f0d6e6c61f9e4ea64811",
+    "algorithm": "sha256"
+  },
+  "id": "8206ffb7c560f5f091f2dc2d00bca144249be56396b6f0d6e6c61f9e4ea64811"
+}

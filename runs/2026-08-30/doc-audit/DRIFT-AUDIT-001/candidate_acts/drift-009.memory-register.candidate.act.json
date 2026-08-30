@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin/438dd9395b074b12afe5c10ab46be247",
+  "did": "observed_doc_drift",
+  "this": "doc-audit:Santo-Andre-Laboratory/DOCS:09_processes/lab/PROCESS_CATALOG.md:draft-processes-without-contracts",
+  "when": "2026-08-30T23:00:00Z",
+  "confirmed_by": "repo_file_evidence",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "pending_completion",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "source": "lab_doc_drift_audit",
+  "run_id": "DRIFT-AUDIT-001",
+  "finding_id": "DRIFT-009",
+  "severity": "low",
+  "drift_class": "claim_without_evidence",
+  "subject_repo": "Santo-Andre-Laboratory/DOCS",
+  "subject_revision": "958b9ec",
+  "claim": "PROCESS_CATALOG.md lists Draft processes projection-build.v1 and external-effect-airlock.v1, and the Lab Process Catalog knowledge note repeats them as activate.projection_build.v1 and activate.external_effect_airlock.v1.",
+  "observed": "No contract documents exist for either process in 09_processes/lab/processes/, and the catalog entries carry no process_id prefix, so the knowledge note's activate.* identifiers are not sourced from any contract.",
+  "evidence_refs": [
+    "09_processes/lab/PROCESS_CATALOG.md:55-63",
+    "logs/path_existence_checks.txt"
+  ],
+  "registration_note": "Candidate material, not admitted truth. No documentation was modified by this audit. status stays pending_completion because no ledger write has occurred.",
+  "ledger_target": "public.logline_acts@ipfbjwhnhgbxoynqmfxz",
+  "ledger_state": "unwritten",
+  "pending_reason": "ledger_unreachable:supabase_project_inactive",
+  "when_modes": {
+    "registered_at": "2026-08-30T23:00:00Z",
+    "observed_at": "2026-08-30T23:00:00Z"
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "claim_without_evidence"
+  ],
+  "hashes": {
+    "tuple_hash": "2c956285005000d0e3c695c087cfed49ca3184ce345ff63f3add34aa54221e38",
+    "content_hash": "158e135befe9feb19fbb2076b9dd7acf8d012daa6d85d2fd1cc51d517751ee30",
+    "algorithm": "sha256"
+  },
+  "id": "158e135befe9feb19fbb2076b9dd7acf8d012daa6d85d2fd1cc51d517751ee30"
+}

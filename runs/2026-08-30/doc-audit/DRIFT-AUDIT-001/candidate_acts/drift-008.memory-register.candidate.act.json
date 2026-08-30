@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin/438dd9395b074b12afe5c10ab46be247",
+  "did": "observed_doc_drift",
+  "this": "doc-audit:Santo-Andre-Laboratory/DOCS:12_TERMINOLOGY_TRANSITION.md:root-doctrine-range-stale",
+  "when": "2026-08-30T23:00:00Z",
+  "confirmed_by": "repo_file_evidence",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "pending_completion",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "source": "lab_doc_drift_audit",
+  "run_id": "DRIFT-AUDIT-001",
+  "finding_id": "DRIFT-008",
+  "severity": "low",
+  "drift_class": "stale_doc",
+  "subject_repo": "Santo-Andre-Laboratory/DOCS",
+  "subject_revision": "958b9ec",
+  "claim": "12_TERMINOLOGY_TRANSITION.md states current root doctrine lives in 'Root docs (00-11)'.",
+  "observed": "Root doctrine now extends to 17: 12 through 17 exist as root docs, and 00_STRUCTURE.md itself maps the belief layer through 16.",
+  "evidence_refs": [
+    "12_TERMINOLOGY_TRANSITION.md:14",
+    "00_STRUCTURE.md:9-24"
+  ],
+  "registration_note": "Candidate material, not admitted truth. No documentation was modified by this audit. status stays pending_completion because no ledger write has occurred.",
+  "ledger_target": "public.logline_acts@ipfbjwhnhgbxoynqmfxz",
+  "ledger_state": "unwritten",
+  "pending_reason": "ledger_unreachable:supabase_project_inactive",
+  "when_modes": {
+    "registered_at": "2026-08-30T23:00:00Z",
+    "observed_at": "2026-08-30T23:00:00Z"
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "stale_doc"
+  ],
+  "hashes": {
+    "tuple_hash": "10939d3b9ea936876e60b9a2b2d3643125f65f7b418db8857364df740c8ae73f",
+    "content_hash": "96206fb3667e49fcb7789c85d1e710f816932362e285117bcf205071b6b7dab8",
+    "algorithm": "sha256"
+  },
+  "id": "96206fb3667e49fcb7789c85d1e710f816932362e285117bcf205071b6b7dab8"
+}

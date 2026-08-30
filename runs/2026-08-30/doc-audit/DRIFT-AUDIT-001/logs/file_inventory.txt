@@ -1,0 +1,11 @@
+# file inventory — rev 958b9ec
+files outside .git: 316
+git-tracked files: 313
+test_hello.txt content: hello
+
+root entries not in 00_STRUCTURE.md map:
+  .gitignore
+  17_LAB_FOUNDERS_GUIDE.md
+  HANDOFF.md
+  runs
+  test_hello.txt

@@ -1,0 +1,51 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin/438dd9395b074b12afe5c10ab46be247",
+  "did": "observed_doc_drift",
+  "this": "doc-audit:Santo-Andre-Laboratory/DOCS:09_processes/lab/examples:pre-transition-process-framing",
+  "when": "2026-08-30T23:00:00Z",
+  "confirmed_by": "repo_file_evidence",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "pending_completion",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "source": "lab_doc_drift_audit",
+  "run_id": "DRIFT-AUDIT-001",
+  "finding_id": "DRIFT-003",
+  "severity": "medium",
+  "drift_class": "stale_doc",
+  "subject_repo": "Santo-Andre-Laboratory/DOCS",
+  "subject_revision": "958b9ec",
+  "claim": "Active-layer examples describe the route-to-devin transition as a future possibility and register against the deprecated process: examples/research-experiment.route-to-devin.md sets AUX process to activate.devin_session.v1 and states devin-session.v1 remains content for backward compatibility; examples/composition-by-hash.md says devin-session.v1 may become route-to-devin.v1 in a future version.",
+  "observed": "route-to-devin.v1 already exists as an Active envelope contract in the same layer; examples/devin-session.complete.md and devin-session.missing-evidence.md remain unmarked as legacy.",
+  "evidence_refs": [
+    "09_processes/lab/examples/research-experiment.route-to-devin.md:63",
+    "09_processes/lab/examples/research-experiment.route-to-devin.md:70",
+    "09_processes/lab/examples/composition-by-hash.md:262",
+    "09_processes/lab/processes/route-to-devin.v1.md:2",
+    "09_processes/lab/PROCESS_CATALOG.md:20-22"
+  ],
+  "registration_note": "Candidate material, not admitted truth. No documentation was modified by this audit. status stays pending_completion because no ledger write has occurred.",
+  "ledger_target": "public.logline_acts@ipfbjwhnhgbxoynqmfxz",
+  "ledger_state": "unwritten",
+  "pending_reason": "ledger_unreachable:supabase_project_inactive",
+  "when_modes": {
+    "registered_at": "2026-08-30T23:00:00Z",
+    "observed_at": "2026-08-30T23:00:00Z"
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "stale_doc"
+  ],
+  "hashes": {
+    "tuple_hash": "7e40e903a84c0b916e52d44ac8718ee1715441511fd020cf2e319209515856d1",
+    "content_hash": "8d471f57d70491e587c6427a54a9543bc14f44deb22917d429ae6bde921bc63e",
+    "algorithm": "sha256"
+  },
+  "id": "8d471f57d70491e587c6427a54a9543bc14f44deb22917d429ae6bde921bc63e"
+}

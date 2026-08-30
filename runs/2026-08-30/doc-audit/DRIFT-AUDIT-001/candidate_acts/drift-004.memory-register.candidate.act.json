@@ -1,0 +1,49 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin/438dd9395b074b12afe5c10ab46be247",
+  "did": "observed_doc_drift",
+  "this": "doc-audit:Santo-Andre-Laboratory/DOCS:13_DEVIN_WEB_LAB_INTEGRATION.md:knowledge-base-state-stale",
+  "when": "2026-08-30T23:00:00Z",
+  "confirmed_by": "devin_knowledge_listing",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "pending_completion",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "source": "lab_doc_drift_audit",
+  "run_id": "DRIFT-AUDIT-001",
+  "finding_id": "DRIFT-004",
+  "severity": "medium",
+  "drift_class": "stale_doc",
+  "subject_repo": "Santo-Andre-Laboratory/DOCS",
+  "subject_revision": "958b9ec",
+  "claim": "Doc states 19 knowledge notes currently exist, mostly ActGraph-era, and proposes a Lab-era rewrite as future work (sections 2.4 and 8).",
+  "observed": "The Devin knowledge base now holds 24 notes and the proposed Lab-era rewrite already exists, including Tier 0 (Lab Structure, Lab Terminology Transition, Lab Vision, Lab Doctrine) and Tier 1 (Lab Process Catalog, Lab Content vs Envelope, Lab Activation States, Lab Field Completion Rules).",
+  "evidence_refs": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:43",
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:301",
+    "logs/knowledge_notes_listing.txt"
+  ],
+  "registration_note": "Candidate material, not admitted truth. No documentation was modified by this audit. status stays pending_completion because no ledger write has occurred.",
+  "ledger_target": "public.logline_acts@ipfbjwhnhgbxoynqmfxz",
+  "ledger_state": "unwritten",
+  "pending_reason": "ledger_unreachable:supabase_project_inactive",
+  "when_modes": {
+    "registered_at": "2026-08-30T23:00:00Z",
+    "observed_at": "2026-08-30T23:00:00Z"
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "stale_doc"
+  ],
+  "hashes": {
+    "tuple_hash": "e70a98988b48ffd89b2724cb700dceb1823c167a7bed3305ee8bac5b1d4bb69c",
+    "content_hash": "eceb394ce91de8a098392136f3a818503ea6d02f46f5be2ddb8ec5972c7e1016",
+    "algorithm": "sha256"
+  },
+  "id": "eceb394ce91de8a098392136f3a818503ea6d02f46f5be2ddb8ec5972c7e1016"
+}
