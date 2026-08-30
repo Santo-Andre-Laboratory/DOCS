@@ -1,0 +1,114 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-a46fd1dce14c45e5950ed1dbf50aa392",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-08-30",
+  "when": "2026-08-30T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-a46fd1dce14c45e5950ed1dbf50aa392",
+  "playbook": "lab_morning_brief",
+  "skills_invoked": [
+    "lab-read-first",
+    "lab-critic"
+  ],
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-08-30.md",
+  "observation_window": "2026-08-29T13:00:00Z/2026-08-30T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_query_reason": "verified first-hand this cycle: getent hosts ipfbjwhnhgbxoynqmfxz.supabase.co returns no result (exit 2), GET https://ipfbjwhnhgbxoynqmfxz.supabase.co/rest/v1/logline_acts?select=id returns HTTP 000, and mcp_tool list_servers reports no MCP servers in this session while the org has the Supabase MCP server installed and enabled",
+  "evidence_surfaces": [
+    "git (fresh clones of all four repos; fetch --all; log --all --since/--until over every remote branch; branch -r; ls-tree main; worktree checkouts of the two 08-24 branches)",
+    "github_api via gh (pulls?state=all; api pulls/N/reviews for N in 1..67; api issues/{66,67}/comments; api commits/{958b9ec,a68351d,e9dff2c}/check-runs; api tags for all four repos; api repos/Santo-Andre-Laboratory/CORPUS 404)",
+    "devin_automation_manage list + get on all 6 automations; devin_playbook_manage list + get on the doc-audit playbook; devin_session_search 403 org.sessions.view; list_integrations (Supabase MCP installed + enabled, org scope); mcp_tool list_servers (none in this session)",
+    "node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs over every candidate Act of the 2026-08-24 audit run and of the 08-24 brief, from worktree copies under /tmp, and --fill over this brief's own two records",
+    "getent hosts + curl against the ledger REST endpoint",
+    "the shared automation scratchpad directory lab_morning_briefs/ (28 files), compared date-by-date against the 32 brief artifacts in git"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "in_window_commits": [],
+  "in_window_prs": [],
+  "in_window_run_folders": 0,
+  "in_window_candidate_acts": 0,
+  "last_artifact_anywhere": "e9dff2c 2026-08-24T17:14:13Z (DOCS, 2026-08-24 weekly doc drift audit run folder, PR #67); 5d 19h 46m of total silence at window close, the longest measured in the org",
+  "pr_totals": "67 open / 0 merged / 0 closed all-time in DOCS; gh api pulls/N/reviews queried for every N in 1..67 and the summed review count is 0; the only comment on #66 and #67 is the PR-open bot boilerplate",
+  "main_head": "958b9ec unchanged since 2026-06-21 (70 days); still a single-commit branch; 68 remote branches excluding HEAD; 0 tags; visibility public",
+  "other_repos_unchanged": "PROJECTIONS e12f6cb (2026-06-22), AUTOMATION 9b16775 (2026-06-21), ATLAS d3e1e57 (2026-06-16); no in-window commits on any branch of any repo",
+  "card_1_movement_absence_widened": {
+    "claim": "the window is empty, and the daily loop's absence widened from two slots a week to five consecutive slots",
+    "weekday_production_2026_07_12_to_2026_08_29": {
+      "Sun": "7/7",
+      "Mon": "7/7",
+      "Tue": "6/7",
+      "Wed": "6/7",
+      "Thu": "3/7",
+      "Fri": "0/7",
+      "Sat": "0/7"
+    },
+    "slots_produced": "29 of 49, counting the union of both memory surfaces",
+    "consecutive_absent_slots": [
+      "2026-08-25 Tue",
+      "2026-08-26 Wed",
+      "2026-08-27 Thu",
+      "2026-08-28 Fri",
+      "2026-08-29 Sat"
+    ],
+    "novelty": "08-25 is the only missing Tuesday and 08-26 the only missing Wednesday in seven weeks; prior briefs had established a Fri/Sat hole (0/10 as of 08-16) and later a Thu/Fri/Sat hole",
+    "longest_silence": "e9dff2c 2026-08-24T17:14:13Z to window close = 5d 19h 46m, against a previous maximum of about 4d (08-19T13:10Z to 08-23T13:08Z) and about 3d 23h (08-12 to 08-16)"
+  },
+  "card_2_blocker_succeeded_is_not_production": {
+    "claim": "automation success status and artifact production are decoupled, and nothing in the org can catch either failure mode",
+    "instance_brief": "auto-0ab89ae8 reports its last invocation succeeded while its five preceding daily slots produced no artifact on either memory surface",
+    "instance_pulse": "auto-8b82c1aa reports succeeded at 2026-08-30T12:00:24Z, fires every 6h (about 4 fires inside this window) and has produced zero observable artifacts ever; its prompt clones lab-bootstrap (404 in this org) and calls !war_room while the live macro is !lab_war_room",
+    "nothing_can_fail": "0 reviews across 67 of 67 PRs, 0 merges, 0 closures, 0 check-runs on 958b9ec/a68351d/e9dff2c, 0 .github/workflows directories and 0 tags in all four repos, main 70 days old at one commit behind 68 remote branches",
+    "verifier_measurements_this_cycle": {
+      "verifier": "external/LogLine-Foundation/conformance/tools/verify-receipt.mjs (vendored, pinned, zero-dep, JCS RFC 8785 + SHA-256)",
+      "brief_a68351d": "2 of 2 receipt OK",
+      "audit_monday_lineage_e9dff2c": "54 of 54 receipt OK (2026-08-24_doc_drift_audit)",
+      "audit_sunday_lineage_62fa059": "0 of 12, measured last cycle, not re-measured here"
+    },
+    "fork_status": "unchanged and unarbitrated: Monday lineage verifies (29/29, 41/41, 54/54 on 08-10, 08-17, 08-24) and Sunday lineage does not (0/10, 0/12), with no check, gate or reviewer that would notice",
+    "unchanged_control_plane": "auto-c702967b, auto-81f4d931 and auto-cb850409 still filter repository.full_name eq Santo-Andre-Laboratory/CORPUS, which returns HTTP 404; auto-c702967b's last invocation remains 2026-06-16T04:10:08Z (75 days, 67 PRs, zero verification fires); auto-ea47f2ec's prompt still calls !lab_doc_audit, which no playbook defines; 13 files still carry 33 hyphenated !lab-... references including the two schedule JSONs under CORPUS/devin/schedules/"
+  },
+  "card_3_ghost_fire_versus_artifact": {
+    "claim": "whether the five missing slots fired and produced nothing or never fired is unknowable from inside this session",
+    "hypotheses_not_discriminated": [
+      "the slots never fired (schedule or queue defect) — would be settled by the full invocation history of auto-0ab89ae8, but the API exposes only the last invocation",
+      "the slots fired and produced nothing (session ended before commit, e.g. against the automation's max_acu_limit of 10) — would be settled by session list/origin, but devin_session_search returns 403 Missing required permission org.sessions.view"
+    ],
+    "ghost_not_coerced": "the Lab Pulse precedent makes fired-and-produced-nothing a live possibility rather than a hypothetical, but a precedent is not evidence about these five slots; no claim is made either way",
+    "falsifiable_prediction_for_next_cycle": "the unattributed Sunday ~23:0x doc-audit lineage produced run folders on 4 of the last 6 Sundays (07-19, 07-26, 08-16, 08-23) with no matching invocation in any readable automation; today is Sunday 2026-08-30, so the next cycle can check whether such a run appeared after this window closed. If it did not, that is evidence the Sunday lineage stopped in the same week the daily loop stopped. Recorded as a prediction, not a finding",
+    "two_memory_surfaces": "git holds 32 brief artifacts and the shared scratchpad 28; symmetric difference is 8 of 34 dates (git-only 06-22, 06-23, 07-05, 07-06, 07-07, 08-19; scratchpad-only 07-12, 07-15); which surface is the intended continuity record is still unwritten, and Card 1 turns on exactly that distinction"
+  },
+  "carried_state": {
+    "credential_on_public_main": "DOCS/.devin/config.local.json still tracked on main, blob fafe705fa80330bd8e43829d6aac1464a40e8723, byte-identical for a fifteenth consecutive brief; .gitignore on main contains only two .DS_Store entries; repo visibility public; 70 days; no value printed, copied, rotated or deleted by this session",
+    "ledger_cold": "unreachable in every cycle that has measured it (about 29 consecutive briefs), with the added first-hand finding this cycle that the Supabase MCP server is installed and enabled at org scope and attached to 0 of 6 automations, so the gap is wiring rather than capability",
+    "documented_ledger_contradiction": "13_DEVIN_WEB_LAB_INTEGRATION.md on main names public.lab_log as the single ledger in its opening section and public.logline_acts as canonical in section 2.5, deprecating lab_log in the same file; registered by the audit lineage as D-02/F1 and still unfixed on main, not silently corrected here"
+  },
+  "decisions_for_dan": [
+    "decide whether this loop is still daily: observed production is 29 of 49 slots with Fri/Sat at 0/7 each for seven weeks and now a five-slot run of silence including the first Tue and Wed misses; either fix production on the missing slots or re-declare the cadence so an empty slot becomes a signal instead of the norm",
+    "wire the two things that already exist: attach the installed and enabled Supabase MCP server to auto-0ab89ae8 and auto-ea47f2ec (or record in writing that the ledger is intentionally cold) so playbook step 2 stops being unexecutable, and install the already-vendored verify-receipt.mjs over **/*.act.json as the org's first CI check to arbitrate the 54/54-versus-0/12 shape fork",
+    "grant the loops enough read access to see themselves (invocation history and session origin; org.sessions.view is 403) or write down that fire-versus-artifact attribution is out of scope for them; still open and unaddressed here: rotate the mcp.devin.ai bearer token and untrack .devin/config.local.json, repair the control-plane addressing (!lab_doc_audit to !lab_doc_drift_audit, CORPUS 404 to DOCS, the 33 hyphenated references), name one continuity surface, and drain the 67-PR backlog"
+  ],
+  "external_consequences_created": "none",
+  "admission_claimed": false,
+  "AUX_notes": "Morning brief projection candidate for 2026-08-30. Projection, not authority: if it diverges from public.logline_acts, the projection is wrong. The ledger was not queried because it is unreachable, so in-window Act movement is unknown, not zero. The window itself is empty; the reportable movement is the loop's own five-slot absence, and the mechanism behind that absence is preserved as a Ghost with a falsifiable prediction attached.",
+  "hashes": {
+    "tuple_hash": "42a877e3ed0c7a89773fad8c040d42b66f70f5a5cbe84da1ee84081d6a741550",
+    "content_hash": "ba761cf6ebc8dc3bdfd48bddf2517bb4b7b353efcb3aeeb9f1a559493ef916c2",
+    "algorithm": "sha256"
+  },
+  "id": "ba761cf6ebc8dc3bdfd48bddf2517bb4b7b353efcb3aeeb9f1a559493ef916c2"
+}
