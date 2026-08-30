@@ -1,0 +1,53 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin/438dd9395b074b12afe5c10ab46be247",
+  "did": "observed_doc_drift",
+  "this": "doc-audit:Santo-Andre-Laboratory/DOCS:09_processes/lab:when-slot-shape-conflicts-with-canon",
+  "when": "2026-08-30T23:00:00Z",
+  "confirmed_by": "repo_file_evidence",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "pending_completion",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "source": "lab_doc_drift_audit",
+  "run_id": "DRIFT-AUDIT-001",
+  "finding_id": "DRIFT-011",
+  "severity": "medium",
+  "drift_class": "stale_doc",
+  "subject_repo": "Santo-Andre-Laboratory/DOCS",
+  "subject_revision": "958b9ec",
+  "claim": "Process contracts require a structured when slot (required_modes: registered_at / completed_at / observed_at) and the active examples encode when as a YAML map.",
+  "observed": "canon logline.receipt.v0 and CORPUS/.devin/rules/canon-boundary.md require nine flat string slots with rich structure in AUX; conformance schemas/logline.receipt.v0.schema.json types when as string; CORPUS/contracts/declared_pdf_conformance_correction.candidate.act.json already declared the flat shape mandatory. The process layer and the canon layer therefore disagree on the shape of an admissible record.",
+  "evidence_refs": [
+    "09_processes/lab/processes/memory-register.v1.md:33",
+    "09_processes/lab/processes/memory-register.v1.md:50-51",
+    "09_processes/lab/examples/memory-register.raw.md:13-14",
+    "external/LogLine-Foundation/conformance/schemas/logline.receipt.v0.schema.json",
+    "CORPUS/.devin/rules/canon-boundary.md:8",
+    "CORPUS/.devin/rules/canon-boundary.md:12",
+    "CORPUS/contracts/declared_pdf_conformance_correction.candidate.act.json"
+  ],
+  "registration_note": "Candidate material, not admitted truth. No documentation was modified by this audit. status stays pending_completion because no ledger write has occurred.",
+  "ledger_target": "public.logline_acts@ipfbjwhnhgbxoynqmfxz",
+  "ledger_state": "unwritten",
+  "pending_reason": "ledger_unreachable:supabase_project_inactive",
+  "when_modes": {
+    "registered_at": "2026-08-30T23:00:00Z",
+    "observed_at": "2026-08-30T23:00:00Z"
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "stale_doc"
+  ],
+  "hashes": {
+    "tuple_hash": "e5b8775341860e328303d20bfb1497a38040a473920e96eb59edce35d4d8d950",
+    "content_hash": "9d2a6d0da15880272c617121865b0ca405d54ddeb98612ccb9d6e1dff35288ec",
+    "algorithm": "sha256"
+  },
+  "id": "9d2a6d0da15880272c617121865b0ca405d54ddeb98612ccb9d6e1dff35288ec"
+}

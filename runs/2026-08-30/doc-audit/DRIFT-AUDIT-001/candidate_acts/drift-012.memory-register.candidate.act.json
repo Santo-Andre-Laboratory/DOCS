@@ -1,0 +1,50 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin/438dd9395b074b12afe5c10ab46be247",
+  "did": "observed_doc_drift",
+  "this": "doc-audit:Santo-Andre-Laboratory/DOCS:.devin/config.local.json:credential-committed-to-repository",
+  "when": "2026-08-30T23:00:00Z",
+  "confirmed_by": "repo_file_evidence",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "pending_completion",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "source": "lab_doc_drift_audit",
+  "run_id": "DRIFT-AUDIT-001",
+  "finding_id": "DRIFT-012",
+  "severity": "critical",
+  "drift_class": "security",
+  "subject_repo": "Santo-Andre-Laboratory/DOCS",
+  "subject_revision": "958b9ec",
+  "claim": "CORPUS/.devin/rules/security.md:8 states that secrets never go into docs, prompts, candidate Acts, run reports or screenshots, and CORPUS/.devin ships config.local.json only as an .example.",
+  "observed": "The root file .devin/config.local.json is tracked in git and carries an mcpServers.devin-platform Authorization header holding a live-looking Devin API key (prefix 'Bearer cog_', 63 characters). Value not reproduced here. Requires rotation and untracking; out of scope for doc repair.",
+  "evidence_refs": [
+    ".devin/config.local.json",
+    "CORPUS/.devin/rules/security.md:8",
+    "CORPUS/.devin/config.local.json.example",
+    "logs/git_tracked_devin_config.txt"
+  ],
+  "registration_note": "Candidate material, not admitted truth. No documentation was modified by this audit. status stays pending_completion because no ledger write has occurred.",
+  "ledger_target": "public.logline_acts@ipfbjwhnhgbxoynqmfxz",
+  "ledger_state": "unwritten",
+  "pending_reason": "ledger_unreachable:supabase_project_inactive",
+  "when_modes": {
+    "registered_at": "2026-08-30T23:00:00Z",
+    "observed_at": "2026-08-30T23:00:00Z"
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "security"
+  ],
+  "hashes": {
+    "tuple_hash": "ebb0254f7f3b3e0012082cc4eb83a284b4edab6e2fcadc032c44f02aa116b1cc",
+    "content_hash": "e4cf13bc42ae2c1421ccbf94cce261ce7ef70645eb55aa681e5ac1917ed60d29",
+    "algorithm": "sha256"
+  },
+  "id": "e4cf13bc42ae2c1421ccbf94cce261ce7ef70645eb55aa681e5ac1917ed60d29"
+}

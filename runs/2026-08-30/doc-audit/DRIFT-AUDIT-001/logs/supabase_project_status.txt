@@ -1,0 +1,7 @@
+# supabase ledger reachability — captured 2026-08-30T23:00Z
+
+## list_projects
+{"projects":[{"id":"ipfbjwhnhgbxoynqmfxz","ref":"ipfbjwhnhgbxoynqmfxz","organization_id":"vtptbpntvhiqsuoyspxg","organization_slug":"vtptbpntvhiqsuoyspxg","name":"santoandre.database","region":"eu-west-1","status":"INACTIVE","database":{"host":"db.ipfbjwhnhgbxoynqmfxz.supabase.co","version":"17.6.1.127","postgres_engine":"17","release_channel":"ga"},"created_at":"2026-06-09T08:57:39.645653Z"},{"id":"zndnjfnfownpteiwqpty","ref":"zndnjfnfownpteiwqpty","organization_id":"trnfbnbifsuuuvcruotz","organization_slug":"trnfbnbifsuuuvcruotz","name":"expedicoes","region":"eu-west-1","status":"INACTIVE","database":{"host":"db.zndnjfnfownpteiwqpty.supabase.co","version":"17.6.1.147","postgres_engine":"17","release_channel":"ga"},"created_at":"2026-07-27T17:09:17.166009Z"},{"id":"safnihvcdilsoldbknvc","ref":"safnihvcdilsoldbknvc","organization_id":"trnfbnbifsuuuvcruotz","organization_slug":"trnfbnbifsuuuvcruotz","name":"Powerfarm","region":"eu-central-1","status":"INACTIVE","database":{"host":"db.safnihvcdilsoldbknvc.supabase.co","version":"17.6.1.155","postgres_engine":"17","release_channel":"ga"},"created_at":"2026-07-31T11:52:17.598518Z"}]}
+
+## execute_sql on public.logline_acts (project ipfbjwhnhgbxoynqmfxz)
+Error: {"error":{"name":"Error","message":"Failed to run sql query: Connection terminated due to connection timeout"}}

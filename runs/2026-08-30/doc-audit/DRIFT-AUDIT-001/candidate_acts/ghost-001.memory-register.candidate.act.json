@@ -1,0 +1,49 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin/438dd9395b074b12afe5c10ab46be247",
+  "did": "observed_unverifiable_claim",
+  "this": "doc-audit:Santo-Andre-Laboratory/DOCS:always-on-lab-claims-unverifiable-ledger-paused",
+  "when": "2026-08-30T23:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "pending_completion",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "source": "lab_doc_drift_audit",
+  "run_id": "DRIFT-AUDIT-001",
+  "finding_id": "GHOST-001",
+  "severity": "high",
+  "drift_class": "ghost",
+  "subject_repo": "Santo-Andre-Laboratory/DOCS",
+  "subject_revision": "958b9ec",
+  "claim": "15_LAB_CLOCK.md, 16_LAB_PRODUCTION_RUNBOOK.md and 17_LAB_FOUNDERS_GUIDE.md describe a Lab that runs continuously: clock daemon keeping a synchronized ruler, executor consuming the queue, and the ledger as the live source of custody.",
+  "observed": "Supabase project ipfbjwhnhgbxoynqmfxz (santoandre.database, eu-west-1) reports status INACTIVE and SQL execution times out, so neither the operating claims nor the ledger's current contents can be verified from here. No evidence of failure either: the state is unknown, not false. Registration of these findings into public.logline_acts is blocked until the project is restored.",
+  "evidence_refs": [
+    "logs/supabase_project_status.txt",
+    "15_LAB_CLOCK.md:254-260",
+    "16_LAB_PRODUCTION_RUNBOOK.md"
+  ],
+  "registration_note": "Candidate material, not admitted truth. No documentation was modified by this audit. status stays pending_completion because no ledger write has occurred.",
+  "ledger_target": "public.logline_acts@ipfbjwhnhgbxoynqmfxz",
+  "ledger_state": "unwritten",
+  "pending_reason": "ledger_unreachable:supabase_project_inactive",
+  "when_modes": {
+    "registered_at": "2026-08-30T23:00:00Z",
+    "observed_at": "2026-08-30T23:00:00Z"
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "ghost"
+  ],
+  "hashes": {
+    "tuple_hash": "6917cda2513e5862dda26f0c7952ab476cb4d8765fd7ce2e44c843781b1a4f60",
+    "content_hash": "cc2a72ff7016f5e817514e5e301d9dff1fa4bbf510a2503c543d974cacc7180a",
+    "algorithm": "sha256"
+  },
+  "id": "cc2a72ff7016f5e817514e5e301d9dff1fa4bbf510a2503c543d974cacc7180a"
+}

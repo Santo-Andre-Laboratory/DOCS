@@ -1,0 +1,30 @@
+# devin knowledge base listing captured 2026-08-30T23:00Z
+
+Found 24 knowledge note(s):
+
+- id="note-danvoulez-ENTERPRISE-AGENTS-167cf425-autogen" name="Auto-generated  (v3.1) index of danvoulez/ENTERPRISE-AGENTS" author=user chars=1902 scope="when working in repo danvoulez/ENTERPRISE-AGENTS"
+- id="note-LogLine-Foundation-canon-88c76e74-autogen" name="Auto-generated  (v3.1) index of LogLine-Foundation/canon" author=user chars=1127 scope="when working in repo LogLine-Foundation/canon"
+- id="note-LogLine-Foundation-engine-ae54619c-autogen" name="Auto-generated  (v3.1) index of LogLine-Foundation/engine" author=user chars=2004 scope="when working in repo LogLine-Foundation/engine"
+- id="note-LogLine-Foundation-Ethics-is-Efficient-1701ae66-autogen" name="Auto-generated  (v3.1) index of LogLine-Foundation/Ethics-is-Efficient" author=user chars=2013 scope="when working in repo LogLine-Foundation/Ethics-is-Efficient"
+- id="note-LogLine-Foundation-Security-OS-for-Agents-a0c569ce-autogen" name="Auto-generated  (v3.1) index of LogLine-Foundation/Security-OS-for-Agents" author=user chars=2061 scope="when working in repo LogLine-Foundation/Security-OS-for-Agents"
+- id="note-LogLine-Foundation-What-Runs-Natively-Above-Software-5f35b311-autogen" name="Auto-generated  (v3.1) index of LogLine-Foundation/What-Runs-Natively-Above-Software" author=user chars=2233 scope="when working in repo LogLine-Foundation/What-Runs-Natively-Above-Software"
+- id="note-Santo-Andre-Laboratory-ATLAS-3e67c44a-autogen" name="Auto-generated  (v3.1) index of Santo-Andre-Laboratory/ATLAS" author=user chars=2014 scope="when working in repo Santo-Andre-Laboratory/ATLAS"
+- id="note-Santo-Andre-Laboratory-CORPUS-c4d8c3b8-autogen" name="Auto-generated  (v3.1) index of Santo-Andre-Laboratory/CORPUS" author=user chars=1928 scope="when working in repo Santo-Andre-Laboratory/CORPUS"
+- id="note-3f8847212159438cbc29e99ca9f1d865" name="Lab Activation States" author=user chars=964 scope="When evaluating whether a record can activate a process"
+- id="note-b454d6c718874f00b491ef974064c55f" name="Lab Content vs Envelope" author=user chars=996 scope="When deciding whether a record is content, envelope, effect, evidence, or projection"
+- id="note-b2a75722fac344e299156e6e211c690a" name="Lab Devin Boundary" author=user chars=578 scope="When Devin produces output, code, reports, or candidates"
+- id="note-a4473db623994390a7815dc44bcc9a58" name="Lab Doctrine" author=user chars=1103 scope="auto"
+- id="note-1e4b0e06b62d41bdaee943283e18b3d9" name="Lab External References" author=user chars=773 scope="When consulting external standards or references"
+- id="note-1d4e0fcfa35d465eb20e4b133608024b" name="Lab Field Completion Rules" author=user chars=921 scope="When checking if a record is complete enough to activate"
+- id="note-203775d3aac04cb8b012f5eef87a8d0b" name="Lab Formal Foundations" author=user chars=889 scope="When reasoning about LogLine semantics, Act shape, Ghost, Receipt, or institutional consequence"
+- id="note-00af44153c574dcfa010d5391b7fe33f" name="Lab No Fake Green" author=user chars=562 scope="When writing documentation, reports, or claiming completion"
+- id="note-9f1ac36ead6949ceb10a150e8fbdf0ab" name="Lab Process Catalog" author=user chars=1534 scope="When activating, evaluating, or referencing a Lab process contract"
+- id="note-3ea33469612543829a5c88d80fe6914e" name="Lab Research Method" author=user chars=974 scope="When running experiments, research tasks, or agent autonomy work"
+- id="note-fe44bc0017c940838ec9b3e961860133" name="Lab Run Folder Standard" author=user chars=780 scope="When creating experiment runs, run folders, or organizing research output"
+- id="note-ba247e899756475ab50eace827acb7a0" name="Lab Security & Trust" author=user chars=1139 scope="When handling secrets, MCP servers, extensions, or security-sensitive operations"
+- id="note-12fa235c7f534eba9e9118b23688d318" name="Lab Structure" author=user chars=1313 scope="auto"
+- id="note-55a02ff1acaa4ffb9f7a5642b35b8bd1" name="Lab Terminology Transition" author=user chars=994 scope="auto"
+- id="note-c109566db36b41ab9937e4dd982b20ed" name="Lab Verification & Critique" author=user chars=812 scope="When verifying runs, critiquing results, or preparing daily briefs"
+- id="note-a194ccfcc6a34e0394f01be7d5048828" name="Lab Vision" author=user chars=1173 scope="auto"
+
+Call `get_knowledge_note` with `knowledge_id` to download the full body of a specific note to a file on the box.

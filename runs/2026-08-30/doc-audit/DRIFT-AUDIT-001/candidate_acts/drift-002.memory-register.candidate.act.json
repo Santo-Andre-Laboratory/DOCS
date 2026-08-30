@@ -1,0 +1,50 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin/438dd9395b074b12afe5c10ab46be247",
+  "did": "observed_doc_drift",
+  "this": "doc-audit:Santo-Andre-Laboratory/DOCS:09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:deprecated-process-listed-runnable",
+  "when": "2026-08-30T23:00:00Z",
+  "confirmed_by": "repo_file_evidence",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "pending_completion",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "source": "lab_doc_drift_audit",
+  "run_id": "DRIFT-AUDIT-001",
+  "finding_id": "DRIFT-002",
+  "severity": "high",
+  "drift_class": "stale_doc",
+  "subject_repo": "Santo-Andre-Laboratory/DOCS",
+  "subject_revision": "958b9ec",
+  "claim": "CURRENT_RUNNABLE_PROCESSES.md lists activate.devin_session.v1 as active under Runnable Now.",
+  "observed": "PROCESS_CATALOG.md marks activate.devin_session.v1 Deprecated (do not activate) and processes/devin-session.v1.md repeats the prohibition; activate.route_to_devin.v1, which supersedes it, is absent from the snapshot entirely. Snapshot generated_at is 2026-06-21T17:00:00Z.",
+  "evidence_refs": [
+    "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:17",
+    "09_processes/lab/PROCESS_CATALOG.md:65-71",
+    "09_processes/lab/processes/devin-session.v1.md:23-25",
+    "09_processes/lab/processes/route-to-devin.v1.md:137"
+  ],
+  "registration_note": "Candidate material, not admitted truth. No documentation was modified by this audit. status stays pending_completion because no ledger write has occurred.",
+  "ledger_target": "public.logline_acts@ipfbjwhnhgbxoynqmfxz",
+  "ledger_state": "unwritten",
+  "pending_reason": "ledger_unreachable:supabase_project_inactive",
+  "when_modes": {
+    "registered_at": "2026-08-30T23:00:00Z",
+    "observed_at": "2026-08-30T23:00:00Z"
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "stale_doc"
+  ],
+  "hashes": {
+    "tuple_hash": "89c599402f73f1431cf20255a1ff3fc5072251eaf98041c9994766a0e38bc684",
+    "content_hash": "900107570bb0528d1438cc3dcb624db68f73e7e2cb65988159d3e7ed7166aa55",
+    "algorithm": "sha256"
+  },
+  "id": "900107570bb0528d1438cc3dcb624db68f73e7e2cb65988159d3e7ed7166aa55"
+}

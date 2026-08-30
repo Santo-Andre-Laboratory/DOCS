@@ -1,0 +1,50 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin/438dd9395b074b12afe5c10ab46be247",
+  "did": "observed_doc_drift",
+  "this": "doc-audit:Santo-Andre-Laboratory/DOCS:00_STRUCTURE.md:index-and-file-count-stale",
+  "when": "2026-08-30T23:00:00Z",
+  "confirmed_by": "repo_file_evidence",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "pending_completion",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "source": "lab_doc_drift_audit",
+  "run_id": "DRIFT-AUDIT-001",
+  "finding_id": "DRIFT-007",
+  "severity": "medium",
+  "drift_class": "stale_doc",
+  "subject_repo": "Santo-Andre-Laboratory/DOCS",
+  "subject_revision": "958b9ec",
+  "claim": "00_STRUCTURE.md opens with '309 arquivos uteis. Sem .DS_Store. Sem lixo.' and maps the repo layers through 16_LAB_PRODUCTION_RUNBOOK.md.",
+  "observed": "Revision 958b9ec tracks 313 files in git, not 309. The map omits 17_LAB_FOUNDERS_GUIDE.md, HANDOFF.md, .gitignore, the root .devin/ directory and test_hello.txt; test_hello.txt contains the single word 'hello', which contradicts 'Sem lixo'.",
+  "evidence_refs": [
+    "00_STRUCTURE.md:3",
+    "00_STRUCTURE.md:9-24",
+    "test_hello.txt",
+    "logs/file_inventory.txt"
+  ],
+  "registration_note": "Candidate material, not admitted truth. No documentation was modified by this audit. status stays pending_completion because no ledger write has occurred.",
+  "ledger_target": "public.logline_acts@ipfbjwhnhgbxoynqmfxz",
+  "ledger_state": "unwritten",
+  "pending_reason": "ledger_unreachable:supabase_project_inactive",
+  "when_modes": {
+    "registered_at": "2026-08-30T23:00:00Z",
+    "observed_at": "2026-08-30T23:00:00Z"
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "stale_doc"
+  ],
+  "hashes": {
+    "tuple_hash": "10d360a23c33dbbe4a31a2c5be84336c89b9686b3cc3fd2e5dad68521dfb8ff7",
+    "content_hash": "fb72132a8488fdd2c15324884a82b2075a436ef052b9b13bc45da0092909b24c",
+    "algorithm": "sha256"
+  },
+  "id": "fb72132a8488fdd2c15324884a82b2075a436ef052b9b13bc45da0092909b24c"
+}

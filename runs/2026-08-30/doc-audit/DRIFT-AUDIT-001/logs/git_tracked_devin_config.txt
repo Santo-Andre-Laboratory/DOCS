@@ -1,0 +1,17 @@
+# git-tracked devin config files
+.devin/config.local.json
+CORPUS/.devin/REVIEW.md
+CORPUS/.devin/config.json
+CORPUS/.devin/config.local.json.example
+CORPUS/.devin/instructions.md
+CORPUS/.devin/rules/canon-boundary.md
+CORPUS/.devin/rules/devin-boundary.md
+CORPUS/.devin/rules/lab-law.md
+CORPUS/.devin/rules/no-fake-green.md
+CORPUS/.devin/rules/research-method.md
+CORPUS/.devin/rules/security.md
+CORPUS/.devin/setup.sh
+
+root .devin/config.local.json keys:
+ mcpServers.devin-platform.url = https://mcp.devin.ai/mcp
+ mcpServers.devin-platform.headers.Authorization = <REDACTED prefix=Bearer cog_ len=63>

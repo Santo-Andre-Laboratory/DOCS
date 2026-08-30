@@ -1,0 +1,49 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin/438dd9395b074b12afe5c10ab46be247",
+  "did": "observed_doc_drift",
+  "this": "doc-audit:Santo-Andre-Laboratory/DOCS:15_LAB_CLOCK.md:files-section-references-nonexistent-paths",
+  "when": "2026-08-30T23:00:00Z",
+  "confirmed_by": "repo_file_evidence",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "pending_completion",
+  "json_canonicalization": "jcs-rfc8785",
+  "process": "activate.memory_register.v1",
+  "process_class": "content",
+  "kind": "memory",
+  "source": "lab_doc_drift_audit",
+  "run_id": "DRIFT-AUDIT-001",
+  "finding_id": "DRIFT-005",
+  "severity": "high",
+  "drift_class": "invented_wiring",
+  "subject_repo": "Santo-Andre-Laboratory/DOCS",
+  "subject_revision": "958b9ec",
+  "claim": "15_LAB_CLOCK.md Files section lists crates/lab-clock/src/lib.rs, crates/lab-clock/src/time.rs, crates/lab-clock/src/ruler.rs, cli/src/commands/clock.rs, cli/src/commands/executor.rs, CORPUS/configs/lab-clock.env.template and CORPUS/configs/launchd/com.minilab.lab-{clock,executor}.plist.",
+  "observed": "None of these paths exist. CORPUS/configs contains only agent-plugin/; there is no launchd directory, no crates/ tree and no cli/ tree in the repo. The same document's Current implementation status section says all clock and executor code lives in cli/src/main.rs, contradicting the module layout it lists. No repository, commit or hash is cited for the CLI source.",
+  "evidence_refs": [
+    "15_LAB_CLOCK.md:214-223",
+    "15_LAB_CLOCK.md:262-274",
+    "logs/path_existence_checks.txt"
+  ],
+  "registration_note": "Candidate material, not admitted truth. No documentation was modified by this audit. status stays pending_completion because no ledger write has occurred.",
+  "ledger_target": "public.logline_acts@ipfbjwhnhgbxoynqmfxz",
+  "ledger_state": "unwritten",
+  "pending_reason": "ledger_unreachable:supabase_project_inactive",
+  "when_modes": {
+    "registered_at": "2026-08-30T23:00:00Z",
+    "observed_at": "2026-08-30T23:00:00Z"
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "invented_wiring"
+  ],
+  "hashes": {
+    "tuple_hash": "ca125e77f6e353ab46b6d3f69231a95d97493f6a9bdd3d65792b3e171465234d",
+    "content_hash": "c1025e77802ad1d2fcfcaeacf9fd29f134c3c12745e080327a87995aa7ff72b4",
+    "algorithm": "sha256"
+  },
+  "id": "c1025e77802ad1d2fcfcaeacf9fd29f134c3c12745e080327a87995aa7ff72b4"
+}
