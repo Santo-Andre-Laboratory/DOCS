@@ -1,0 +1,103 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-c1011832b7a144a7b4b3626c6e936059",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-08-31",
+  "when": "2026-08-31T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "session": "devin-c1011832b7a144a7b4b3626c6e936059",
+  "playbook": "lab_morning_brief",
+  "skills_invoked": [
+    "lab-read-first",
+    "lab-critic"
+  ],
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-08-31.md",
+  "observation_window": "2026-08-30T13:00:00Z/2026-08-31T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_state": "project ipfbjwhnhgbxoynqmfxz reports status INACTIVE and execute_sql fails with connection timeout, measured twice inside this window by two other producers holding Supabase MCP tools (DRIFT-AUDIT-001/logs/supabase_project_status.txt at 2026-08-30T23:00Z and 10_research/Synthesis.md at 2026-08-31T09:02Z); from this session getent hosts returns no result (exit 2), the REST endpoint returns HTTP 000 and mcp_tool list_servers reports no MCP servers",
+  "ledger_query_reason": "the ledger is paused, not lost; in-window Act movement is unknown, not zero",
+  "evidence_surfaces": [
+    "git (fresh clones of all four repos; fetch --all; log --all --since/--until over every remote branch; for-each-ref by committerdate; diff-tree per in-window commit; ls-remote --heads/--tags; git archive of four branches into /tmp)",
+    "github_api via gh (pulls?state=all with open/merged/closed counts; api pulls/{68,69,70}/reviews; api issues/{68,69,70}/comments; api commits/{3b55779,6cd0b7c,1d1c697}/check-runs)",
+    "devin_automation_manage list + get on auto-0ab89ae8, auto-8b82c1aa, auto-ea47f2ec; devin_session_interact get on devin-438dd939... (403); devin_schedule_manage list (403); devin_session_search (403); list_integrations (Supabase MCP installed + enabled, org scope, pause/restore advertised); mcp_tool list_servers (none in this session)",
+    "node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs over the 17 candidate Acts added by the three in-window commits and over the 12 candidate Acts of the 2026-08-23 Sunday audit run, all from git archive copies under /tmp; --fill plus a verify pass over this brief's own two records",
+    "the two in-window artifacts themselves (DRIFT-AUDIT-001/README.md + logs, 10_research/Synthesis.md) read from their branches",
+    "getent hosts + curl against the ledger REST endpoint",
+    "the shared automation scratchpad directory lab_morning_briefs/ (29 files) compared against the 33 brief artifacts in git"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "in_window_commits": [
+    "3b55779 2026-08-30T13:09:25Z DOCS morning brief projection 2026-08-30 (PR #68)",
+    "6cd0b7c 2026-08-30T23:10:51Z DOCS DRIFT-AUDIT-001 doc drift audit run folder (PR #69)",
+    "1d1c697 2026-08-31T09:06:50Z DOCS weekly research synthesis projection candidate (PR #70)"
+  ],
+  "in_window_prs": [
+    "DOCS #68 opened 2026-08-30T13:09:58Z",
+    "DOCS #69 opened 2026-08-30T23:11:19Z",
+    "DOCS #70 opened 2026-08-31T09:07:16Z"
+  ],
+  "in_window_run_folders": 1,
+  "in_window_candidate_acts": 17,
+  "verifier_result_in_window": "16 of 17 receipt OK; the single failure is 10_research/Synthesis.candidate.act.json (json_canonicalization undefined, no hashes object, no id)",
+  "pr_totals": "70 open / 0 merged / 0 closed all-time in DOCS; reviews on #68, #69 and #70 are 0 each; the only comment on each is devin-ai-integration[bot] boilerplate",
+  "main_head": "958b9ec unchanged since 2026-06-21 (71 days); still a single-commit branch; 71 remote heads; 0 tags; visibility public",
+  "other_repos_unchanged": "PROJECTIONS e12f6cb (2026-06-22), AUTOMATION 9b16775 (2026-06-21), ATLAS d3e1e57 (2026-06-16); no in-window commit on any branch of any of the three",
+  "card_1_movement_loop_restarted": {
+    "claim": "the loop restarted after the longest recorded silence, and the previous cycle's falsifiable prediction resolved in the affirmative",
+    "producers": "three, each on its own branch: the 08-30 brief at 13:09Z, the DRIFT-AUDIT-001 run folder at 23:10Z, the weekly research synthesis at 2026-08-31T09:06Z",
+    "prediction_resolved": "the 08-30 brief predicted the unattributed Sunday ~23:0x doc-audit lineage would either produce that night or be shown to have stopped with the daily loop; it produced at 2026-08-30T23:10:51Z, so the lineage is regular and still unattributed",
+    "shape_fork_resolved_on_sunday_side": "re-measured first-hand with the pinned verifier: the 2026-08-23 Sunday run (62fa059) fails 0/12 while the 2026-08-30 run passes 14/14, and the fix reached the lineage with no review, check or gate observing it",
+    "run_folder_conventions": "DRIFT-AUDIT-001 is the first DOCS run folder at the repo-root runs/ path following RUN_FOLDER_STANDARD (README, candidate_acts/, admission/, logs/, trace/, deterministic regenerators) rather than the Monday lineage's CORPUS/audit/runs/ path; two conventions coexist and neither is declared canonical"
+  },
+  "card_2_blocker_paused_ledger": {
+    "claim": "one paused Supabase project is the entire ledger gap, and it has a single owner and a one-step fix",
+    "probe_1": "runs/2026-08-30/doc-audit/DRIFT-AUDIT-001/logs/supabase_project_status.txt captured 2026-08-30T23:00Z: list_projects reports ipfbjwhnhgbxoynqmfxz (santoandre.database, eu-west-1, Postgres 17.6.1.127) with status INACTIVE; execute_sql on public.logline_acts fails with Connection terminated due to connection timeout",
+    "probe_2": "10_research/Synthesis.md section 2 captured 2026-08-31T09:02Z: get_project reports INACTIVE and four calls (execute_sql x3, list_tables x1) each fail with the same timeout",
+    "capability_present": "list_integrations reports the Supabase MCP server is_installed true, is_enabled true, installation_scope org, and its marketplace entry advertises pause and restore",
+    "consequence": "every process whose evidence obligation resolves against public.logline_acts stays at pending_completion by contract, including the 17 candidates produced in this window",
+    "nothing_can_fail": "0 reviews on #68/#69/#70, 0 merges, 0 closures all-time, 0 check-runs on 3b55779/6cd0b7c/1d1c697, 0 .github/workflows directories and 0 tags in all four repos",
+    "control_plane_misaddressed": "auto-c702967b, auto-81f4d931 and auto-cb850409 still filter repository.full_name eq Santo-Andre-Laboratory/CORPUS, which is HTTP 404 because the corpus is the CORPUS/ directory inside DOCS, so the three PRs opened in this window produced zero verification fires; auto-ea47f2ec's prompt still calls !lab_doc_audit, which no playbook defines; 13 files still carry hyphenated !lab-... references"
+  },
+  "card_3_ghost_cross_lineage_blindness": {
+    "claim": "the lineages cannot see each other, and this window contains a concrete false repo-state claim caused by it",
+    "instance": "10_research/Synthesis.md (2026-08-31T09:06Z) states that no runs/ directory exists in this repository and that git log --since=2026-08-24 shows zero commits, ten hours after 6cd0b7c added runs/2026-08-30/doc-audit/DRIFT-AUDIT-001/ on another branch; both statements are true of main (git log --since=2026-08-24 origin/main returns 0) and false of the repository as a whole",
+    "ghost_not_coerced": "it is not written down whether artifacts on unmerged branches are Lab material at all; if they are, the synthesis's repo-side claims were wrong and each new producer will repeat the error; if they are not, all 33 brief artifacts, both audit lineages and all 17 in-window candidates are outside Lab memory; nothing in the corpus discriminates the two readings and no session can settle it",
+    "shape_fork_migrated": "the Sunday audit lineage now passes 14/14, but 10_research/Synthesis.candidate.act.json created 2026-08-31T09:06Z fails the pinned verifier on the same three counts the Sunday lineage failed on 08-23; three producers, three shapes, and the vendored verifier runs in no check anywhere",
+    "attribution_ghost_narrowed": "devin_session_interact get on devin-438dd939... returns 403 Unauthorized, devin_schedule_manage list returns 403 org.schedules.manage and devin_session_search returns 403 as before; all six automations report MCP servers (none) and none has been updated since June, while both in-window Supabase probes required that server. Inference, not evidence: those two producers were not started by any of the six readable automations",
+    "two_memory_surfaces": "git now holds 33 brief artifacts and the shared scratchpad 29; neither is declared canonical"
+  },
+  "carried_state": {
+    "credential_on_public_main": "DOCS/.devin/config.local.json still tracked on main, blob fafe705fa80330bd8e43829d6aac1464a40e8723, byte-identical for a sixteenth consecutive brief; .gitignore on main contains only two .DS_Store entries; independently registered this window as DRIFT-012 severity critical by PR #69; no value printed, copied, rotated or deleted by this session",
+    "ledger_cold": "unreachable in every cycle that has measured it (about 30 consecutive briefs), now with a named cause rather than a symptom",
+    "documented_ledger_contradiction": "13_DEVIN_WEB_LAB_INTEGRATION.md on main names public.lab_log as the single ledger and public.logline_acts as canonical in the same file; registered again this window as DRIFT-001 (high) by PR #69 and still unfixed on main, not silently corrected here",
+    "lab_pulse_green_and_mute": "auto-8b82c1aa reports its last invocation 2026-08-31T12:00:12Z succeeded, fires every 6h and has produced zero observable artifacts ever; its prompt clones lab-bootstrap and calls !war_room while the live macro is !lab_war_room"
+  },
+  "decisions_for_dan": [
+    "resume Supabase project ipfbjwhnhgbxoynqmfxz or declare the ledger intentionally cold in writing: it is INACTIVE, measured twice in this window by two independent sessions, it is the whole of playbook step 2 and the reason 17 fresh candidates sit at pending_completion, and it is the only blocker here with a single-step fix that no agent may perform",
+    "declare whether unmerged-branch artifacts are Lab material and act on it: if they are, land the 70-PR backlog so lineages read the same tree and pick one run-folder convention (runs/ versus CORPUS/audit/runs/) and one continuity surface (git versus scratchpad); if they are not, say so and the daily loop should stop committing",
+    "install the already-vendored verify-receipt.mjs as the org's first CI check over **/*.act.json, which would have flagged 10_research/Synthesis.candidate.act.json this morning; also still open: rotate the mcp.devin.ai bearer token and untrack .devin/config.local.json (16th cycle, public repo, now DRIFT-012 critical), repair the control-plane addressing (CORPUS 404 to DOCS, !lab_doc_audit to !lab_doc_drift_audit, the hyphenated references), and fix or disable auto-8b82c1aa"
+  ],
+  "external_consequences_created": "none",
+  "admission_claimed": false,
+  "AUX_notes": "Morning brief projection candidate for 2026-08-31. Projection, not authority: if it diverges from public.logline_acts, the projection is wrong. The ledger was not queried because project ipfbjwhnhgbxoynqmfxz is paused, so in-window Act movement is unknown, not zero. The window is the first non-empty one in a week: three producers, one resolved prediction, one resolved shape fork, one new false repo-state claim caused by never-merged branches.",
+  "hashes": {
+    "tuple_hash": "d1f249cbc82f4223f4cce72d429f0145fba08f75bfc8f1982209e630853e3121",
+    "content_hash": "5c289e4532c97a0c7ed1e73df007062ee13f82fb455eaff7c0370339f5734af8",
+    "algorithm": "sha256"
+  },
+  "id": "5c289e4532c97a0c7ed1e73df007062ee13f82fb455eaff7c0370339f5734af8"
+}
