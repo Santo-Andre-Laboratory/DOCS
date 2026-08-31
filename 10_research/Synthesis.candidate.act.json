@@ -1,0 +1,96 @@
+{
+  "who": "devin",
+  "did": "proposed",
+  "this": "santo-andre.weekly-research-synthesis.2026-08-31",
+  "when": "2026-08-31T09:02:00Z",
+  "confirmed_by": "repo:Santo-Andre-Laboratory/DOCS@958b9ec;file:10_research/Synthesis.md;supabase_project_status:ipfbjwhnhgbxoynqmfxz=INACTIVE",
+  "if_ok": "register as projection candidate once activate.projection_build.v1 exists and the ledger is readable",
+  "if_doubt": "hold as memory-register material and keep ghosts G-01..G-03 open; no front progress may be claimed",
+  "if_not": "archive as non-executable synthesis and reopen after the ledger is restored",
+  "status": "candidate",
+  "synthesis": {
+    "kind": "weekly_research_synthesis",
+    "process": "activate.projection_build.v1",
+    "process_status": "draft",
+    "activation_state": "pending_completion",
+    "window_start": "2026-08-24T09:02:00Z",
+    "window_end": "2026-08-31T09:02:00Z",
+    "ledger": "public.logline_acts@ipfbjwhnhgbxoynqmfxz",
+    "ledger_readable": false,
+    "acts_read": 0,
+    "evidence_base": [
+      "repo:Santo-Andre-Laboratory/DOCS@958b9ec",
+      "10_research/01_RESEARCH_PROFILE.act.json",
+      "10_research/02_RESEARCH_MILESTONES.act.json",
+      "10_research/03_SHORT_TERM_ACTIONS.act.json",
+      "10_research/fronts/*/profile.md",
+      "10_research/fronts/pre-ghost-immune-recognition/EXP-001.candidate.act.json"
+    ],
+    "fronts_observed": 10,
+    "experiment_cards_present": 1,
+    "run_folders_present": 0,
+    "verifications_present": 0,
+    "critiques_present": 0,
+    "ghosts": [
+      {
+        "id": "G-01",
+        "this": "ghost.weekly-front-movement-unknown.2026-08-31",
+        "doubt": "Per-front movement in the window cannot be determined: ledger unreadable and repo unchanged since 2026-06-21. Repo silence is not ledger silence."
+      },
+      {
+        "id": "G-02",
+        "this": "ghost.research-profile-admission-unknown.2026-08-31",
+        "doubt": "Admission state of santo-andre.research-profile.v1 is unknown, so the dependent candidate chain may still be frozen per its own if_doubt."
+      },
+      {
+        "id": "G-03",
+        "this": "ghost.exp-001-outcome-unknown.2026-08-31",
+        "doubt": "pre-ghost-immune-recognition/EXP-001 has a card but no run folder, score, replay hash, verification, or critique in the repo; outcome is doubt."
+      }
+    ],
+    "blockers": [
+      {
+        "id": "B-01",
+        "severity": "hard",
+        "this": "supabase project ipfbjwhnhgbxoynqmfxz is INACTIVE; four query attempts timed out",
+        "owner": "dan"
+      },
+      {
+        "id": "B-02",
+        "severity": "medium",
+        "this": "activate.projection_build.v1 has no contract document under 09_processes/lab/processes/"
+      },
+      {
+        "id": "B-03",
+        "severity": "medium",
+        "this": "no run folders exist; activate.research_experiment.v1 reported as experiment_worker_not_started"
+      },
+      {
+        "id": "B-04",
+        "severity": "medium",
+        "this": "research chain composes by name string, not content_hash, contrary to the root law"
+      }
+    ],
+    "next_experiments": [
+      "restore ledger and re-run synthesis (precondition, not an experiment)",
+      "pre-ghost-immune-recognition/EXP-001 (ST06, lane A, card already complete)",
+      "if-doubt-as-engine first card (ST02, lane A, card missing)",
+      "ghost-records first card (ST03, lane A, card missing; G-01..G-03 are candidate fixtures)",
+      "projection-lies-and-rebuild-tests first card (ST08, lane C; rebuild this synthesis from the ledger and compare hashes)"
+    ],
+    "non_claims": [
+      "This synthesis is not a projection of the ledger; it read zero acts.",
+      "No front is claimed to have advanced or stalled during the window.",
+      "Devin output is candidate material, not admitted truth.",
+      "Hashes are absent because the ledger and canonicalizer were not reachable."
+    ]
+  },
+  "research": {
+    "profile_ref": "santo-andre.research-profile.v1",
+    "milestone_ref": "santo-andre.research-milestones.v1",
+    "short_term_action_ref": "santo-andre.short-term-actions.v1"
+  },
+  "law": {
+    "shape": "flat_nine_slots_plus_aux"
+  }
+}
