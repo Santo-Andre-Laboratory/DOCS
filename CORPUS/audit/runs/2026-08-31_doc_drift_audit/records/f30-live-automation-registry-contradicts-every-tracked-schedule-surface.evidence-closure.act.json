@@ -1,0 +1,52 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "dd47362b289aefe7320505eff60ad7484a250184650b8298a1c0f08a0d308a25",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-08-31T17:00:00Z",
+  "completed_at": "2026-08-31T17:00:00Z",
+  "subject_ref": "dd47362b289aefe7320505eff60ad7484a250184650b8298a1c0f08a0d308a25",
+  "idempotency_key": "evclose-2026-08-31-f30-live-automation-registry-contradicts-every-tracked-schedule-surface",
+  "evidence_closure": {
+    "input_record_hash": "dd47362b289aefe7320505eff60ad7484a250184650b8298a1c0f08a0d308a25",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-08-31T17:00:00Z",
+    "completed_at": "2026-08-31T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "live Devin Web automation registry, 2026-08-31 (devin_automation_manage list -> 'Total: 6'), and per-automation get for auto-ea47f2ec2cbe4c83aa4c2253956ac634, auto-0ab89ae8e202422aa600b9b66d0a222b, auto-8b82c1aa14ad46738db75766eb47eb85, auto-cb85040954fa496f8e2d15e752c15601, auto-c702967bb2f84525b5bbd008c05ef4bc, auto-81f4d9313f634a21a07678a78ff8fbc8",
+      "CORPUS/devin/schedules/weekly_doc_drift_audit.schedule.json:2-8",
+      "CORPUS/devin/schedules/daily_morning_brief.schedule.json:2-8",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:239-241",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:245 ('Create the following 9 automations') and :249-253",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:288-295 (five documented schedules, none at the live times)",
+      "CORPUS/.devin/rules/devin-boundary.md:11",
+      "CORPUS/.devin/rules/devin-boundary.md:13",
+      "each automation DOES carry a max_acu_limit and an invocation window in the live registry (15/10/5 ACU and 1-per-week / 1-per-day / 4-per-day), so the budget requirement is met in the live layer — the defect is that no tracked surface records it"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f30-live-automation-registry-contradicts-every-tracked-schedule-surface.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "dd47362b289aefe7320505eff60ad7484a250184650b8298a1c0f08a0d308a25"
+    },
+    "verification_basis": "External + internal: the live automation registry read on 2026-08-31 compared with the tracked schedule JSONs and doc 13 at Santo-Andre-Laboratory/DOCS@958b9ec. This is the registry-level statement that F27 could only infer from firing times; devin_schedule_manage remains HTTP 403 (org.schedules.manage not held), so the classic-schedules surface is still unenumerated and nothing is asserted about it."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "f892124e33f00d78ac6b1cb363182cff769781b76844b04a58174de6406ba677",
+    "content_hash": "b1df734cee35bbe650016ab3b819f4430c4cee004d6c791776fa64ac3c190189"
+  },
+  "id": "b1df734cee35bbe650016ab3b819f4430c4cee004d6c791776fa64ac3c190189"
+}

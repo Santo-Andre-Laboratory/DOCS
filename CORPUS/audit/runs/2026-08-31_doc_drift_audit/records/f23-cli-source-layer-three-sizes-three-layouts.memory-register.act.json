@@ -1,0 +1,55 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "The `lab` CLI source layer is described with three incompatible sizes and three incompatible layouts",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-31T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "medium",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-31_doc_drift_audit",
+    "finding_slug": "f23-cli-source-layer-three-sizes-three-layouts",
+    "drift_type": "internal contradiction / claim without evidence",
+    "severity": "medium",
+    "expected": "The CLI is doctrine-critical (17_LAB_FOUNDERS_GUIDE.md:162 calls it the ONLY thing that writes to `logline_acts`), so the docs that describe its source should agree on that source's shape and size.",
+    "found": "Three mutually exclusive sizes are given for the same single file: `~/cli/src/main.rs` (1684 lines) at 06_CLI_FOUNDERS_GUIDE.md:114, `src/main.rs` (1899 lines) at 02_UNIVERSAL_INBOX_V2.md:105, and `~/cli/src/main.rs` (~3200 lines) at 17_LAB_FOUNDERS_GUIDE.md:162,882. Three layouts are also given: one file (06_CLI_FOUNDERS_GUIDE.md:14, 15_LAB_CLOCK.md:264, HANDOFF.md:9-45), a workspace of crates plus command modules (15_LAB_CLOCK.md:216-220), and a further split with a separate `lab-acp` binary (14_LAB_ACP_AGENT_PLAN.md:252-257). At most one description can be current.",
+    "evidence_refs": [
+      "06_CLI_FOUNDERS_GUIDE.md:14",
+      "06_CLI_FOUNDERS_GUIDE.md:114",
+      "02_UNIVERSAL_INBOX_V2.md:105",
+      "17_LAB_FOUNDERS_GUIDE.md:162",
+      "17_LAB_FOUNDERS_GUIDE.md:882",
+      "15_LAB_CLOCK.md:216-220",
+      "15_LAB_CLOCK.md:264",
+      "14_LAB_ACP_AGENT_PLAN.md:252-257",
+      "HANDOFF.md:9-45"
+    ],
+    "counter_evidence_refs": [
+      "working tree at 958b9ec: no `cli/`, `src/`, `crates/` or `lab-acp/` path is tracked (`git ls-files | grep -c main.rs` -> 0)"
+    ],
+    "confirmed": true,
+    "note": "New this week. This is the CONFIRMED part of Ghost F5, carved out and upgraded: F5 stays a Ghost because individual `src/main.rs:NNN` citations may well be accurate in the CLI repo, but the sizes and layouts here contradict EACH OTHER inside this repo, which no external repo can reconcile. Verified from the 2026-08-23 daily lineage's D-06, whose per-line references were re-read here; the mirror-completeness half of that lineage's D-09 is NOT carried (see README negative results). Register-only: the audit does not decide which size is current.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "f2283edbf1ccc6bb82bc332c5e7c05f0da879e00262102f27064c801fea4cfca",
+    "content_hash": "2ea66862cb4d3be270aad6bf203318a3dac82099fcec4562195946b103040e03"
+  },
+  "id": "2ea66862cb4d3be270aad6bf203318a3dac82099fcec4562195946b103040e03"
+}

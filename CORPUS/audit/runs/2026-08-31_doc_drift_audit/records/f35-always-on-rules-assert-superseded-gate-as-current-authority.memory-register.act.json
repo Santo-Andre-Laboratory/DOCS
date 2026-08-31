@@ -1,0 +1,53 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "Always-on rule files make the ActGraph-era Gate the current admission authority",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-31T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "medium",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-31_doc_drift_audit",
+    "finding_slug": "f35-always-on-rules-assert-superseded-gate-as-current-authority",
+    "drift_type": "superseded terminology asserted as current authority",
+    "severity": "medium",
+    "expected": "12_TERMINOLOGY_TRANSITION.md:28-31 supersedes the Gate: the current terms are 'activation boundary' / 'process contract evaluator', and the path is 'register -> evaluate -> activate', explicitly replacing 'Candidate -> Gate -> Act'.",
+    "found": "CORPUS/.devin/rules/canon-boundary.md:14-15 — an always-on rule file, loaded into every session in this repo — states 'Devin output is always candidate until it passes the Gate' and 'Only the Gate admits consequence'. CORPUS/.devin/instructions.md:34,37 and CORPUS/.devin/REVIEW.md:10 repeat it. No tracked file defines a current Gate component, and PROCESS_CATALOG.md/FIELD_COMPLETION_RULES.md define admission through process contracts and activation states instead.",
+    "evidence_refs": [
+      "CORPUS/.devin/rules/canon-boundary.md:14-15",
+      "CORPUS/.devin/instructions.md:34",
+      "CORPUS/.devin/instructions.md:37",
+      "CORPUS/.devin/REVIEW.md:10",
+      "12_TERMINOLOGY_TRANSITION.md:28",
+      "12_TERMINOLOGY_TRANSITION.md:31"
+    ],
+    "counter_evidence_refs": [
+      "the rules' intent (no auto-admit; Devin output is candidate) is doctrinally correct and matches 09_processes/lab/PROCESS_CATALOG.md — only the authority it names is superseded, which is why this is terminology drift and not a policy defect",
+      "12_TERMINOLOGY_TRANSITION.md:33 keeps 'Gate' as a *component* name inside Lab core, so the term is not banned outright; asserting it as the admitting authority is what conflicts"
+    ],
+    "confirmed": true,
+    "note": "New to this lineage this week, independently re-verified from the daily lineage's DRIFT-010. It is the highest-reach instance of ActGraph-era terminology left in the repo, because .devin/rules/ is injected into every session automatically — the same reach argument as F26's lab-law.md pointers. Register-only.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "1df32388d14a443083982ebb100eb48ca2069c93f1697217d5d54bd881ec5c75",
+    "content_hash": "47d73dca18bc631463b01b76630cfef25b83af81f2d4e9e4e0b56bc7f88f50a5"
+  },
+  "id": "47d73dca18bc631463b01b76630cfef25b83af81f2d4e9e4e0b56bc7f88f50a5"
+}

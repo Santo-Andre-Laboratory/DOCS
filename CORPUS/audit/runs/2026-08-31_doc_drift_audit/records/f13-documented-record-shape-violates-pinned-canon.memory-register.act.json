@@ -1,0 +1,52 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "The documented Lab record shape (nested `when` object, nested `AUX:` map, no `id`/`hashes`/`receipt_version`) is not a conformant `logline.receipt.v0`",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-31T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "high",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-31_doc_drift_audit",
+    "finding_slug": "f13-documented-record-shape-violates-pinned-canon",
+    "drift_type": "contradiction with pinned canon / unrunnable documented shape",
+    "severity": "high",
+    "expected": "CORPUS/.devin/rules/canon-boundary.md (trigger: always_on) and the pinned schema external/LogLine-Foundation/conformance/schemas/logline.receipt.v0.schema.json:33-41,56-62 require nine FLAT STRING slots, AUX as TOP-LEVEL fields, plus `receipt_version`, `json_canonicalization`, `hashes` and `id`. 'No tenth slot — rich structure goes in AUX fields, not inside slots as objects.'",
+    "found": "The process layer documents the opposite: memory-register.v1.md:44-51 specifies `when:` as an object with `required_modes: [registered_at]`, REGISTER_DOCTRINE.md:14-27 lists `AUX` as a tenth stable slot, and the worked examples author records with a nested `AUX:` map and no `id`/`hashes`/`receipt_version`. A record authored literally from those docs fails the reference verifier (external/LogLine-Foundation/conformance/tools/verify-receipt.mjs). The schema additionally FORBIDS top-level `result`/`evidence`/`transport`, which the documented evidence-closure examples do not honour.",
+    "evidence_refs": [
+      "09_processes/lab/processes/memory-register.v1.md:44-51",
+      "09_processes/lab/REGISTER_DOCTRINE.md:14-27",
+      "09_processes/lab/examples/devin-session.complete.md:21"
+    ],
+    "counter_evidence_refs": [
+      "CORPUS/.devin/rules/canon-boundary.md:7-11",
+      "external/LogLine-Foundation/conformance/schemas/logline.receipt.v0.schema.json:33-41",
+      "external/LogLine-Foundation/conformance/schemas/logline.receipt.v0.schema.json:50-62",
+      "external/LogLine-Foundation/conformance/tools/verify-receipt.mjs:40-104"
+    ],
+    "confirmed": true,
+    "note": "New in this lineage this week, and self-implicating: records emitted by this lineage up to 2026-08-03 used the documented (non-conformant) shape. From this run on, the lineage emits canon shape; prior records are left untouched as historical material. Register-only — the fix (rewriting the contracts' completion modes as AUX over a flat `when` slot, and adding the verifier to CI) needs an owner.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "dfb64ae1689cd9b7a98816d76514def61f706cfc8468b6eb7855486fad2ff4a6",
+    "content_hash": "7d255b36fbb29d64bccb816404b150106769e59abb206f69f34c088af8d753ff"
+  },
+  "id": "7d255b36fbb29d64bccb816404b150106769e59abb206f69f34c088af8d753ff"
+}

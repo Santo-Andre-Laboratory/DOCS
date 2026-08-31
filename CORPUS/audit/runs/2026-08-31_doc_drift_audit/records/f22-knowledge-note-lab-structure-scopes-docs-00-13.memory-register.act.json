@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "Live knowledge note 'Lab Structure' scopes root doctrine to 00-13 and omits docs 14-17",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-31T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "low",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-31_doc_drift_audit",
+    "finding_slug": "f22-knowledge-note-lab-structure-scopes-docs-00-13",
+    "drift_type": "stale doc surface (Devin Web knowledge)",
+    "severity": "low",
+    "expected": "The knowledge note that presents itself as 'the map of the Meu-Lab repository. Read it first.' should cover the tracked root docs, which run 00-17.",
+    "found": "The note's heading is 'Root doctrine (00-13)' and its list stops at 13_DEVIN_WEB_LAB_INTEGRATION.md; 14_LAB_ACP_AGENT_PLAN.md, 15_LAB_CLOCK.md, 16_LAB_PRODUCTION_RUNBOOK.md and 17_LAB_FOUNDERS_GUIDE.md are absent, as they are from 00_STRUCTURE.md's own index (F8).",
+    "evidence_refs": [
+      "live Devin Web knowledge note note-12fa235c7f534eba9e9118b23688d318 ('Lab Structure'), read 2026-08-31"
+    ],
+    "counter_evidence_refs": [
+      "working tree: 14_LAB_ACP_AGENT_PLAN.md, 15_LAB_CLOCK.md, 16_LAB_PRODUCTION_RUNBOOK.md, 17_LAB_FOUNDERS_GUIDE.md tracked at 958b9ec",
+      "00_STRUCTURE.md:10-25"
+    ],
+    "confirmed": true,
+    "note": "New this week, and the first finding in this lineage about a doc surface OUTSIDE the repo. Same root cause as F8/F18 (an index frozen before docs 14-17 landed), but it lives in Devin Web knowledge, so fixing the repo does not fix it. Register-only: this audit does not edit knowledge notes.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "4e0299f3369b90f8dd60fc93fac68941fbaca1742c05a9a53885ea92266036d5",
+    "content_hash": "cb47ba2f9c3b845a1fc0b93d0713ec47cfca4317d80a05b3ed8371b977b94a2a"
+  },
+  "id": "cb47ba2f9c3b845a1fc0b93d0713ec47cfca4317d80a05b3ed8371b977b94a2a"
+}

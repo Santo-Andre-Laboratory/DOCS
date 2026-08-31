@@ -1,0 +1,49 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "An auto-generated knowledge note is scoped to the 404 CORPUS repo and describes its paths as repo-root-relative",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-31T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "medium",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-31_doc_drift_audit",
+    "finding_slug": "f31-autogen-knowledge-note-indexes-404-repo-with-unrooted-paths",
+    "drift_type": "stale doc surface outside the repo / stale path",
+    "severity": "medium",
+    "expected": "A repo-scoped knowledge note should be scoped to a repo that resolves, and the paths it teaches should resolve in the repo an agent actually works in.",
+    "found": "Note note-Santo-Andre-Laboratory-CORPUS-c4d8c3b8-autogen ('Auto-generated (v3.1) index of Santo-Andre-Laboratory/CORPUS', scope 'when working in repo Santo-Andre-Laboratory/CORPUS') is injected into sessions like this one and presents a top-level structure of `LAB_PACK.md`, `packs/santo-andre-lab/`, `packs/santo-andre-lab/vectors/`, `research/fronts/` and `pack.act.json`. Against the repo that exists: the first four resolve only under the `CORPUS/` prefix and `pack.act.json` resolves nowhere at that path (the tracked file is CORPUS/packs/santo-andre-lab/pack.act.json). The scope repo itself returns HTTP 404.",
+    "evidence_refs": [
+      "live Devin Web knowledge note note-Santo-Andre-Laboratory-CORPUS-c4d8c3b8-autogen, body read 2026-08-31 (sections 'Top-Level Structure' and 'Purpose')",
+      "GET https://api.github.com/repos/Santo-Andre-Laboratory/CORPUS -> HTTP 404 (authenticated, 2026-08-31)",
+      "path resolution at DOCS@958b9ec: CORPUS/LAB_PACK.md, CORPUS/packs/santo-andre-lab, CORPUS/packs/santo-andre-lab/vectors, CORPUS/research/fronts EXIST; LAB_PACK.md, packs/, research/fronts, pack.act.json and CORPUS/pack.act.json do NOT"
+    ],
+    "counter_evidence_refs": [
+      "the note's conceptual content (Act, Envelope, Gate, Lens, Candidate, Ghosting, register-only) is consistent with CORPUS/LAB_PACK.md, so only its scope and paths are drift, not its substance"
+    ],
+    "confirmed": true,
+    "note": "New this week; the confirmed core of the resolved Ghost F29, and the same defect class as F26 (CORPUS addressing itself as a repo root) on a surface a repo PR cannot fix: knowledge notes are edited in Devin Web, and F22 already records that this out-of-repo surface drifts independently. Register-only: this audit does not edit or delete knowledge notes.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "b22558d70fcd3eeffaba27e7aab6cb65f784c71a692b9406172e7e3769bf3fad",
+    "content_hash": "064c0bfa6480add28f79215b7051e809b4ed74697198509da1784d8804d5ce8d"
+  },
+  "id": "064c0bfa6480add28f79215b7051e809b4ed74697198509da1784d8804d5ce8d"
+}

@@ -1,0 +1,49 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "d7b9f883829414a2d1ffd1ea8a47a101005cf3fab5d419e65a9bcffcb646e766",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-08-31T17:00:00Z",
+  "completed_at": "2026-08-31T17:00:00Z",
+  "subject_ref": "d7b9f883829414a2d1ffd1ea8a47a101005cf3fab5d419e65a9bcffcb646e766",
+  "idempotency_key": "evclose-2026-08-31-f9-ecosystem-doors-mcp-built-tag",
+  "evidence_closure": {
+    "input_record_hash": "d7b9f883829414a2d1ffd1ea8a47a101005cf3fab5d419e65a9bcffcb646e766",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-08-31T17:00:00Z",
+    "completed_at": "2026-08-31T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "CORPUS/ECOSYSTEM.md:84",
+      "CORPUS/ECOSYSTEM.md:7",
+      "HANDOFF.md:29-37",
+      "HANDOFF.md:50",
+      "09_processes/lab/MCP_TOOLS.md:3",
+      "09_processes/lab/MCP_TOOLS.md:64-68"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f9-ecosystem-doors-mcp-built-tag.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "d7b9f883829414a2d1ffd1ea8a47a101005cf3fab5d419e65a9bcffcb646e766"
+    },
+    "verification_basis": "Internal to Santo-Andre-Laboratory/DOCS@958b9ec: the `[built]` tag on the door row contradicts HANDOFF.md's explicit 'read-only; no write tools yet' limitation and MCP_TOOLS.md's self-declared draft status, in the same repo."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "ebb522e94d309ed595c4e12d9781bde0b57964e7709e035cd3098253d27b637c",
+    "content_hash": "59e1eec323cfe4a4927e52b547ca2fbaaad15df0061f20a44b58240a5fc9796d"
+  },
+  "id": "59e1eec323cfe4a4927e52b547ca2fbaaad15df0061f20a44b58240a5fc9796d"
+}

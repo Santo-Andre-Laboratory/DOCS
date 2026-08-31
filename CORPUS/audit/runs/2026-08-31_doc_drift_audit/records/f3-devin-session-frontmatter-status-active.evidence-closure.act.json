@@ -1,0 +1,46 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "6a1c4f819f28a8d81a5ed97fa0a950a39bc8e054883df2b72463a701a3464521",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-08-31T17:00:00Z",
+  "completed_at": "2026-08-31T17:00:00Z",
+  "subject_ref": "6a1c4f819f28a8d81a5ed97fa0a950a39bc8e054883df2b72463a701a3464521",
+  "idempotency_key": "evclose-2026-08-31-f3-devin-session-frontmatter-status-active",
+  "evidence_closure": {
+    "input_record_hash": "6a1c4f819f28a8d81a5ed97fa0a950a39bc8e054883df2b72463a701a3464521",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-08-31T17:00:00Z",
+    "completed_at": "2026-08-31T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "09_processes/lab/processes/devin-session.v1.md:4",
+      "09_processes/lab/processes/devin-session.v1.md:19-25",
+      "09_processes/lab/PROCESS_CATALOG.md:65-71"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f3-devin-session-frontmatter-status-active.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "6a1c4f819f28a8d81a5ed97fa0a950a39bc8e054883df2b72463a701a3464521"
+    },
+    "verification_basis": "Internal to Santo-Andre-Laboratory/DOCS@958b9ec: frontmatter `status: active` contradicts the body and the catalog in the same repo."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "1c7c96a77a9e1a3d921cfcc28e1d39f1906080a3c0a4cf4fb41ee7d7feb0dd38",
+    "content_hash": "bc82124e843d82151e4b15ba1531f6d86f7cc907917f50a9d8da8f2560c5dcc7"
+  },
+  "id": "bc82124e843d82151e4b15ba1531f6d86f7cc907917f50a9d8da8f2560c5dcc7"
+}

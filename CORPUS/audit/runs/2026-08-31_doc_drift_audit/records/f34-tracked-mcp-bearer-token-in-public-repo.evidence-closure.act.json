@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "e5b97c8a50d18dba51ba3199db4a23737f17333f37d4ad8650b65c06b7f0c793",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-08-31T17:00:00Z",
+  "completed_at": "2026-08-31T17:00:00Z",
+  "subject_ref": "e5b97c8a50d18dba51ba3199db4a23737f17333f37d4ad8650b65c06b7f0c793",
+  "idempotency_key": "evclose-2026-08-31-f34-tracked-mcp-bearer-token-in-public-repo",
+  "evidence_closure": {
+    "input_record_hash": "e5b97c8a50d18dba51ba3199db4a23737f17333f37d4ad8650b65c06b7f0c793",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-08-31T17:00:00Z",
+    "completed_at": "2026-08-31T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "git ls-files -> .devin/config.local.json is tracked; git log -- .devin/config.local.json -> 958b9ec",
+      ".gitignore:1-2 (only .DS_Store entries)",
+      "CORPUS/.devin/config.local.json.example:2 ('This file is gitignored - never commit secrets')",
+      "CORPUS/.devin/rules/security.md:8",
+      "GET https://api.github.com/orgs/Santo-Andre-Laboratory/repos -> DOCS private=false (2026-08-31)"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f34-tracked-mcp-bearer-token-in-public-repo.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "e5b97c8a50d18dba51ba3199db4a23737f17333f37d4ad8650b65c06b7f0c793"
+    },
+    "verification_basis": "Internal: the tracked file, its history, the repo's .gitignore and the example template, plus the authenticated GitHub visibility flag. The credential was NOT used, tested, printed or copied — so whether it is still valid is deliberately UNKNOWN here; validity is not required for the finding."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "856f517eb366b2136c556b1f7b4596fcca10afaa73f2f49a3cdb27c66e9a9791",
+    "content_hash": "4a10fa7594f0fe68fbd296c52f6b011fd369f2d116199fdbd3e29184fbe49abe"
+  },
+  "id": "4a10fa7594f0fe68fbd296c52f6b011fd369f2d116199fdbd3e29184fbe49abe"
+}
