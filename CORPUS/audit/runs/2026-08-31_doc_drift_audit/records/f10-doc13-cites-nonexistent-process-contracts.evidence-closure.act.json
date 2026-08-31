@@ -1,0 +1,46 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "7130a9f50145b6c02a40220631373ae9d25144679bbb6b4bd185aece77b819d7",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-08-31T17:00:00Z",
+  "completed_at": "2026-08-31T17:00:00Z",
+  "subject_ref": "7130a9f50145b6c02a40220631373ae9d25144679bbb6b4bd185aece77b819d7",
+  "idempotency_key": "evclose-2026-08-31-f10-doc13-cites-nonexistent-process-contracts",
+  "evidence_closure": {
+    "input_record_hash": "7130a9f50145b6c02a40220631373ae9d25144679bbb6b4bd185aece77b819d7",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-08-31T17:00:00Z",
+    "completed_at": "2026-08-31T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:355",
+      "09_processes/lab/PROCESS_CATALOG.md:55-60",
+      "(09_processes/lab/processes/ contains no projection-build.v1.md)"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f10-doc13-cites-nonexistent-process-contracts.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "7130a9f50145b6c02a40220631373ae9d25144679bbb6b4bd185aece77b819d7"
+    },
+    "verification_basis": "Internal to Santo-Andre-Laboratory/DOCS@958b9ec: the cited path does not exist in the working tree and the catalog marks the process Draft. Directory listing captured in logs/audit_commands.md."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "eb5bc48f6e5aff1d6a6aa1aabba56d656bab3b52d6c415e2e91b519d0a674e57",
+    "content_hash": "88b70ae2402ede998b02fec205d1219f4aa57445efe042af3f28af747730f299"
+  },
+  "id": "88b70ae2402ede998b02fec205d1219f4aa57445efe042af3f28af747730f299"
+}

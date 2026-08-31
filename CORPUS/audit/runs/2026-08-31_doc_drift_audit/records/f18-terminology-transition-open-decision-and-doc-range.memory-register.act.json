@@ -1,0 +1,50 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "12_TERMINOLOGY_TRANSITION.md still calls route-to-devin an open decision and scopes root doctrine to docs 00-11",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-31T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "medium",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-31_doc_drift_audit",
+    "finding_slug": "f18-terminology-transition-open-decision-and-doc-range",
+    "drift_type": "stale doc / superseded status",
+    "severity": "medium",
+    "expected": "`activate.route_to_devin.v1` is Active in PROCESS_CATALOG.md:15-20 and has a written contract; the repo's root doctrine now runs 00-17 (14_LAB_ACP_AGENT_PLAN, 15_LAB_CLOCK, 16_LAB_PRODUCTION_RUNBOOK, 17_LAB_FOUNDERS_GUIDE all exist and are active).",
+    "found": "12_TERMINOLOGY_TRANSITION.md:38 maps 'Devin Session' to '**route-to-devin** (open decision)', and :14 scopes the transition to 'Root docs (`00-11`)'.",
+    "evidence_refs": [
+      "12_TERMINOLOGY_TRANSITION.md:14",
+      "12_TERMINOLOGY_TRANSITION.md:38"
+    ],
+    "counter_evidence_refs": [
+      "09_processes/lab/PROCESS_CATALOG.md:15-20",
+      "09_processes/lab/processes/route-to-devin.v1.md",
+      "working tree: 12_…, 13_…, 14_…, 15_…, 16_…, 17_… all tracked at 958b9ec"
+    ],
+    "confirmed": true,
+    "note": "New in this lineage; independently re-verified from the 2026-08-16 daily lineage's D4. That run also cited 12_TERMINOLOGY_TRANSITION.md:179, which does not exist (the file has 118 lines) — that third reference is dropped here rather than carried. Same family as F2/F3/F12: route-to-devin is Active but several surfaces still describe the pre-supersession world. Register-only.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "3d76feeceb0352d094de53024b40d0f1288e4a6ae0c4a5ae7d8f3a59ebd3a204",
+    "content_hash": "82c60bcc974fadd2064462542f2eb44f6e1a415068cf642fb80ab7fa59aa73c7"
+  },
+  "id": "82c60bcc974fadd2064462542f2eb44f6e1a415068cf642fb80ab7fa59aa73c7"
+}

@@ -1,0 +1,54 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "Six enabled Devin automations run the Lab, and no tracked file describes any of them",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-31T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "high",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-31_doc_drift_audit",
+    "finding_slug": "f30-live-automation-registry-contradicts-every-tracked-schedule-surface",
+    "drift_type": "documented-vs-live drift / stale status / unlisted automation",
+    "severity": "high",
+    "expected": "Per CORPUS/.devin/rules/devin-boundary.md ('Automation must have budget, scope, owner, and kill switch'; 'No schedule may create external consequences without review'), the automations that actually drive the Lab should be described by the tracked schedule/automation surfaces — CORPUS/devin/schedules/*.json and 13_DEVIN_WEB_LAB_INTEGRATION.md sections 8-9.",
+    "found": "The live automation registry, readable for the first time in this lineage, holds SIX enabled automations, all created by danvoulez between 2026-06-13 and 2026-06-16, all run-as organization: 'CORPUS - Weekly Doc Drift Audit (Monday 14:00 BRT)' (rrule FREQ=WEEKLY;BYDAY=MO;BYHOUR=17, 15 ACU, last fired 2026-08-31T17:00:17Z — this session), 'CORPUS - Morning Brief (daily 10:00 BRT)' (FREQ=DAILY;BYHOUR=13, 10 ACU, last fired 2026-08-31T13:01:06Z), 'Santo Andre - Lab Pulse (every 6h)' (FREQ=HOURLY;INTERVAL=6, 5 ACU, last fired 2026-08-31T12:00:12Z), and three GitHub-triggered ones (PR opened, check_run failure, tag push). The two tracked schedule JSONs describe two of these cadences wrongly and still read `status: draft_not_created` with `max_acu_budget: \"TODO\"`; doc 13 documents different times again (Sunday 23:00 UTC weekly, 09:00 UTC daily) and lists five automations as 'to create'. NO tracked file mentions the 6-hourly Lab Pulse at all, and no tracked file records that any automation exists, who owns it, or what its ACU budget is.",
+    "evidence_refs": [
+      "live Devin Web automation registry, 2026-08-31 (devin_automation_manage list -> 'Total: 6'), and per-automation get for auto-ea47f2ec2cbe4c83aa4c2253956ac634, auto-0ab89ae8e202422aa600b9b66d0a222b, auto-8b82c1aa14ad46738db75766eb47eb85, auto-cb85040954fa496f8e2d15e752c15601, auto-c702967bb2f84525b5bbd008c05ef4bc, auto-81f4d9313f634a21a07678a78ff8fbc8",
+      "CORPUS/devin/schedules/weekly_doc_drift_audit.schedule.json:2-8",
+      "CORPUS/devin/schedules/daily_morning_brief.schedule.json:2-8",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:239-241",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:245 ('Create the following 9 automations') and :249-253",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:288-295 (five documented schedules, none at the live times)",
+      "CORPUS/.devin/rules/devin-boundary.md:11",
+      "CORPUS/.devin/rules/devin-boundary.md:13"
+    ],
+    "counter_evidence_refs": [
+      "each automation DOES carry a max_acu_limit and an invocation window in the live registry (15/10/5 ACU and 1-per-week / 1-per-day / 4-per-day), so the budget requirement is met in the live layer — the defect is that no tracked surface records it"
+    ],
+    "confirmed": true,
+    "note": "New this week and the highest-value change in the evidence base since this lineage began: the layer that actually runs the Lab is now observable, and it does not match any tracked description of it. Supersedes the residual unknown of F27 and gives F14/F16/F28 a live referent. Note the naming drift inside the live layer too: the rrules are timezone-less UTC hours while the automation names assert BRT wall-clock times, so the names are only accurate while BRT = UTC-3. Register-only: the audit neither edited, disabled nor created any automation.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "b1defb49a36b543a5802b5b3601cb4d7d7fbc425461ee798c211f0bc6256bd70",
+    "content_hash": "dd47362b289aefe7320505eff60ad7484a250184650b8298a1c0f08a0d308a25"
+  },
+  "id": "dd47362b289aefe7320505eff60ad7484a250184650b8298a1c0f08a0d308a25"
+}

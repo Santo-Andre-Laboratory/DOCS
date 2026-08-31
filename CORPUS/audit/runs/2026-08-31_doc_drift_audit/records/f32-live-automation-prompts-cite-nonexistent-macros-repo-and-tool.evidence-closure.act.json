@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "67459d3b94e5b1849754474c7a23072319856e10cef5734f2dbcc8e5a0d765d6",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-08-31T17:00:00Z",
+  "completed_at": "2026-08-31T17:00:00Z",
+  "subject_ref": "67459d3b94e5b1849754474c7a23072319856e10cef5734f2dbcc8e5a0d765d6",
+  "idempotency_key": "evclose-2026-08-31-f32-live-automation-prompts-cite-nonexistent-macros-repo-and-tool",
+  "evidence_closure": {
+    "input_record_hash": "67459d3b94e5b1849754474c7a23072319856e10cef5734f2dbcc8e5a0d765d6",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-08-31T17:00:00Z",
+    "completed_at": "2026-08-31T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "live automation auto-ea47f2ec2cbe4c83aa4c2253956ac634 action prompt (read 2026-08-31): '!lab_doc_audit'",
+      "live automation auto-8b82c1aa14ad46738db75766eb47eb85 action prompt (read 2026-08-31): '!war_room', 'Clone lab-bootstrap', 'validate all .act.json files with loglinecanon'",
+      "live playbook registry 2026-08-31: 16 playbooks; macros !lab_doc_drift_audit and !lab_war_room; no !lab_doc_audit and no !war_room",
+      "GET https://api.github.com/repos/Santo-Andre-Laboratory/lab-bootstrap -> HTTP 404 (authenticated, 2026-08-31); org repos are ATLAS, AUTOMATION, DOCS, PROJECTIONS",
+      "grep -rn 'lab-bootstrap|loglinecanon' over tracked *.md outside _archive/ -> 0 matches"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f32-live-automation-prompts-cite-nonexistent-macros-repo-and-tool.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "67459d3b94e5b1849754474c7a23072319856e10cef5734f2dbcc8e5a0d765d6"
+    },
+    "verification_basis": "External: live automation prompts and playbook registry read 2026-08-31, plus authenticated GitHub probes and a tracked-file grep. The 'succeeded' status of the Lab Pulse runs is the registry's own report and is NOT evidence that the ordered work happened — this audit did not read those sessions."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "e8e47ed3b80a03d364cbd2ca740886e53d72266f02972ec0531e015ca9e3ddc9",
+    "content_hash": "d5adcdc607de30e26fa1b380b7d3cf6f79e963e6ea54dc0fc87a324e2f9af909"
+  },
+  "id": "d5adcdc607de30e26fa1b380b7d3cf6f79e963e6ea54dc0fc87a324e2f9af909"
+}

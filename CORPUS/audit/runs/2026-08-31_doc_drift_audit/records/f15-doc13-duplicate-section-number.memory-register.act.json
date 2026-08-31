@@ -1,0 +1,47 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "13_DEVIN_WEB_LAB_INTEGRATION.md numbers two different sections 2.5",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-31T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "low",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-31_doc_drift_audit",
+    "finding_slug": "f15-doc13-duplicate-section-number",
+    "drift_type": "document structure defect",
+    "severity": "low",
+    "expected": "Section numbers within a document are unique and monotonic, so cross-references resolve.",
+    "found": "`### 2.5 Sessions` at 13_DEVIN_WEB_LAB_INTEGRATION.md:47 (inside `## 2. Devin Web Capabilities`, followed by 2.6 and 2.7) and a top-level `## 2.5 Single Ledger — Supabase lab_log` at :62, which is placed *after* 2.7 and is a different depth. A reference to 'section 2.5' is ambiguous.",
+    "evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:47",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:55",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:62"
+    ],
+    "counter_evidence_refs": [],
+    "confirmed": true,
+    "note": "New in this lineage this week. Cosmetic on its own, but :62 is the section that contradicts the document's own lab_log claims (F1), so the numbering collision hides the correction. Register-only.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "eaf98b4144e6cd450a4fe36a5d452c273381ff79d6d87cbc8b54b00e96a54ed7",
+    "content_hash": "fd50ba0daa1ce85e2a02ca336799e8f9c9a41207b33de376c54247c0db488bd8"
+  },
+  "id": "fd50ba0daa1ce85e2a02ca336799e8f9c9a41207b33de376c54247c0db488bd8"
+}

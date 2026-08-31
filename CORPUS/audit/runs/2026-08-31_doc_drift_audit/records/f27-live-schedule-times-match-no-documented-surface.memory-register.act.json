@@ -1,0 +1,51 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "A live recurring schedule drives this audit weekly, while the tracked schedule files still say `draft_not_created` and document different times",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-31T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "high",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-31_doc_drift_audit",
+    "finding_slug": "f27-live-schedule-times-match-no-documented-surface",
+    "drift_type": "stale status / documented-vs-live drift",
+    "severity": "high",
+    "expected": "If a Devin Web schedule exists and fires, the tracked schedule files that describe it should not carry `status: draft_not_created`, and the documented cadence should match the firing cadence.",
+    "found": "This session was created by a recurring schedule whose window starts 2026-08-31T17:00:00Z (Monday). The same weekly slot has fired on six prior Mondays at ~17:04-17:09Z, corroborated by the commit timestamps of the resulting audit branches (2026-08-17 17:09Z, 2026-08-10 17:07Z, 2026-08-03 17:04Z, 2026-07-27 17:04Z, 2026-07-20 17:06Z, 2026-06-29 17:08Z). The tracked drafts say otherwise: CORPUS/devin/schedules/weekly_doc_drift_audit.schedule.json has `status: draft_not_created` and `cron: 0 10 * * 1` in Europe/Lisbon (09:00Z), while 13_DEVIN_WEB_LAB_INTEGRATION.md:241 documents the weekly audit as Sunday 23:00 UTC and :293 as `0 23 * * 0`. No tracked surface states ~17:00Z Monday, and no tracked surface acknowledges that the schedule exists at all.",
+    "evidence_refs": [
+      "this session's own trigger event: schedule:recurring, window_start 1788195600 = 2026-08-31T17:00:00Z",
+      "live Devin Web automation registry, 2026-08-31: devin_automation_manage get auto-ea47f2ec2cbe4c83aa4c2253956ac634 -> name 'CORPUS - Weekly Doc Drift Audit (Monday 14:00 BRT)', enabled, trigger rrule FREQ=WEEKLY;BYDAY=MO;BYHOUR=17;BYMINUTE=0, max_acu_limit 15, run-as organization, created 2026-06-16T04:08:21Z by danvoulez, last invocation 2026-08-31T17:00:17Z (succeeded)",
+      "commit timestamps of the six prior weekly audit branches under origin/devin/*weekly-doc-drift-audit*: 2026-08-17T17:09:24Z, 2026-08-10T17:07:21Z, 2026-08-03T17:04:46Z, 2026-07-27T17:04:45Z, 2026-07-20T17:06:57Z, 2026-06-29T17:08:33Z",
+      "CORPUS/devin/schedules/weekly_doc_drift_audit.schedule.json:2-4",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:241",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:293"
+    ],
+    "counter_evidence_refs": [],
+    "confirmed": true,
+    "note": "Carried from 2026-08-24 and now closed on its unknown axis. Last week the finding rested on observed firings only, because devin_schedule_manage returns HTTP 403 (org.schedules.manage not held). This week devin_automation_manage IS readable, and it names the owning automation, its rrule, its budget (15 ACU), its owner and its last invocation. The drift is therefore confirmed at registry level, not merely inferred: the live rrule is timezone-less BYHOUR=17 (17:00Z) while the automation's own name says '14:00 BRT' and the tracked draft says `0 10 * * 1` Europe/Lisbon with `status: draft_not_created` and `max_acu_budget: \"TODO\"` (F16). See F30 for the registry-level statement. Register-only: the audit does not edit or create schedules or automations.",
+    "resolution": "residual unknown from 2026-08-24 (which schedule fires this audit, under whose ownership and budget) is CLOSED by the automation registry read on 2026-08-31; the documented-vs-live drift itself remains open",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "851a6b9226977a5c6d2ab48bd6f360456094ba9ddb014fddb45853b308eb9473",
+    "content_hash": "34c56ef7910870e66f8781c153b38f6f016dd35a8d6a5c6ee64fe011aa8000ad"
+  },
+  "id": "34c56ef7910870e66f8781c153b38f6f016dd35a8d6a5c6ee64fe011aa8000ad"
+}

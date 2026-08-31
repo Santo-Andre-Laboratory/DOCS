@@ -1,0 +1,49 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "Every live automation grants zero MCP servers, while doc 13's automation design routes work through MCP write tools",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-31T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "medium",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-31_doc_drift_audit",
+    "finding_slug": "f36-automations-grant-no-mcp-tools-while-doc13-designs-around-them",
+    "drift_type": "planned-as-verified / design vs live configuration",
+    "severity": "medium",
+    "expected": "13_DEVIN_WEB_LAB_INTEGRATION.md:210,347-357 designs the automation loop around `lab.*` MCP tools that register memory and write to the ledger, so automations meant to execute that loop would need MCP servers attached.",
+    "found": "All six live automations report 'MCP servers: (none - triggered sessions get NO MCP tools; set tools.mcp_servers to enable MCP servers)'. The sessions those automations start therefore cannot call any `lab.*` tool, and no such MCP server is registered anywhere this audit can observe. The ledger-writing step of every documented automation is unreachable in the configuration that runs.",
+    "evidence_refs": [
+      "live automation registry, 2026-08-31: all six automations report 'MCP servers: (none ...)'",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:210",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:347-357"
+    ],
+    "counter_evidence_refs": [
+      "the absence of MCP write tools is *compliant* with CORPUS/.devin/rules/security.md:12 ('Privileged write MCP tools must be off by default'), so the live configuration is the safer one and doc 13 is the surface that should change"
+    ],
+    "confirmed": true,
+    "note": "New this week; the live-configuration counterpart of F4 (invented MCP write wiring). F4 says the tool table describes tools with no observable implementation; F36 adds that even if they existed, the automations documented to use them are configured with no MCP access at all. Register-only.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "bf7e905a5a356917e6441ae9fcf8e4f2a3f49d9b0a911c1747c1e883bb4fdaf3",
+    "content_hash": "270fa0911be46aec9513178316fee3f2f95072d11f071550f2d3b6acbfd7672a"
+  },
+  "id": "270fa0911be46aec9513178316fee3f2f95072d11f071550f2d3b6acbfd7672a"
+}

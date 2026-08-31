@@ -1,0 +1,47 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "2a4db41dd1dec642275ee4464a0462476e94b5baa66ca22d63d3e90c87edb4a4",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-08-31T17:00:00Z",
+  "completed_at": "2026-08-31T17:00:00Z",
+  "subject_ref": "2a4db41dd1dec642275ee4464a0462476e94b5baa66ca22d63d3e90c87edb4a4",
+  "idempotency_key": "evclose-2026-08-31-f6-ecosystem-github-repo-topology-stale",
+  "evidence_closure": {
+    "input_record_hash": "2a4db41dd1dec642275ee4464a0462476e94b5baa66ca22d63d3e90c87edb4a4",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-08-31T17:00:00Z",
+    "completed_at": "2026-08-31T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "CORPUS/ECOSYSTEM.md:102",
+      "logs/audit_commands.md (authenticated GitHub org listing 2026-08-03: ATLAS, AUTOMATION, DOCS, PROJECTIONS)",
+      "logs/audit_commands.md (GET /repos/Santo-Andre-Laboratory/CORPUS => HTTP 404)",
+      "repo layout: Santo-Andre-Laboratory/DOCS@958b9ec contains CORPUS/ as a subdirectory"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f6-ecosystem-github-repo-topology-stale.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "2a4db41dd1dec642275ee4464a0462476e94b5baa66ca22d63d3e90c87edb4a4"
+    },
+    "verification_basis": "Counter-evidence is EXTERNAL (authenticated GitHub org API listing captured in logs/audit_commands.md), not an in-repo file:line contradiction. The omission of DOCS/AUTOMATION/PROJECTIONS is certain from that listing; the CORPUS 404 is a strong signal of consolidation-into-DOCS but see residual unknown."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "f2e7ac629078514b8b1d51e17d0ceb425cf6dfd8c8746517781e87c1182c4a16",
+    "content_hash": "b4deb1d31f9c6ce22b9e30a710468631deabbc235450ec34b205a53ca7c4b433"
+  },
+  "id": "b4deb1d31f9c6ce22b9e30a710468631deabbc235450ec34b205a53ca7c4b433"
+}

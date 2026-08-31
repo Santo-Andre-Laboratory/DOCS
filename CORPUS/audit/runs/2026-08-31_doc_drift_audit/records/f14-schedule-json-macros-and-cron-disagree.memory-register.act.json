@@ -1,0 +1,52 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "`CORPUS/devin/schedules/*.json` name playbook macros and times that do not match the doc they implement",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-31T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "medium",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-31_doc_drift_audit",
+    "finding_slug": "f14-schedule-json-macros-and-cron-disagree",
+    "drift_type": "outdated_command / unrunnable declared wiring",
+    "severity": "medium",
+    "expected": "13_DEVIN_WEB_LAB_INTEGRATION.md:239-241 and :291-295 specify the schedules: doc drift audit weekly Sunday 23:00 UTC on playbook `!lab_doc_drift_audit`, morning brief daily 09:00 UTC on `!lab_morning_brief`. Playbook macros elsewhere in the corpus are underscored (`!lab_read_first`).",
+    "found": "CORPUS/devin/schedules/weekly_doc_drift_audit.schedule.json:4-6 declares cron `0 10 * * 1` in timezone Europe/Lisbon on playbook `!lab-doc-audit`, and daily_morning_brief.schedule.json:4-6 declares `30 8 * * *` Europe/Lisbon on `!lab-morning-brief`. Both the macro spelling (hyphens vs underscores), the day/hour and the timezone disagree with the doc. Both files also carry `\"max_acu_budget\": \"TODO\"` while CORPUS/.devin/rules/devin-boundary.md requires every automation to have a budget.",
+    "evidence_refs": [
+      "CORPUS/devin/schedules/weekly_doc_drift_audit.schedule.json:4-6",
+      "CORPUS/devin/schedules/weekly_doc_drift_audit.schedule.json:8",
+      "CORPUS/devin/schedules/daily_morning_brief.schedule.json:4-6",
+      "CORPUS/devin/schedules/daily_morning_brief.schedule.json:8"
+    ],
+    "counter_evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:239-241",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:291-295",
+      "CORPUS/.devin/rules/devin-boundary.md"
+    ],
+    "confirmed": true,
+    "note": "New in this lineage this week. Scoped narrowly: both JSONs are `\"status\": \"draft_not_created\"`, so nothing is mis-firing today — the drift is that two documents describe the same schedule differently, and whichever is instantiated first silently wins. Not asserted here which one is correct; that is an owner decision. Register-only.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "16533628ad79752060384e9f090c785ea2a7ebf35c9f314a34f64d41f6910e22",
+    "content_hash": "e6a576bb4c6e1978bff1f5190555e78dce301ec3f7d0c7668c1e36e82f460a52"
+  },
+  "id": "e6a576bb4c6e1978bff1f5190555e78dce301ec3f7d0c7668c1e36e82f460a52"
+}

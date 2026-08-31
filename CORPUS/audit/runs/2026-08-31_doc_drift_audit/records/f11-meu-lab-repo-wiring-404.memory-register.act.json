@@ -1,0 +1,55 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "Automations, the ACP bridge and the runbook wire the Lab to `Santo-Andre-Laboratory/Meu-Lab`, a repository that does not exist",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-31T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "high",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-31_doc_drift_audit",
+    "finding_slug": "f11-meu-lab-repo-wiring-404",
+    "drift_type": "stale_path / invented_wiring / repo-reality drift",
+    "severity": "high",
+    "expected": "A doc that names a GitHub repository as an automation trigger source, a bridge target or the home of the `lab` CLI must name a repository that exists. The Lab's documentation repo is `Santo-Andre-Laboratory/DOCS`.",
+    "found": "13_DEVIN_WEB_LAB_INTEGRATION.md:251-253 defines three ingress automations triggered by GitHub events 'on `Santo-Andre-Laboratory/Meu-Lab`', :210 keys an automation on 'repo = Meu-Lab', 14_LAB_ACP_AGENT_PLAN.md:185,197 has the local GitHub bridge detect PRs on `Santo-Andre-Laboratory/Meu-Lab` and hard-codes \"repo\": \"Santo-Andre-Laboratory/Meu-Lab\" in the envelope payload, and 16_LAB_PRODUCTION_RUNBOOK.md:41 says 'The `Meu-Lab` repo holds the ontology, documentation, processes, and the `lab` CLI source'. Authenticated GET /repos/Santo-Andre-Laboratory/Meu-Lab returns HTTP 404 and the org listing returns only ATLAS, AUTOMATION, DOCS, PROJECTIONS. 'Meu-Lab' survives as the era name (12:8) and as a local checkout path (~/Meu-Lab, 17:893-894), which are not drift; the GitHub-repo references are.",
+    "evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:210",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:251",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:252",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:253",
+      "14_LAB_ACP_AGENT_PLAN.md:185",
+      "14_LAB_ACP_AGENT_PLAN.md:197",
+      "16_LAB_PRODUCTION_RUNBOOK.md:41"
+    ],
+    "counter_evidence_refs": [
+      "(GET /repos/Santo-Andre-Laboratory/Meu-Lab -> HTTP 404, authenticated, 2026-08-10)",
+      "(GET /orgs/Santo-Andre-Laboratory/repos -> ATLAS, AUTOMATION, DOCS, PROJECTIONS)",
+      "logs/audit_commands.md"
+    ],
+    "confirmed": true,
+    "note": "New in this lineage this week; independently re-verified here. Same family as F6 (the ECOSYSTEM.md repo list) but a different failure: F6 names a repo that is merely absent from the map, F11 wires executable automations and a bridge payload to a 404. An automation created literally from :251-253 can never fire. Register-only.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "9ed71c73dcc5e7ad43bc00f40805bb5a8fa4a8dc7f7ef5e3895b3e9c0134768b",
+    "content_hash": "c73f1d006c10d8da67888db727ac643c38628066aacec67e65a72af0335c647f"
+  },
+  "id": "c73f1d006c10d8da67888db727ac643c38628066aacec67e65a72af0335c647f"
+}

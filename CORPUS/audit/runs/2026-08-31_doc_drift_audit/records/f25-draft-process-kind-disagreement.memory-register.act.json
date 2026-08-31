@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "The two Draft processes are given different `kind` values in the catalog and in doc 13, and no design artifact backs 'exist in design'",
+  "when": "2026-08-31T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-08-31T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "low",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-08-31_doc_drift_audit",
+    "finding_slug": "f25-draft-process-kind-disagreement",
+    "drift_type": "contradiction / claim without evidence",
+    "severity": "low",
+    "expected": "A process's class/kind should be identical wherever it is catalogued, and 'exist in design' should point at a design artifact (a contract file, a TEMPLATE instance, or a design doc).",
+    "found": "09_processes/lab/PROCESS_CATALOG.md:55-63 lists `projection-build.v1` with kind `projection` and describes both Draft processes as ones that 'exist in design but are not yet implemented or activated'; 13_DEVIN_WEB_LAB_INTEGRATION.md:118-119 lists the same process as `activate.projection_build.v1` with kind `rebuildable_read_model`. Neither Draft process has a contract file in 09_processes/lab/processes/ (which holds TEMPLATE.md plus nine v1 contracts), and no design document for either is tracked, so 'exist in design' has no artifact.",
+    "evidence_refs": [
+      "09_processes/lab/PROCESS_CATALOG.md:55-63",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:118-119"
+    ],
+    "counter_evidence_refs": [
+      "09_processes/lab/processes/ listing at 958b9ec: TEMPLATE.md, devin-session.v1.md, evidence-closure.v1.md, github-check.v1.md, memory-register.v1.md, notification.v1.md, research-experiment.v1.md, route-to-devin.v1.md, schedule-target.v1.md, worker-run.v1.md"
+    ],
+    "confirmed": true,
+    "note": "New this week; same family as F10 (doc 13 cites `projection-build.v1.md` as if it existed). Low severity because Draft state is honestly labelled — the defect is the disagreeing `kind` and the unbacked 'in design' claim, not the absence of an implementation. Re-verified from the 2026-08-23 daily lineage's D-08; that lineage's 12_TERMINOLOGY_TRANSITION.md:14 limb is already F18 here.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "f7b2fe8c6954ec35fdc8c30cfb3eb6db12bbd86bdd17a9b88bcf4065a268bef8",
+    "content_hash": "91da9619aa3b05258e556dbf2aadfe54701df4fd20719cb9e72c4cd70db10e40"
+  },
+  "id": "91da9619aa3b05258e556dbf2aadfe54701df4fd20719cb9e72c4cd70db10e40"
+}
