@@ -1,0 +1,47 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "did": "verify_evidence",
+  "this": "09_processes/lab/audits/2026-09-06_doc_drift/DA-07.memory-register.receipt.json",
+  "when": "2026-09-06T23:20:00Z",
+  "when_modes": {
+    "observed_at": "2026-09-06T23:20:00Z",
+    "completed_at": "2026-09-06T23:20:00Z"
+  },
+  "confirmed_by": "hashes",
+  "if_ok": "mark_evidence_attached",
+  "if_doubt": "create_ghost_record",
+  "if_not": "mark_evidence_incomplete",
+  "status": "pending_completion",
+  "process": "activate.evidence_closure.v1",
+  "subject_ref": "DA-07.memory-register.receipt.json",
+  "evidence_refs": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:346-357",
+    "09_processes/lab/MCP_TOOLS.md",
+    "HANDOFF.md:32-36",
+    "09_processes/lab/processes/evidence-closure.v1.md:10"
+  ],
+  "artifact_hashes": {
+    "DA-07.memory-register.receipt.json": "757525bc1e266d77ab1f956d18473a572ff66c35d5b756c55824177f0d2e0023",
+    "DOC_DRIFT_AUDIT.md": "11e878b90bce944693741d40f29beaac5e83a94c82f3bbf68dc9628b837d0b92"
+  },
+  "idempotency_key": "doc-drift-audit:2026-09-06:DA-07",
+  "process_id": "activate.evidence_closure.v1",
+  "started_at": "2026-09-06T23:20:00Z",
+  "completed_at": "2026-09-06T23:20:00Z",
+  "result_status": "drift_confirmed",
+  "logs_or_trace": "https://app.devin.ai/sessions/43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "artifact_refs": [
+    "09_processes/lab/audits/2026-09-06_doc_drift/DOC_DRIFT_AUDIT.md"
+  ],
+  "pending_reason": "evidence_store unavailable; ledger INACTIVE; input_record_hash and artifact_hashes filled by fill step",
+  "ledger_write": "not_performed",
+  "json_canonicalization": "jcs-rfc8785",
+  "input_record_hash": "757525bc1e266d77ab1f956d18473a572ff66c35d5b756c55824177f0d2e0023",
+  "hashes": {
+    "tuple_hash": "5ec9a317143fa1ce7c2b63034aaf4ca138491904687f64ab7bbf97d99e6f83e0",
+    "content_hash": "6b9b973786d7e96a6d90b01cb37985b773fa5e44bd35c92229bb61296a987e1d",
+    "algorithm": "sha256"
+  },
+  "id": "6b9b973786d7e96a6d90b01cb37985b773fa5e44bd35c92229bb61296a987e1d"
+}

@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "did": "verify_evidence",
+  "this": "09_processes/lab/audits/2026-09-06_doc_drift/DA-04.memory-register.receipt.json",
+  "when": "2026-09-06T23:20:00Z",
+  "when_modes": {
+    "observed_at": "2026-09-06T23:20:00Z",
+    "completed_at": "2026-09-06T23:20:00Z"
+  },
+  "confirmed_by": "hashes",
+  "if_ok": "mark_evidence_attached",
+  "if_doubt": "create_ghost_record",
+  "if_not": "mark_evidence_incomplete",
+  "status": "pending_completion",
+  "process": "activate.evidence_closure.v1",
+  "subject_ref": "DA-04.memory-register.receipt.json",
+  "evidence_refs": [
+    "10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:198,468-469,1083",
+    "04_DYNAMIC_PROJECTIONS.md:129-170",
+    "05_ATTENTION_FIELD.md:152,687",
+    "16_LAB_PRODUCTION_RUNBOOK.md:177",
+    "10_research/fronts/human-ai-relay-as-actstream/CARD_LENS.md:4,22,35,41,44"
+  ],
+  "artifact_hashes": {
+    "DA-04.memory-register.receipt.json": "a118639d900f711f11c38d179feca6eccf2a2dc68483be282af02b5f186019a3",
+    "DOC_DRIFT_AUDIT.md": "11e878b90bce944693741d40f29beaac5e83a94c82f3bbf68dc9628b837d0b92"
+  },
+  "idempotency_key": "doc-drift-audit:2026-09-06:DA-04",
+  "process_id": "activate.evidence_closure.v1",
+  "started_at": "2026-09-06T23:20:00Z",
+  "completed_at": "2026-09-06T23:20:00Z",
+  "result_status": "drift_confirmed",
+  "logs_or_trace": "https://app.devin.ai/sessions/43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "artifact_refs": [
+    "09_processes/lab/audits/2026-09-06_doc_drift/DOC_DRIFT_AUDIT.md"
+  ],
+  "pending_reason": "evidence_store unavailable; ledger INACTIVE; input_record_hash and artifact_hashes filled by fill step",
+  "ledger_write": "not_performed",
+  "json_canonicalization": "jcs-rfc8785",
+  "input_record_hash": "a118639d900f711f11c38d179feca6eccf2a2dc68483be282af02b5f186019a3",
+  "hashes": {
+    "tuple_hash": "84912b67dd6ae84e7a471513442bcb7e5c3e0f6ec2dac65c60a33beed7109553",
+    "content_hash": "d31846ec320f9a69bf020f22ec20d065d68d792ac577c14db8bd891f06ab6500",
+    "algorithm": "sha256"
+  },
+  "id": "d31846ec320f9a69bf020f22ec20d065d68d792ac577c14db8bd891f06ab6500"
+}

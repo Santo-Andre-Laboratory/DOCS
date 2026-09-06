@@ -1,0 +1,41 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "did": "request_doc_audit",
+  "this": "doc-audit DA-04: ActGraph-era 'Gate' used as current mechanism in active docs",
+  "when": "2026-09-06T23:20:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "doc-audit",
+  "source": "lab_doc_drift_audit",
+  "repo": "Santo-Andre-Laboratory/DOCS@958b9ec",
+  "finding_id": "DA-04",
+  "severity": "medium",
+  "evidence_refs": [
+    "10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:198,468-469,1083",
+    "04_DYNAMIC_PROJECTIONS.md:129-170",
+    "05_ATTENTION_FIELD.md:152,687",
+    "16_LAB_PRODUCTION_RUNBOOK.md:177",
+    "10_research/fronts/human-ai-relay-as-actstream/CARD_LENS.md:4,22,35,41,44"
+  ],
+  "audit_state": "confirmed",
+  "session": "https://app.devin.ai/sessions/43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "ledger_write": "not_performed",
+  "ledger_write_reason": "supabase project ipfbjwhnhgbxoynqmfxz status INACTIVE",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "meu-lab"
+  ],
+  "json_canonicalization": "jcs-rfc8785",
+  "hashes": {
+    "tuple_hash": "179eadf1a25c6c73c12631c7d35ebf680bab03cf1d1ec38206625832d7d90c75",
+    "content_hash": "a118639d900f711f11c38d179feca6eccf2a2dc68483be282af02b5f186019a3",
+    "algorithm": "sha256"
+  },
+  "id": "a118639d900f711f11c38d179feca6eccf2a2dc68483be282af02b5f186019a3"
+}

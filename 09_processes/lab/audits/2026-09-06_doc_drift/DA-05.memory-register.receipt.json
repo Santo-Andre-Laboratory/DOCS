@@ -1,0 +1,38 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "did": "request_doc_audit",
+  "this": "doc-audit DA-05: 00_STRUCTURE.md and 12_TERMINOLOGY_TRANSITION.md:14 do not match repo tree (file count, docs 14-17, HANDOFF.md, .devin/, test_hello.txt)",
+  "when": "2026-09-06T23:20:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "doc-audit",
+  "source": "lab_doc_drift_audit",
+  "repo": "Santo-Andre-Laboratory/DOCS@958b9ec",
+  "finding_id": "DA-05",
+  "severity": "medium",
+  "evidence_refs": [
+    "00_STRUCTURE.md:3,10,25",
+    "12_TERMINOLOGY_TRANSITION.md:14"
+  ],
+  "audit_state": "confirmed",
+  "session": "https://app.devin.ai/sessions/43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "ledger_write": "not_performed",
+  "ledger_write_reason": "supabase project ipfbjwhnhgbxoynqmfxz status INACTIVE",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "meu-lab"
+  ],
+  "json_canonicalization": "jcs-rfc8785",
+  "hashes": {
+    "tuple_hash": "af88232aa27967c3581fc2752a00a4a0457f5ff0508647c9e5ef007721b32e6b",
+    "content_hash": "8ae1bb8cac3afb76d1266cea03ea03d1d2b221fe64bf5b8166df12b29205afd7",
+    "algorithm": "sha256"
+  },
+  "id": "8ae1bb8cac3afb76d1266cea03ea03d1d2b221fe64bf5b8166df12b29205afd7"
+}

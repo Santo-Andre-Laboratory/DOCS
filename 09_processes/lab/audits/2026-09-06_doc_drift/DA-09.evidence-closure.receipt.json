@@ -1,0 +1,44 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "did": "verify_evidence",
+  "this": "09_processes/lab/audits/2026-09-06_doc_drift/DA-09.memory-register.receipt.json",
+  "when": "2026-09-06T23:20:00Z",
+  "when_modes": {
+    "observed_at": "2026-09-06T23:20:00Z",
+    "completed_at": "2026-09-06T23:20:00Z"
+  },
+  "confirmed_by": "hashes",
+  "if_ok": "mark_evidence_attached",
+  "if_doubt": "create_ghost_record",
+  "if_not": "mark_evidence_incomplete",
+  "status": "pending_completion",
+  "process": "activate.evidence_closure.v1",
+  "subject_ref": "DA-09.memory-register.receipt.json",
+  "evidence_refs": [
+    ".devin/config.local.json"
+  ],
+  "artifact_hashes": {
+    "DA-09.memory-register.receipt.json": "ca45e796dba431d12f034e83aca2f32d856db5eacf8b7ed4efd6871f26908387",
+    "DOC_DRIFT_AUDIT.md": "11e878b90bce944693741d40f29beaac5e83a94c82f3bbf68dc9628b837d0b92"
+  },
+  "idempotency_key": "doc-drift-audit:2026-09-06:DA-09",
+  "process_id": "activate.evidence_closure.v1",
+  "started_at": "2026-09-06T23:20:00Z",
+  "completed_at": "2026-09-06T23:20:00Z",
+  "result_status": "drift_confirmed",
+  "logs_or_trace": "https://app.devin.ai/sessions/43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "artifact_refs": [
+    "09_processes/lab/audits/2026-09-06_doc_drift/DOC_DRIFT_AUDIT.md"
+  ],
+  "pending_reason": "evidence_store unavailable; ledger INACTIVE; input_record_hash and artifact_hashes filled by fill step",
+  "ledger_write": "not_performed",
+  "json_canonicalization": "jcs-rfc8785",
+  "input_record_hash": "ca45e796dba431d12f034e83aca2f32d856db5eacf8b7ed4efd6871f26908387",
+  "hashes": {
+    "tuple_hash": "fc00d19657509aee037c5a41d6ff74f57e2bad2e90c65da05c892a8889112d29",
+    "content_hash": "14f7fa8ade55499da97e7152b5f9a694bf3a3d8ddba12735df3747c203b6f6b3",
+    "algorithm": "sha256"
+  },
+  "id": "14f7fa8ade55499da97e7152b5f9a694bf3a3d8ddba12735df3747c203b6f6b3"
+}

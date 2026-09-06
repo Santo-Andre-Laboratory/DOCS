@@ -1,0 +1,49 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "did": "verify_evidence",
+  "this": "09_processes/lab/audits/2026-09-06_doc_drift/DA-01.memory-register.receipt.json",
+  "when": "2026-09-06T23:20:00Z",
+  "when_modes": {
+    "observed_at": "2026-09-06T23:20:00Z",
+    "completed_at": "2026-09-06T23:20:00Z"
+  },
+  "confirmed_by": "hashes",
+  "if_ok": "mark_evidence_attached",
+  "if_doubt": "create_ghost_record",
+  "if_not": "mark_evidence_incomplete",
+  "status": "pending_completion",
+  "process": "activate.evidence_closure.v1",
+  "subject_ref": "DA-01.memory-register.receipt.json",
+  "evidence_refs": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:10,16,21,62,348-357,383",
+    "03_UNIVERSAL_INBOX_V3.md:7",
+    "04_DYNAMIC_PROJECTIONS.md:7",
+    "05_ATTENTION_FIELD.md:7",
+    "01_UNIVERSAL_INBOX_V1.md:75",
+    "02_UNIVERSAL_INBOX_V2.md:79"
+  ],
+  "artifact_hashes": {
+    "DA-01.memory-register.receipt.json": "affefe3ca2e90b481f26bf408799eb17bebb9285b62d27eb996183c1dead3e26",
+    "DOC_DRIFT_AUDIT.md": "11e878b90bce944693741d40f29beaac5e83a94c82f3bbf68dc9628b837d0b92"
+  },
+  "idempotency_key": "doc-drift-audit:2026-09-06:DA-01",
+  "process_id": "activate.evidence_closure.v1",
+  "started_at": "2026-09-06T23:20:00Z",
+  "completed_at": "2026-09-06T23:20:00Z",
+  "result_status": "drift_confirmed",
+  "logs_or_trace": "https://app.devin.ai/sessions/43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "artifact_refs": [
+    "09_processes/lab/audits/2026-09-06_doc_drift/DOC_DRIFT_AUDIT.md"
+  ],
+  "pending_reason": "evidence_store unavailable; ledger INACTIVE; input_record_hash and artifact_hashes filled by fill step",
+  "ledger_write": "not_performed",
+  "json_canonicalization": "jcs-rfc8785",
+  "input_record_hash": "affefe3ca2e90b481f26bf408799eb17bebb9285b62d27eb996183c1dead3e26",
+  "hashes": {
+    "tuple_hash": "8d369929a657e67f5164c1f6cf9a84197ce33d24d473ea9955ba90d8e522351a",
+    "content_hash": "18dfebf629523b3bdb4fa04c6d518a01806975baef9c690c78a169d5f8009874",
+    "algorithm": "sha256"
+  },
+  "id": "18dfebf629523b3bdb4fa04c6d518a01806975baef9c690c78a169d5f8009874"
+}

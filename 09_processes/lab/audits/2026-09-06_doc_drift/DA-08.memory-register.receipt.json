@@ -1,0 +1,37 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "did": "request_doc_audit",
+  "this": "doc-audit DA-08: 13 claims 19 mostly ActGraph-era knowledge notes; observed 24 notes, 16 Lab-era. '17 legacy playbooks' unverifiable (403)",
+  "when": "2026-09-06T23:20:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "doc-audit",
+  "source": "lab_doc_drift_audit",
+  "repo": "Santo-Andre-Laboratory/DOCS@958b9ec",
+  "finding_id": "DA-08",
+  "severity": "low",
+  "evidence_refs": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:8,43,301"
+  ],
+  "audit_state": "partially_confirmed",
+  "session": "https://app.devin.ai/sessions/43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "ledger_write": "not_performed",
+  "ledger_write_reason": "supabase project ipfbjwhnhgbxoynqmfxz status INACTIVE",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "meu-lab"
+  ],
+  "json_canonicalization": "jcs-rfc8785",
+  "hashes": {
+    "tuple_hash": "9e75ced69331ae7d4866df462c1357a2096f6b8fc36a7c089675be0f8173c887",
+    "content_hash": "c00c651d4bb8fe2de78b062a1e7ea71f1e9a6f7adeccb04341bef95c0cea7a8b",
+    "algorithm": "sha256"
+  },
+  "id": "c00c651d4bb8fe2de78b062a1e7ea71f1e9a6f7adeccb04341bef95c0cea7a8b"
+}
