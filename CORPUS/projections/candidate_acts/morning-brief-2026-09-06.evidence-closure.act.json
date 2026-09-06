@@ -1,0 +1,59 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-0ce49d5fdd254a5d9b433e438dc688cb",
+  "when": "2026-09-06T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "status": "registered",
+  "did": "attached.evidence_for_morning_brief.v1",
+  "this": "evidence:morning-brief-2026-09-06",
+  "if_ok": "review_evidence_scope",
+  "if_doubt": "re_run_listed_commands",
+  "if_not": "discard_evidence_claim",
+  "process": "activate.evidence_closure.v1",
+  "scope": "form and observable state only; no semantic truth, no admission, no activation",
+  "target_projection": "projection:morning-brief-2026-09-06",
+  "claims_verified": [
+    "zero commits exist on any branch of DOCS, PROJECTIONS, AUTOMATION or ATLAS with committer date in 2026-09-05T13:00Z/2026-09-06T13:00Z; the latest commit in the org is 4a5fa1d at 2026-08-31T17:12:07Z",
+    "DOCS has 72 open, 0 merged and 0 closed pull requests all-time; the newest, #72, was opened 2026-08-31T17:22:28Z; gh api pulls/{70,71,72}/reviews returns 0 each; issues/72/comments contains one comment from devin-ai-integration[bot]; no issues or issue comments were created since 2026-09-05T13:00Z",
+    "gh api commits/4a5fa1d/check-runs returns total_count 0; DOCS has 0 tags; gh api repos/Santo-Andre-Laboratory/CORPUS returns 404",
+    "DOCS main is 958b9ec dated 2026-06-21 (77 days), one commit, 74 remote refs including HEAD, visibility public; .devin/config.local.json is tracked on main with blob fafe705fa80330bd8e43829d6aac1464a40e8723 and .gitignore is blob 4f074fd",
+    "PROJECTIONS, AUTOMATION and ATLAS latest commits are e12f6cb (2026-06-22), 9b16775 (2026-06-21) and d3e1e57 (2026-06-16)",
+    "system node is absent in this session (command not found; apt install fails without privileges); before fetching Node 22 into the home directory the verify loop reported 0/68 pass on the 08-31 audit records; after fetching it, all 68 .act.json files under CORPUS/audit/runs/2026-08-31_doc_drift_audit/records/ print receipt OK, as do both 08-31 brief candidates",
+    "auto-0ab89ae8 last invocation 2026-09-06T13:00:59Z succeeded, rrule FREQ=DAILY;BYHOUR=13;BYMINUTE=0, max_acu_limit 10, MCP servers none, updated_at 2026-06-16; auto-8b82c1aa last invocation 2026-09-06T12:00:13Z succeeded, MCP none; auto-ea47f2ec last invocation 2026-08-31T17:00:17Z succeeded, MCP none, prompt names !lab_doc_audit; all six automations list MCP servers none",
+    "list_integrations reports the Supabase MCP server is_installed true, is_enabled true, installation_scope org; mcp_tool list_servers in this session reports no MCP servers",
+    "ipfbjwhnhgbxoynqmfxz.supabase.co does not resolve via getent hosts (exit 2) and its REST endpoint for logline_acts returns HTTP 000",
+    "devin_session_search returns HTTP 403 Missing required permission org.sessions.view",
+    "git holds morning-brief artifacts for 34 distinct dates across all branches and the shared scratchpad holds 29 files; the 08-31 brief exists in git only; symmetric difference is 9 of 35 dates",
+    "skill invoke lab-read-first and lab-critic resolved from CORPUS/.agents/skills when the project path was the DOCS clone root and did not resolve when the path was CORPUS/"
+  ],
+  "claims_not_verified": [
+    "any statement about rows in public.logline_acts for this window: the ledger was not queried and Act movement is unknown, not zero",
+    "whether Supabase project ipfbjwhnhgbxoynqmfxz is still INACTIVE: the last measurement is another producer's from 2026-08-31T09:02Z",
+    "whether the 2026-09-01 to 2026-09-05 daily brief slots fired: only the last invocation is exposed and session search is 403",
+    "what dispatched the 08-30 Sunday audit and the 08-31 research synthesis: inference from automation configuration only",
+    "which playbook auto-ea47f2ec actually executed on 08-31 given its prompt names a macro that no playbook defines",
+    "whether artifacts on unmerged branches count as Lab material",
+    "the substantive correctness of the 36 findings in the 08-31 audit: only the form and hashes of its 68 records were checked",
+    "whether the 08-31 research-synthesis candidate still fails the verifier: measured last cycle, not re-measured here",
+    "the content of CORPUS/.devin/setup.sh and whether it provisions Node: not read or executed",
+    "whether the exposed credential is still valid or was ever fetched: no access-log surface"
+  ],
+  "commands_run": [
+    "git clone of all four repos; git fetch --all; git log --all --since=2026-09-05T13:00:00Z; git for-each-ref --sort=-committerdate; git ls-tree of origin/main and of branches devin/1788181549-morning-brief-2026-08-31 and devin/1788196327-weekly-doc-drift-audit-2026-08-31; git show of their artifacts into /tmp",
+    "gh api repos/.../pulls?state=all; pulls/{70,71,72}/reviews; pulls/{71,72}; issues/72/comments; commits/4a5fa1d/check-runs; tags; issues?since=...; issues/comments?since=...; repos/Santo-Andre-Laboratory/CORPUS; repos/Santo-Andre-Laboratory/DOCS visibility",
+    "devin_automation_manage action=list and action=get x3; devin_session_search (403); list_integrations; mcp_tool list_servers; skill invoke lab-read-first and lab-critic",
+    "getent hosts ipfbjwhnhgbxoynqmfxz.supabase.co; curl -o /dev/null -w %{http_code} against its REST endpoint",
+    "which node (absent); curl of node-v22.12.0-linux-x64.tar.xz into ~/node; node verify-receipt.mjs over 68 + 2 + 2 files, then --fill and verify over this brief's two records"
+  ],
+  "critique_of_this_brief": "An empty window tempts the brief to restate last week's cards; the cards instead report what the repeat adds (an exact second week, an org-wide rather than brief-specific pattern) and label the inference as inference. The strongest new content is a near-miss by this very session: a tool-absence error would have been reported as a 0/68 shape regression had the exit code been trusted over stdout. That is recorded against the producer, not hidden. Weaknesses: the ledger state is carried from another producer's measurement six days old; Card 3's prediction is a hypothesis test the loop can only score if it produces on 09-07, which the pattern says it will; and the 08-31 synthesis candidate's failure was not re-measured.",
+  "mutations_performed": "none in any repository other than this branch's three new files, plus one new file in the shared automation scratchpad and a Node 22 tarball extracted under the session home directory",
+  "admission_claimed": false,
+  "AUX_notes": "Evidence closure for the 2026-09-06 morning brief projection candidate. Scoped closure, not omniscient truth: it closes what was observed and names what was not.",
+  "hashes": {
+    "tuple_hash": "192554d4aabde8eb6d25dfa3d2b9b1424664925ff030c04b7dd49f09b6c7b455",
+    "content_hash": "808c6b8c4e08cca07f677f67cbc501a5c7070ad3f1895b25a764eb77c40d85e8",
+    "algorithm": "sha256"
+  },
+  "id": "808c6b8c4e08cca07f677f67cbc501a5c7070ad3f1895b25a764eb77c40d85e8"
+}
