@@ -1,0 +1,40 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "did": "request_doc_audit",
+  "this": "doc-audit DA-07: MCP tool wiring in 13 contradicts MCP_TOOLS.md (draft) and HANDOFF.md (implemented set); evidence_store infra undefined",
+  "when": "2026-09-06T23:20:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "doc-audit",
+  "source": "lab_doc_drift_audit",
+  "repo": "Santo-Andre-Laboratory/DOCS@958b9ec",
+  "finding_id": "DA-07",
+  "severity": "medium",
+  "evidence_refs": [
+    "13_DEVIN_WEB_LAB_INTEGRATION.md:346-357",
+    "09_processes/lab/MCP_TOOLS.md",
+    "HANDOFF.md:32-36",
+    "09_processes/lab/processes/evidence-closure.v1.md:10"
+  ],
+  "audit_state": "confirmed",
+  "session": "https://app.devin.ai/sessions/43ee7fc9c8ac4d018d38bff2d2f5b294",
+  "ledger_write": "not_performed",
+  "ledger_write_reason": "supabase project ipfbjwhnhgbxoynqmfxz status INACTIVE",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "meu-lab"
+  ],
+  "json_canonicalization": "jcs-rfc8785",
+  "hashes": {
+    "tuple_hash": "7b3e781d83ff46adf30e4516cee66d359afe2b2977e4285b66fe6cb5409a6d37",
+    "content_hash": "757525bc1e266d77ab1f956d18473a572ff66c35d5b756c55824177f0d2e0023",
+    "algorithm": "sha256"
+  },
+  "id": "757525bc1e266d77ab1f956d18473a572ff66c35d5b756c55824177f0d2e0023"
+}
