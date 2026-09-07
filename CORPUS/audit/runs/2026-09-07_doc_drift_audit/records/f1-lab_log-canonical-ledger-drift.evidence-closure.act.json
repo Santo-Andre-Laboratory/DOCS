@@ -1,0 +1,63 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "0689d41d4b4458842fd0c2ac8d93999ab350963368cdd928ebf5512c546c8da5",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-09-07T17:00:00Z",
+  "completed_at": "2026-09-07T17:00:00Z",
+  "subject_ref": "0689d41d4b4458842fd0c2ac8d93999ab350963368cdd928ebf5512c546c8da5",
+  "idempotency_key": "evclose-2026-09-07-f1-lab_log-canonical-ledger-drift",
+  "evidence_closure": {
+    "input_record_hash": "0689d41d4b4458842fd0c2ac8d93999ab350963368cdd928ebf5512c546c8da5",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-09-07T17:00:00Z",
+    "completed_at": "2026-09-07T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:10",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:16",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:21",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:62",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:347-357",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:383",
+      "01_UNIVERSAL_INBOX_V1.md:75",
+      "01_UNIVERSAL_INBOX_V1.md:87",
+      "01_UNIVERSAL_INBOX_V1.md:91",
+      "02_UNIVERSAL_INBOX_V2.md:79",
+      "02_UNIVERSAL_INBOX_V2.md:109-112",
+      "03_UNIVERSAL_INBOX_V3.md:7",
+      "04_DYNAMIC_PROJECTIONS.md:7",
+      "05_ATTENTION_FIELD.md:7",
+      "00_STRUCTURE.md:138",
+      "06_CLI_FOUNDERS_GUIDE.md:21",
+      "06_CLI_FOUNDERS_GUIDE.md:282",
+      "06_CLI_FOUNDERS_GUIDE.md:288-298",
+      "migrations/2026-06-21_drop_legacy_lab_log.sql:7-8",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:66"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f1-lab_log-canonical-ledger-drift.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "0689d41d4b4458842fd0c2ac8d93999ab350963368cdd928ebf5512c546c8da5"
+    },
+    "verification_basis": "Internal to Santo-Andre-Laboratory/DOCS@958b9ec: cited drift lines directly conflict with cited counter-evidence lines in the same repo."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "934e6b6eeca101de9f5fb50922527738038a11a9b6e6d7c5c7e5e37251a79ccd",
+    "content_hash": "2097641593606ea42c6d6170132476fcbf946a47eaad7e8f9cc5c23608f42093"
+  },
+  "id": "2097641593606ea42c6d6170132476fcbf946a47eaad7e8f9cc5c23608f42093"
+}

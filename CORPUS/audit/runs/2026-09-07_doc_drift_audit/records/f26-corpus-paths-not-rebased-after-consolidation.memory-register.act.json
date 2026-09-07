@@ -1,0 +1,61 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "23 path references in 6 CORPUS files resolve only if CORPUS/ is the repository root",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-09-07T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "low",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-09-07_doc_drift_audit",
+    "finding_slug": "f26-corpus-paths-not-rebased-after-consolidation",
+    "drift_type": "stale path / un-rebased vendoring",
+    "severity": "low",
+    "expected": "After the corpus was consolidated into Santo-Andre-Laboratory/DOCS as a top-level CORPUS/ directory, in-doc path references should resolve either from the citing file's directory or from the repo root.",
+    "found": "23 backticked path references in 6 files resolve against neither, but do resolve when CORPUS/ is treated as the root — including the read-first pointers an agent follows: CORPUS/.devin/rules/lab-law.md:10 (`AGENTS.md`), CORPUS/.devin/instructions.md:9,25,76-83 (`AGENTS.md`, `ECOSYSTEM.md`, `LAB_PACK.md`, `docs/`, `docs/RESEARCH_METHOD_AND_AUTONOMY.md`, `docs/VERIFICATION_CRITIQUE_BRIEF_DECISION.md`, `docs/DAILY_WEEKLY_MONTHLY_CYCLES.md`, `docs/devin/DEVIN_PLATFORM_STRATEGY.md`, `docs/security/SECURITY_AND_TRUST_POLICY.md`, `docs/quality/LAB_QUALITY_MANUAL.md`), CORPUS/.devin/REVIEW.md:8,30,36-39, CORPUS/docs/devin/DEVIN_DESKTOP_VSCODE_CUSTOMIZATION.md:51, CORPUS/docs/devin/DEVIN_EXTENSION_AND_ENVIRONMENT_POLICY.md:22,24,28 and CORPUS/docs/devin/DEVIN_WEB_ORG_SETUP.md:44 (`devin/playbooks/`).",
+    "evidence_refs": [
+      "CORPUS/.devin/rules/lab-law.md:10",
+      "CORPUS/.devin/instructions.md:9",
+      "CORPUS/.devin/instructions.md:11",
+      "CORPUS/.devin/instructions.md:25",
+      "CORPUS/.devin/instructions.md:76-83",
+      "CORPUS/.devin/REVIEW.md:8",
+      "CORPUS/.devin/REVIEW.md:30",
+      "CORPUS/.devin/REVIEW.md:36-39",
+      "CORPUS/docs/devin/DEVIN_DESKTOP_VSCODE_CUSTOMIZATION.md:51",
+      "CORPUS/docs/devin/DEVIN_EXTENSION_AND_ENVIRONMENT_POLICY.md:22",
+      "CORPUS/docs/devin/DEVIN_EXTENSION_AND_ENVIRONMENT_POLICY.md:24",
+      "CORPUS/docs/devin/DEVIN_EXTENSION_AND_ENVIRONMENT_POLICY.md:28",
+      "CORPUS/docs/devin/DEVIN_WEB_ORG_SETUP.md:44"
+    ],
+    "counter_evidence_refs": [
+      "every cited target exists under CORPUS/ at 958b9ec",
+      "the same sweep found 0 broken relative Markdown links (these are backticked paths, not links)",
+      "CORPUS/.devin/rules/lab-law.md is also an always-on rule file, so its `AGENTS.md` pointer is loaded into every session in this repo"
+    ],
+    "confirmed": true,
+    "note": "New 2026-08-31, re-confirmed 2026-09-07. Consequence of the same consolidation as F6: the CORPUS package kept addressing itself as a repo root. Distinct from F5/F23, whose unresolved paths point at the absent CLI source, not at files present under another prefix. Verified from the vendoring half of the 2026-08-23 daily lineage's D-09; that lineage's single count is not reproduced here because this sweep separates the CORPUS-prefix class (23 in 6 files) from paths that resolve nowhere (55 in 11 files, largely CLI-repo paths already covered by F5/F23). The mirror-completeness half of D-09 is not carried.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "5913dc8c4f814721a1e72e8689c1a9dda1ee95ae150a58c860073dc4b9fdd42f",
+    "content_hash": "4210236948a9bc821984c2bf53a0c761fd4b749bd37a237bc89f87815e3a50fc"
+  },
+  "id": "4210236948a9bc821984c2bf53a0c761fd4b749bd37a237bc89f87815e3a50fc"
+}

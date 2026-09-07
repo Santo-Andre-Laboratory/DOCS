@@ -1,0 +1,49 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "86a7e801e5e125d27353e3c6e3e3710a5d84f9ffd991ef5417532cedc8a8cb2b",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-09-07T17:00:00Z",
+  "completed_at": "2026-09-07T17:00:00Z",
+  "subject_ref": "86a7e801e5e125d27353e3c6e3e3710a5d84f9ffd991ef5417532cedc8a8cb2b",
+  "idempotency_key": "evclose-2026-09-07-f33-github-automations-wired-to-404-corpus-repo",
+  "evidence_closure": {
+    "input_record_hash": "86a7e801e5e125d27353e3c6e3e3710a5d84f9ffd991ef5417532cedc8a8cb2b",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-09-07T17:00:00Z",
+    "completed_at": "2026-09-07T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "live automations auto-c702967bb2f84525b5bbd008c05ef4bc, auto-81f4d9313f634a21a07678a78ff8fbc8, auto-cb85040954fa496f8e2d15e752c15601 (read 2026-09-07): repository.full_name eq Santo-Andre-Laboratory/CORPUS, all enabled",
+      "GET https://api.github.com/repos/Santo-Andre-Laboratory/CORPUS -> HTTP 404 (authenticated, 2026-09-07)",
+      "GET https://api.github.com/orgs/Santo-Andre-Laboratory/repos -> ATLAS, AUTOMATION, DOCS, PROJECTIONS (DOCS pushed 2026-09-07T13:08:35Z; still nothing fires on it)",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:210",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:251-253",
+      "doc 13:251-253 wires the same three event automations to `Santo-Andre-Laboratory/Meu-Lab` (F11), a third repository name that also 404s — so the doc and the live layer are wrong in different ways"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f33-github-automations-wired-to-404-corpus-repo.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "86a7e801e5e125d27353e3c6e3e3710a5d84f9ffd991ef5417532cedc8a8cb2b"
+    },
+    "verification_basis": "External + internal: live automation conditions read 2026-09-07, authenticated GitHub org and repo probes, and doc 13 at DOCS@958b9ec. Whether CORPUS was deleted or renamed is still unknown (F6/F11); the finding asserts only that the filter value does not resolve for this token."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "640e1a310d66f8a1fe861fe10b3f57a3d644e1a937e98d4f04bfa44344b1ffa0",
+    "content_hash": "eb1c2e53d5e978f336885ceba4bfa58cd8bcf7f31f9371de63e0d9fd185aa282"
+  },
+  "id": "eb1c2e53d5e978f336885ceba4bfa58cd8bcf7f31f9371de63e0d9fd185aa282"
+}

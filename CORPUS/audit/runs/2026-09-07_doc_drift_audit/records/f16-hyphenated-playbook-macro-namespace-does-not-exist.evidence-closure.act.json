@@ -1,0 +1,53 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "10b5060d4be76156c8fb43cacd44d7d81eb8e7058f124f0ad35f6f80fdcee855",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-09-07T17:00:00Z",
+  "completed_at": "2026-09-07T17:00:00Z",
+  "subject_ref": "10b5060d4be76156c8fb43cacd44d7d81eb8e7058f124f0ad35f6f80fdcee855",
+  "idempotency_key": "evclose-2026-09-07-f16-hyphenated-playbook-macro-namespace-does-not-exist",
+  "evidence_closure": {
+    "input_record_hash": "10b5060d4be76156c8fb43cacd44d7d81eb8e7058f124f0ad35f6f80fdcee855",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-09-07T17:00:00Z",
+    "completed_at": "2026-09-07T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "CORPUS/devin/playbooks/lab-doc-audit.devin.md:1",
+      "CORPUS/devin/playbooks/lab-morning-brief.devin.md:1",
+      "CORPUS/devin/playbooks/lab-weekly-research-synthesis.devin.md:1",
+      "CORPUS/docs/devin/DEVIN_WEB_ORG_SETUP.md:46-52",
+      "CORPUS/docs/devin/DEVIN_SKILLS_PLAYBOOKS_SCHEDULES.md:28-35",
+      "CORPUS/.devin/instructions.md:55-59",
+      "CORPUS/devin/schedules/weekly_doc_drift_audit.schedule.json:6",
+      "CORPUS/devin/schedules/daily_morning_brief.schedule.json:6",
+      "live Devin Web org playbook registry, 2026-09-07: 16 playbooks, macros !lab_read_first !lab_morning_brief !lab_weekly_synthesis !lab_doc_drift_audit !lab_custody_audit !lab_war_room !lab_run_experiment !lab_verify_run !lab_critic !lab_fix_red_gate !lab_release_evidence !lab_new_agent !lab_new_grammar !lab_ui_lineage !lab_incident_postmortem !lab_verify_and_criticize (no hyphenated macro present)",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:291-295"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f16-hyphenated-playbook-macro-namespace-does-not-exist.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "10b5060d4be76156c8fb43cacd44d7d81eb8e7058f124f0ad35f6f80fdcee855"
+    },
+    "verification_basis": "External + internal: every playbook in the org was listed and read via devin_playbook_manage on 2026-09-07 (command trace in logs/audit_commands.md); the hyphenated names come from tracked files at Santo-Andre-Laboratory/DOCS@958b9ec."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "8c25c465e3755a469d83fb47c8e4f946492b766a598c54de078f623287a7f262",
+    "content_hash": "1c5fa4029ad8c56dc353edd2a7dd907bbf4a163135a5cfeb41d322bcd6e862ab"
+  },
+  "id": "1c5fa4029ad8c56dc353edd2a7dd907bbf4a163135a5cfeb41d322bcd6e862ab"
+}

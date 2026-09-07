@@ -1,0 +1,47 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "0b600daed405337f2b19e00008f952fb0f1c540fead3597cc959901a19c57444",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-09-07T17:00:00Z",
+  "completed_at": "2026-09-07T17:00:00Z",
+  "subject_ref": "0b600daed405337f2b19e00008f952fb0f1c540fead3597cc959901a19c57444",
+  "idempotency_key": "evclose-2026-09-07-f36-automations-grant-no-mcp-tools-while-doc13-designs-around-them",
+  "evidence_closure": {
+    "input_record_hash": "0b600daed405337f2b19e00008f952fb0f1c540fead3597cc959901a19c57444",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-09-07T17:00:00Z",
+    "completed_at": "2026-09-07T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "live automation registry, 2026-09-07: all six automations report 'MCP servers: (none ...)'",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:210",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:347-357",
+      "the absence of MCP write tools is *compliant* with CORPUS/.devin/rules/security.md:12 ('Privileged write MCP tools must be off by default'), so the live configuration is the safer one and doc 13 is the surface that should change"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f36-automations-grant-no-mcp-tools-while-doc13-designs-around-them.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "0b600daed405337f2b19e00008f952fb0f1c540fead3597cc959901a19c57444"
+    },
+    "verification_basis": "External + internal: the live automation registry read 2026-09-07 against doc 13 at DOCS@958b9ec. Scope limit: this observes the automations' tool grant only; it does NOT claim that no lab MCP server exists anywhere, which F4/F7/F9 already hold open."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "94e960343cfaa4fab1a4221f92d9d5e4783665020df7e010e49251474d80144b",
+    "content_hash": "8dbf5eb11d8964b283be04fd53dc017014ec751a8bce9e0347d4d4db54288a12"
+  },
+  "id": "8dbf5eb11d8964b283be04fd53dc017014ec751a8bce9e0347d4d4db54288a12"
+}

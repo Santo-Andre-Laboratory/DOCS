@@ -1,0 +1,47 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "a59730c0b5a340f7c365d9d8d0a1085e9b94765cf31b02cb8670e7fb4346e1bb",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-09-07T17:00:00Z",
+  "completed_at": "2026-09-07T17:00:00Z",
+  "subject_ref": "a59730c0b5a340f7c365d9d8d0a1085e9b94765cf31b02cb8670e7fb4346e1bb",
+  "idempotency_key": "evclose-2026-09-07-f31-autogen-knowledge-note-indexes-404-repo-with-unrooted-paths",
+  "evidence_closure": {
+    "input_record_hash": "a59730c0b5a340f7c365d9d8d0a1085e9b94765cf31b02cb8670e7fb4346e1bb",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-09-07T17:00:00Z",
+    "completed_at": "2026-09-07T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "live Devin Web knowledge note note-Santo-Andre-Laboratory-CORPUS-c4d8c3b8-autogen, body read 2026-09-07 (sections 'Top-Level Structure' and 'Purpose')",
+      "GET https://api.github.com/repos/Santo-Andre-Laboratory/CORPUS -> HTTP 404 (authenticated, 2026-09-07)",
+      "path resolution at DOCS@958b9ec: CORPUS/LAB_PACK.md, CORPUS/packs/santo-andre-lab, CORPUS/packs/santo-andre-lab/vectors, CORPUS/research/fronts EXIST; LAB_PACK.md, packs/, research/fronts, pack.act.json and CORPUS/pack.act.json do NOT",
+      "the note's conceptual content (Act, Envelope, Gate, Lens, Candidate, Ghosting, register-only) is consistent with CORPUS/LAB_PACK.md, so only its scope and paths are drift, not its substance"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f31-autogen-knowledge-note-indexes-404-repo-with-unrooted-paths.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "a59730c0b5a340f7c365d9d8d0a1085e9b94765cf31b02cb8670e7fb4346e1bb"
+    },
+    "verification_basis": "External + internal: the note body was read in this session (not taken from another run's report, which is why the 2026-08-24 run correctly declined to assert it) and each path it names was resolved against the working tree."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "9e0a2d79ad3128fccebec3e913c2eb97dbbffa4b9da5b7611cc926c19a2e33af",
+    "content_hash": "90debfe73aef8221357f5b460853c9e928d3db9adc7ee91db6a2d9d4711e774e"
+  },
+  "id": "90debfe73aef8221357f5b460853c9e928d3db9adc7ee91db6a2d9d4711e774e"
+}

@@ -1,0 +1,53 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "afb2bc2910f1e6ff1e2283a8bf9704ba88dfe7194e9a6717528f44edc4122ff4",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-09-07T17:00:00Z",
+  "completed_at": "2026-09-07T17:00:00Z",
+  "subject_ref": "afb2bc2910f1e6ff1e2283a8bf9704ba88dfe7194e9a6717528f44edc4122ff4",
+  "idempotency_key": "evclose-2026-09-07-f23-cli-source-layer-three-sizes-three-layouts",
+  "evidence_closure": {
+    "input_record_hash": "afb2bc2910f1e6ff1e2283a8bf9704ba88dfe7194e9a6717528f44edc4122ff4",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-09-07T17:00:00Z",
+    "completed_at": "2026-09-07T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "06_CLI_FOUNDERS_GUIDE.md:14",
+      "06_CLI_FOUNDERS_GUIDE.md:114",
+      "02_UNIVERSAL_INBOX_V2.md:105",
+      "17_LAB_FOUNDERS_GUIDE.md:162",
+      "17_LAB_FOUNDERS_GUIDE.md:882",
+      "15_LAB_CLOCK.md:216-220",
+      "15_LAB_CLOCK.md:264",
+      "14_LAB_ACP_AGENT_PLAN.md:252-257",
+      "HANDOFF.md:9-45",
+      "working tree at 958b9ec: no `cli/`, `src/`, `crates/` or `lab-acp/` path is tracked (`git ls-files | grep -c main.rs` -> 0)"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f23-cli-source-layer-three-sizes-three-layouts.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "afb2bc2910f1e6ff1e2283a8bf9704ba88dfe7194e9a6717528f44edc4122ff4"
+    },
+    "verification_basis": "Internal to Santo-Andre-Laboratory/DOCS@958b9ec: the cited line-count claims contradict each other within the repo, independently of whether the CLI repo is reachable."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "d8161de4242d8df7abbfbf6a139bb9c5e5a4fe90ce62965da0dac41e8fd42fde",
+    "content_hash": "9811170be58f47f20495593016b2dfcdc6b277943fb3670d95cb0c6742409feb"
+  },
+  "id": "9811170be58f47f20495593016b2dfcdc6b277943fb3670d95cb0c6742409feb"
+}

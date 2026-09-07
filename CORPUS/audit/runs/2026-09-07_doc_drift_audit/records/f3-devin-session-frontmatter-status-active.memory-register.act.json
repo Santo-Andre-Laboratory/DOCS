@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "devin-session.v1.md frontmatter `status: active` contradicts its Deprecated body and catalog classification",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-09-07T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "medium",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-09-07_doc_drift_audit",
+    "finding_slug": "f3-devin-session-frontmatter-status-active",
+    "drift_type": "internal_contradiction / metadata-vs-body",
+    "severity": "medium",
+    "expected": "A deprecated process contract should not carry `status: active` in frontmatter; PROCESS_CATALOG.md classifies it as Deprecated and its own body is titled 'Start Devin Session (Deprecated)'.",
+    "found": "Frontmatter declares `status: active` (S4) while the body (S19-25) says Deprecated / superseded.",
+    "evidence_refs": [
+      "09_processes/lab/processes/devin-session.v1.md:4",
+      "09_processes/lab/processes/devin-session.v1.md:19-25"
+    ],
+    "counter_evidence_refs": [
+      "09_processes/lab/PROCESS_CATALOG.md:65-71"
+    ],
+    "confirmed": true,
+    "note": "This drift is the likely upstream cause of F2: a snapshot generator reading frontmatter `status: active` would classify a deprecated process as runnable. Unchanged since 2026-07-27.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "d1e5527d7ff9358f681ae4328f11d1f2893c4c9096fcd5c2efce7c81ebbe2462",
+    "content_hash": "214d208dd6877bd55b035c3ee489b80be9692175a5e09792232684f00a1f2fb5"
+  },
+  "id": "214d208dd6877bd55b035c3ee489b80be9692175a5e09792232684f00a1f2fb5"
+}

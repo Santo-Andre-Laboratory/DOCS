@@ -1,0 +1,50 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "7f485433fb55d2e926e96c19d55a3ebeb0dba11ebe3a9b6c067fe740c6daeaad",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-09-07T17:00:00Z",
+  "completed_at": "2026-09-07T17:00:00Z",
+  "subject_ref": "7f485433fb55d2e926e96c19d55a3ebeb0dba11ebe3a9b6c067fe740c6daeaad",
+  "idempotency_key": "evclose-2026-09-07-f28-three-documented-daily-brief-times",
+  "evidence_closure": {
+    "input_record_hash": "7f485433fb55d2e926e96c19d55a3ebeb0dba11ebe3a9b6c067fe740c6daeaad",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-09-07T17:00:00Z",
+    "completed_at": "2026-09-07T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:239",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:291",
+      "CORPUS/devin/schedules/daily_morning_brief.schedule.json:3-5",
+      "CORPUS/schedules/daily_research_clock.yaml:1-24",
+      "CORPUS/docs/DAILY_WEEKLY_MONTHLY_CYCLES.md:9-24",
+      "CORPUS/contracts/registered_daily_research_clock_v1.candidate.act.json:6",
+      "15_LAB_CLOCK.md:264-275 describes a fourth mechanism (`lab clock` reading due acts from logline_acts), i.e. no tracked surface reconciles the three times"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f28-three-documented-daily-brief-times.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "7f485433fb55d2e926e96c19d55a3ebeb0dba11ebe3a9b6c067fe740c6daeaad"
+    },
+    "verification_basis": "Internal to Santo-Andre-Laboratory/DOCS@958b9ec: the three cited surfaces disagree with each other; file contents captured in logs/audit_commands.md."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "09906761205c96f24cd20589ec5001f303b376d361a35c6f8eea0d997bb01a29",
+    "content_hash": "31c06cd58d2ca7dae535b6020b5af7e62f8a96be0c8da8794ffc237cdd8e7d51"
+  },
+  "id": "31c06cd58d2ca7dae535b6020b5af7e62f8a96be0c8da8794ffc237cdd8e7d51"
+}

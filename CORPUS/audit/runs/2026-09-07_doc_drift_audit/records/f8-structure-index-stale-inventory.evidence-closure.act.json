@@ -1,0 +1,50 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "4a0886006fc64921b37f433f6c001ddd576a3f5858fb0bb6619361a38f9f4e6a",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-09-07T17:00:00Z",
+  "completed_at": "2026-09-07T17:00:00Z",
+  "subject_ref": "4a0886006fc64921b37f433f6c001ddd576a3f5858fb0bb6619361a38f9f4e6a",
+  "idempotency_key": "evclose-2026-09-07-f8-structure-index-stale-inventory",
+  "evidence_closure": {
+    "input_record_hash": "4a0886006fc64921b37f433f6c001ddd576a3f5858fb0bb6619361a38f9f4e6a",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-09-07T17:00:00Z",
+    "completed_at": "2026-09-07T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "00_STRUCTURE.md:3",
+      "00_STRUCTURE.md:10-26",
+      "00_STRUCTURE.md:90-124",
+      "test_hello.txt:1",
+      "17_LAB_FOUNDERS_GUIDE.md (exists at repo root; not listed in 00_STRUCTURE.md)",
+      "HANDOFF.md (exists at repo root; not listed in 00_STRUCTURE.md)",
+      "logs/audit_commands.md (git ls-files | wc -l => 313; grep for 17_LAB/HANDOFF/test_hello in 00_STRUCTURE.md => no tree entry)"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f8-structure-index-stale-inventory.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "4a0886006fc64921b37f433f6c001ddd576a3f5858fb0bb6619361a38f9f4e6a"
+    },
+    "verification_basis": "Internal to Santo-Andre-Laboratory/DOCS@958b9ec: files that exist in the working tree are missing from the index doc that claims to describe the structure, and the tracked-file count differs from the stated count. Commands captured in logs/audit_commands.md."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "5d422ef50016bad5654f099dd51f265d55b1983dad21166cf106f9acdc16daa9",
+    "content_hash": "d0e21658308f3b21bb5b5eedbef1eaaaef9b6e8f24eeb7db6bbc73dd5e000a34"
+  },
+  "id": "d0e21658308f3b21bb5b5eedbef1eaaaef9b6e8f24eeb7db6bbc73dd5e000a34"
+}

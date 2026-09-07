@@ -1,0 +1,51 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "GHOST (resolved 2026-08-31): the 8 auto-generated repo index knowledge notes missing from the 2026-08-24 registry view are visible again, so nothing was deleted",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "create_ghost_record",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-09-07T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "low",
+    "ghost"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-09-07_doc_drift_audit",
+    "finding_slug": "f29-ghost-autogen-repo-index-notes-not-in-registry-view",
+    "drift_type": "conflicting observations of an external registry (GHOST, resolved this week)",
+    "severity": "low",
+    "expected": "Two audit sessions one day apart should see the same Devin Web knowledge registry, and a repo-scoped note should be scoped to a repo that resolves.",
+    "found": "The 2026-08-23 daily lineage recorded 24 knowledge notes (16 Lab-era + 8 auto-generated repo index notes); the 2026-08-24 weekly run's view showed 16 and no repo-pinned notes, so this Ghost held open the question deletion-vs-invisibility. This session's view shows 24 notes — the same 16 Lab-era notes plus the 8 autogen indexes, including 'Auto-generated (v3.1) index of Santo-Andre-Laboratory/CORPUS' and indexes of ATLAS, four LogLine-Foundation repos and danvoulez/ENTERPRISE-AGENTS. The notes were therefore never deleted: the 2026-08-24 view was incomplete. The Ghost resolves in the invisibility direction, and the substantive drift it was shielding is now registered as F31.",
+    "evidence_refs": [
+      "2026-08-23 daily lineage report artifacts/report.md:69 (24 notes = 16 Lab-era + 8 autogen repo index)",
+      "CORPUS/audit/runs/2026-08-24_doc_drift_audit/README.md:143-153 (the Ghost as opened last week: 16 notes)",
+      "live Devin Web knowledge registry, 2026-08-31: knowledge listing -> 'Found 24 knowledge note(s)', comprising the 16 Lab-era notes and 8 '*-autogen' repo index notes",
+      "GET https://api.github.com/repos/Santo-Andre-Laboratory/CORPUS -> HTTP 404 (authenticated, 2026-08-31)"
+    ],
+    "counter_evidence_refs": [
+      "4 of the 16 visible notes (Lab Structure, Lab Terminology Transition, Lab Vision, Lab Doctrine) carry trigger 'auto', so the registry does surface some auto-triggered notes to this session"
+    ],
+    "confirmed": false,
+    "note": "Kept as a Ghost record (confirmed=False) because what it registers is an observation conflict, not a doc defect — but the conflict is now settled: 24 notes visible on 2026-08-31 refutes deletion. The lesson for this lineage is methodological: a knowledge-registry count is a per-session view, not a fact about the org, so counts must be cited with the session that observed them (this is why last week's run correctly refused to assert the note's contents from another run's report). The content claim that was withheld last week is made this week only because the note body was read here — see F31. Register-only: this audit does not edit or delete knowledge notes. 2026-09-07 postscript: this session's listing returned 16 notes again, yet the same session was handed the body of the CORPUS autogen note by the knowledge-hint mechanism — so the note exists and the listing is the incomplete surface. The resolution stands; the per-session-view lesson is reinforced, not weakened.",
+    "resolution": "CLOSED 2026-08-31 in the invisibility direction: the 8 autogen notes exist and are visible again; no deletion occurred. Derived confirmed finding: F31.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "4bf68027dbe03d884ab83f3deecd7bbf8842e0c7f5975fe8d2850b77ac538a7a",
+    "content_hash": "ee70d11b1b3ee18c3f56fd6479f3cc7397461d431e9f941911e1df51670d6927"
+  },
+  "id": "ee70d11b1b3ee18c3f56fd6479f3cc7397461d431e9f941911e1df51670d6927"
+}

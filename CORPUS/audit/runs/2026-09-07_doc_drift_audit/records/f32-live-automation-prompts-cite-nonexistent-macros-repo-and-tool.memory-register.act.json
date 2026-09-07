@@ -1,0 +1,49 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "Live automation prompts order work through a macro, a repo and a CLI tool that do not exist",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-09-07T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "high",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-09-07_doc_drift_audit",
+    "finding_slug": "f32-live-automation-prompts-cite-nonexistent-macros-repo-and-tool",
+    "drift_type": "invented wiring / unrunnable instruction (live layer)",
+    "severity": "high",
+    "expected": "An enabled automation's prompt should name playbook macros that resolve in the org registry and repos/tools that exist.",
+    "found": "The weekly audit automation's prompt says 'using the !lab_doc_audit playbook' — no such macro exists (the live macro is !lab_doc_drift_audit); this session received that prompt verbatim. The 6-hourly 'Lab Pulse' automation's prompt says 'Run the Santo Andre Morning War Room playbook (!war_room). Clone lab-bootstrap, validate all .act.json files with loglinecanon, run the test suite' — the live macro is !lab_war_room, GET /repos/Santo-Andre-Laboratory/lab-bootstrap returns HTTP 404, and neither `lab-bootstrap` nor `loglinecanon` appears in any tracked file outside _archive/. That automation has fired as recently as 2026-09-07T12:00:10Z and is reported as 'succeeded'.",
+    "evidence_refs": [
+      "live automation auto-ea47f2ec2cbe4c83aa4c2253956ac634 action prompt (read 2026-09-07): '!lab_doc_audit'",
+      "live automation auto-8b82c1aa14ad46738db75766eb47eb85 action prompt (read 2026-09-07): '!war_room', 'Clone lab-bootstrap', 'validate all .act.json files with loglinecanon'",
+      "live playbook registry 2026-09-07: 16 playbooks; macros !lab_doc_drift_audit and !lab_war_room; no !lab_doc_audit and no !war_room",
+      "GET https://api.github.com/repos/Santo-Andre-Laboratory/lab-bootstrap -> HTTP 404 (authenticated, 2026-09-07); org repos are ATLAS, AUTOMATION, DOCS, PROJECTIONS",
+      "grep -rn 'lab-bootstrap|loglinecanon' over tracked *.md outside _archive/ -> 0 matches"
+    ],
+    "counter_evidence_refs": [],
+    "confirmed": true,
+    "note": "New 2026-08-31, re-confirmed 2026-09-07. F16 found the hyphenated macro namespace in tracked files; this is the same defect one layer out, in the live automation layer, where it is executable: an enabled automation with a 5-ACU budget fires four times a day carrying instructions that cannot be followed as written, and its 'succeeded' runs are precisely the fake-green shape CORPUS/.devin/rules/no-fake-green.md forbids. This finding is also self-referential evidence: this very audit was requested with a macro that does not exist. Register-only — fixing the prompts is an owner action in Devin Web.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "3c30a489488cd78c9cdb0ed13057d365f24c3b02027f91f2410a39bdd39822a4",
+    "content_hash": "1a85d915588a237c2eb1cc0d2d972dfe8e0107585d400aa4f5bafeab7b0df4ab"
+  },
+  "id": "1a85d915588a237c2eb1cc0d2d972dfe8e0107585d400aa4f5bafeab7b0df4ab"
+}
