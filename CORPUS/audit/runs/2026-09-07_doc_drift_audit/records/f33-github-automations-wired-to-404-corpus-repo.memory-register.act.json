@@ -1,0 +1,51 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "Three enabled GitHub automations filter on `Santo-Andre-Laboratory/CORPUS`, a repository that no longer resolves",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-09-07T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "medium",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-09-07_doc_drift_audit",
+    "finding_slug": "f33-github-automations-wired-to-404-corpus-repo",
+    "drift_type": "stale path / dead wiring (live layer)",
+    "severity": "medium",
+    "expected": "Event-triggered automations should filter on repositories that exist — and, after the consolidation into DOCS, on the repository where the work now happens.",
+    "found": "'CORPUS - PR Opened -> Verification', 'CORPUS - CI Failure Investigation' and 'CORPUS - Release Tag -> Evidence Bundle' are all enabled and all condition on repository.full_name eq 'Santo-Andre-Laboratory/CORPUS', which returns HTTP 404. Their last-invocation fields show the PR automation last fired 2026-06-16T04:10:08Z (before the consolidation) and the other two never. Meanwhile every audit branch, PR and CI event of this lineage happens in DOCS, where no automation is wired — including the PR-verification loop doc 13 presents as the review mechanism.",
+    "evidence_refs": [
+      "live automations auto-c702967bb2f84525b5bbd008c05ef4bc, auto-81f4d9313f634a21a07678a78ff8fbc8, auto-cb85040954fa496f8e2d15e752c15601 (read 2026-09-07): repository.full_name eq Santo-Andre-Laboratory/CORPUS, all enabled",
+      "GET https://api.github.com/repos/Santo-Andre-Laboratory/CORPUS -> HTTP 404 (authenticated, 2026-09-07)",
+      "GET https://api.github.com/orgs/Santo-Andre-Laboratory/repos -> ATLAS, AUTOMATION, DOCS, PROJECTIONS (DOCS pushed 2026-09-07T13:08:35Z; still nothing fires on it)",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:210",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:251-253"
+    ],
+    "counter_evidence_refs": [
+      "doc 13:251-253 wires the same three event automations to `Santo-Andre-Laboratory/Meu-Lab` (F11), a third repository name that also 404s — so the doc and the live layer are wrong in different ways"
+    ],
+    "confirmed": true,
+    "note": "New 2026-08-31, re-confirmed 2026-09-07. F11 registered the doc-level Meu-Lab wiring; this is the live-layer equivalent and explains an operational silence rather than a paper contradiction: PRs opened by these audits are never verified by the automation that exists to verify them. Register-only.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "5d60cff5403d44e3ee6456b971357fd1f8d39748009564dd88beca4cdb1c96eb",
+    "content_hash": "86a7e801e5e125d27353e3c6e3e3710a5d84f9ffd991ef5417532cedc8a8cb2b"
+  },
+  "id": "86a7e801e5e125d27353e3c6e3e3710a5d84f9ffd991ef5417532cedc8a8cb2b"
+}

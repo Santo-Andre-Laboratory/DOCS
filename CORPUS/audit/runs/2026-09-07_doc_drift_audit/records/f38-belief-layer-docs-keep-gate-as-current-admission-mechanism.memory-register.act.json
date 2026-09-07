@@ -1,0 +1,70 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "Active belief-layer docs and all ten research-front profiles still describe the Gate as the current admission mechanism, which 12_TERMINOLOGY_TRANSITION.md supersedes",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-09-07T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "medium",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-09-07_doc_drift_audit",
+    "finding_slug": "f38-belief-layer-docs-keep-gate-as-current-admission-mechanism",
+    "drift_type": "superseded terminology as current mechanism / contradiction with 12_TERMINOLOGY_TRANSITION",
+    "severity": "medium",
+    "expected": "12_TERMINOLOGY_TRANSITION.md:28 maps Gate -> 'activation boundary / process contract evaluator' and :31 maps 'Candidate -> Gate -> Act' -> 'register -> evaluate -> activate'; :14 scopes the transition to the active root docs; :33 keeps 'Gate' only as a component name inside 'Lab core', and the doc allows ActGraph-era terms for historical reference only. Active docs should therefore describe admission as process-contract activation, not as passing a Gate.",
+    "found": "04_DYNAMIC_PROJECTIONS.md:129-172 builds its 'cognitive loop' on 'the gate checks / gate accepts / the gate runs `lab cite` ... and admits' in the present tense; 05_ATTENTION_FIELD.md:152,687 asks whether a record 'require[s] gate admission'; 16_LAB_PRODUCTION_RUNBOOK.md:177 assigns `lab-8gb` 'the canonical clock and admission gate'; 10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:468-469 states Axiom A15 'Gate explicitness' and :1083 tests 'the gate it declares'; all ten 10_research/fronts/*/profile.md:29 read 'This front does not admit findings without Dan/Gate'; and 10_research/fronts/human-ai-relay-as-actstream/CARD_LENS.md:4,22,35,41,44 makes 'the gate' the only thing that turns a card into an admitted Act. None of these is marked historical. CORPUS/LAB_PACK.md:122-157 also builds the flow on 'gate validates', but it is a Lab-Pack-era pack document, not a root doc, and is cited as context only.",
+    "evidence_refs": [
+      "04_DYNAMIC_PROJECTIONS.md:129",
+      "04_DYNAMIC_PROJECTIONS.md:136-137",
+      "04_DYNAMIC_PROJECTIONS.md:142",
+      "04_DYNAMIC_PROJECTIONS.md:155",
+      "04_DYNAMIC_PROJECTIONS.md:170",
+      "05_ATTENTION_FIELD.md:152",
+      "05_ATTENTION_FIELD.md:687",
+      "16_LAB_PRODUCTION_RUNBOOK.md:177",
+      "10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:468-469",
+      "10_FORMAL_FOUNDATIONS_OF_LOGLINE.md:1083",
+      "10_research/fronts/ghost-records/profile.md:29",
+      "10_research/fronts/tuple-chemistry/profile.md:29",
+      "10_research/fronts/human-ai-relay-as-actstream/CARD_LENS.md:4",
+      "10_research/fronts/human-ai-relay-as-actstream/CARD_LENS.md:22",
+      "10_research/fronts/human-ai-relay-as-actstream/CARD_LENS.md:35",
+      "10_research/fronts/human-ai-relay-as-actstream/CARD_LENS.md:41",
+      "10_research/fronts/human-ai-relay-as-actstream/CARD_LENS.md:44",
+      "repo-wide case-insensitive search 2026-09-07 for the word 'gate' in tracked *.md outside _archive/, external/, CORPUS/audit/, 12_TERMINOLOGY_TRANSITION.md and 15_LAB_CLOCK.md (historical uses): all 10 fronts' profile.md:29 match"
+    ],
+    "counter_evidence_refs": [
+      "12_TERMINOLOGY_TRANSITION.md:14",
+      "12_TERMINOLOGY_TRANSITION.md:28",
+      "12_TERMINOLOGY_TRANSITION.md:31",
+      "12_TERMINOLOGY_TRANSITION.md:33",
+      "08_MONGO_AS_INVISIBLE_PROJECTION.md:5 ('It is not a gate' — the only root doc that uses the term negatively, and consistently)",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:84 ('gate admissions' explicitly tagged 'from the ActGraph era' — correct historical use, not flagged)",
+      "15_LAB_CLOCK.md (historical lineage references, permitted by 12 — not flagged)"
+    ],
+    "confirmed": true,
+    "note": "New 2026-09-07; the belief-layer generalisation of F35, which covered only the always-on rule files under CORPUS/.devin/. F35 and F38 together mean the Gate is asserted as admitter in every layer a session reads: rules, root docs, research fronts. 10_FORMAL_FOUNDATIONS is the delicate case — it is the doctrinal source, so either A15 should be re-expressed as activation-boundary explicitness or 12 should say A15 is exempt; this audit registers the contradiction and does not pick. Corroborated by the 2026-09-06 lineage's DA-04, re-verified line by line here (its `05:152,687`, `16:177`, `10:198` refs resolve; `10:198` reads 'pre-admission checks' and is NOT counted here). Register-only.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "748074961f2070a4d7d5937497b587d9ab2780dfb2500208d555b7f7bebc316c",
+    "content_hash": "4142284f52fd408b630c575a100d572dabad1c36f87d4eb7b2c5618d655ed4b5"
+  },
+  "id": "4142284f52fd408b630c575a100d572dabad1c36f87d4eb7b2c5618d655ed4b5"
+}

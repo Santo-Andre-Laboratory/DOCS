@@ -1,0 +1,62 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "Two process contracts wake and require `evidence_store`, an infrastructure component defined nowhere in the repo; the catalog lists one of them as plainly Active anyway",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-09-07T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "medium",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-09-07_doc_drift_audit",
+    "finding_slug": "f37-evidence-store-infra-declared-but-defined-nowhere",
+    "drift_type": "invented wiring / missing evidence / catalog category contradiction",
+    "severity": "medium",
+    "expected": "PROCESS_CATALOG.md:9,17,29 defines its tiers by infrastructure: 'Always available' = no external infrastructure; 'Active' = can run when required infrastructure is available; 'Active but Infra-Dependent' = requires infrastructure that may not be configured. A process that declares `requires_infra: evidence_store` should sit in the infra-dependent tier (as worker_run does for `local_worker`), and the component it names should be defined or pointed to somewhere in the repo (docs 06/13/15/16/17, CORPUS/mcp, HANDOFF.md, or a process file).",
+    "found": "`evidence-closure.v1.md:9-12` and `research-experiment.v1.md:11,14` declare `wakes`/`requires_infra: evidence_store`; TEMPLATE.md:10,12 offers it as a legal infra value; doc 13:109,114, doc 17:267,272, PROCESS_CATALOG.md:24 and CURRENT_RUNNABLE_PROCESSES.md:18 repeat it as the wake target. No tracked file outside `_archive/` defines, describes, configures or implements an `evidence_store` — a repo-wide search for the token returns only those declarations. Yet PROCESS_CATALOG.md places evidence_closure under 'Active' (:15-26) next to route_to_devin, while worker_run — whose `local_worker` dependency has exactly the same shape — sits under 'Active but Infra-Dependent' (:35). Every audit run in this lineage (this one included) emits `activate.evidence_closure.v1` records whose contract names infrastructure that does not observably exist; the records remain register-only candidates, so nothing is falsely closed, but the contract's own activation precondition is unmet by definition.",
+    "evidence_refs": [
+      "09_processes/lab/processes/evidence-closure.v1.md:9-12",
+      "09_processes/lab/processes/research-experiment.v1.md:11",
+      "09_processes/lab/processes/research-experiment.v1.md:14",
+      "09_processes/lab/processes/TEMPLATE.md:10",
+      "09_processes/lab/processes/TEMPLATE.md:12",
+      "09_processes/lab/PROCESS_CATALOG.md:24",
+      "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md:18",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:109",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:114",
+      "17_LAB_FOUNDERS_GUIDE.md:267",
+      "17_LAB_FOUNDERS_GUIDE.md:272",
+      "repo-wide search 2026-09-07 for `evidence_store` in tracked *.md/*.json outside _archive/: 13 hits, all declarations above, 0 definitions"
+    ],
+    "counter_evidence_refs": [
+      "09_processes/lab/PROCESS_CATALOG.md:9",
+      "09_processes/lab/PROCESS_CATALOG.md:17",
+      "09_processes/lab/PROCESS_CATALOG.md:29",
+      "09_processes/lab/PROCESS_CATALOG.md:35",
+      "09_processes/lab/processes/worker-run.v1.md:9-12"
+    ],
+    "confirmed": true,
+    "note": "New 2026-09-07. Independently re-verified at HEAD after the parallel 2026-09-06 lineage (09_processes/lab/audits/2026-09-06_doc_drift/, DA-07) flagged `evidence_store` as a ghost inside a broader MCP-wiring finding; here it is carved out on its own because the catalog-tier contradiction is a confirmable in-repo defect, not a ghost. Sibling of F4 (MCP tools with no implementation) and F24 (generator that does not exist): a name is used as if it were wiring. Register-only.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "70672c512dede41f61a5496cba66cafeba55082ea85e6293bf4670ed1ed97bac",
+    "content_hash": "083d55e70e1abbe380e52ddcbc436245801b6fa84812ab6a88da72983bac9db4"
+  },
+  "id": "083d55e70e1abbe380e52ddcbc436245801b6fa84812ab6a88da72983bac9db4"
+}

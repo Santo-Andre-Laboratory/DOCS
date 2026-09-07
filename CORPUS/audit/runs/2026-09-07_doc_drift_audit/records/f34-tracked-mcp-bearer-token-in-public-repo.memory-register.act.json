@@ -1,0 +1,49 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "A tracked `.devin/config.local.json` carries an MCP Bearer token in a public repository, in a file its own template says is gitignored",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-09-07T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "critical",
+    "confirmed"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-09-07_doc_drift_audit",
+    "finding_slug": "f34-tracked-mcp-bearer-token-in-public-repo",
+    "drift_type": "security / secret in tracked file / contradiction with own policy",
+    "severity": "critical",
+    "expected": "CORPUS/.devin/rules/security.md:8 and CORPUS/.devin/config.local.json.example require that secrets never enter docs, prompts, candidate Acts, run reports or screenshots; the example file states in its `_comment` that config.local.json 'is gitignored - never commit secrets'.",
+    "found": "`.devin/config.local.json` is TRACKED at the repo root (since the initial commit 958b9ec) and contains an `mcpServers` entry pointing at https://mcp.devin.ai/mcp with an Authorization header of the form 'Bearer <token>'. The repository is PUBLIC (GitHub API: private=false). The only .gitignore in the repo ignores `.DS_Store` / `**/.DS_Store` and nothing else, so the file the template calls gitignored is not ignored. The token value is NOT reproduced in this run folder or in any log here.",
+    "evidence_refs": [
+      "git ls-files -> .devin/config.local.json is tracked; git log -- .devin/config.local.json -> 958b9ec",
+      ".gitignore:1-2 (only .DS_Store entries)",
+      "CORPUS/.devin/config.local.json.example:2 ('This file is gitignored - never commit secrets')",
+      "CORPUS/.devin/rules/security.md:8",
+      "GET https://api.github.com/orgs/Santo-Andre-Laboratory/repos -> DOCS private=false (2026-09-07)"
+    ],
+    "counter_evidence_refs": [],
+    "confirmed": true,
+    "note": "New to this lineage this week, independently re-verified from the 2026-08-30 daily lineage's DRIFT-012. It is the only critical-severity finding this lineage has opened, and unlike every other finding it is not merely a paper defect: a tracked credential in a public repo cannot be closed by a documentation fix. Owner action (rotate the token, untrack the file, add it to .gitignore, and decide whether history needs rewriting) sits outside this audit's register-only mandate; the audit deliberately did not edit, move or delete the file, because doing so silently would destroy the evidence and would not rotate the credential.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "a253c4270010d2c0d08a6af10bac91968e741a21f58e8ebd79029ad119ecc6e3",
+    "content_hash": "e118c9585a98c96b787ac8529d33d6b6da28e1b4b165b61e109904c55da5adb1"
+  },
+  "id": "e118c9585a98c96b787ac8529d33d6b6da28e1b4b165b61e109904c55da5adb1"
+}

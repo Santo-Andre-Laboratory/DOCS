@@ -1,0 +1,49 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "100c937472ca47a2b7ecc7e19bcd254a9abc48e1ea1fa5709efeda40147066ec",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-09-07T17:00:00Z",
+  "completed_at": "2026-09-07T17:00:00Z",
+  "subject_ref": "100c937472ca47a2b7ecc7e19bcd254a9abc48e1ea1fa5709efeda40147066ec",
+  "idempotency_key": "evclose-2026-09-07-f17-doc13-legacy-inventory-contradicts-own-rebuild-log",
+  "evidence_closure": {
+    "input_record_hash": "100c937472ca47a2b7ecc7e19bcd254a9abc48e1ea1fa5709efeda40147066ec",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-09-07T17:00:00Z",
+    "completed_at": "2026-09-07T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:8",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:43",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:301",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:460-465",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:471-475",
+      "live Devin Web org, 2026-09-07: 16 playbooks (all Lab-era) and 16 knowledge notes (Lab Structure, Lab Terminology Transition, Lab Vision, Lab Doctrine, Lab Process Catalog, Lab Content vs Envelope, Lab Activation States, Lab Field Completion Rules, Lab Formal Foundations, Lab Run Folder Standard, Lab Devin Boundary, Lab No Fake Green, Lab Research Method, Lab Verification & Critique, Lab Security & Trust, Lab External References)"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f17-doc13-legacy-inventory-contradicts-own-rebuild-log.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "100c937472ca47a2b7ecc7e19bcd254a9abc48e1ea1fa5709efeda40147066ec"
+    },
+    "verification_basis": "External + internal: devin_playbook_manage / devin_knowledge_manage listings on 2026-09-07 corroborate the rebuild log and refute the present-tense inventory lines in the same document."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "0a55f1ef09a612bd67f6ac0486e24436b9757e64d8003e90e52e0afa007d9442",
+    "content_hash": "682f29e9ea183c0c8bfd6de3ae9386e5691ee3a05295aa38459aa88118ac0b7e"
+  },
+  "id": "682f29e9ea183c0c8bfd6de3ae9386e5691ee3a05295aa38459aa88118ac0b7e"
+}

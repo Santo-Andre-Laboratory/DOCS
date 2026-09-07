@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "verify_evidence",
+  "this": "d81f9e9a2049fea6b4b7fef0a580d3d569717508f8deb33ff5f66e7f5e9aed51",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "submit_result_candidate",
+  "if_doubt": "request_missing_artifacts",
+  "if_not": "mark_evidence_incomplete",
+  "status": "registered",
+  "process": "activate.evidence_closure.v1",
+  "kind": "evidence",
+  "observed_at": "2026-09-07T17:00:00Z",
+  "completed_at": "2026-09-07T17:00:00Z",
+  "subject_ref": "d81f9e9a2049fea6b4b7fef0a580d3d569717508f8deb33ff5f66e7f5e9aed51",
+  "idempotency_key": "evclose-2026-09-07-f18-terminology-transition-open-decision-and-doc-range",
+  "evidence_closure": {
+    "input_record_hash": "d81f9e9a2049fea6b4b7fef0a580d3d569717508f8deb33ff5f66e7f5e9aed51",
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-09-07T17:00:00Z",
+    "completed_at": "2026-09-07T17:00:00Z",
+    "result_status": "confirmed_drift",
+    "evidence_refs": [
+      "12_TERMINOLOGY_TRANSITION.md:14",
+      "12_TERMINOLOGY_TRANSITION.md:38",
+      "09_processes/lab/PROCESS_CATALOG.md:15-20",
+      "09_processes/lab/processes/route-to-devin.v1.md",
+      "working tree: 12_…, 13_…, 14_…, 15_…, 16_…, 17_… all tracked at 958b9ec"
+    ],
+    "logs_or_trace": "logs/audit_commands.md + README.md",
+    "artifact_refs": [
+      "records/f18-terminology-transition-open-decision-and-doc-range.memory-register.act.json"
+    ],
+    "artifact_hashes": {
+      "memory_register_content_hash": "d81f9e9a2049fea6b4b7fef0a580d3d569717508f8deb33ff5f66e7f5e9aed51"
+    },
+    "verification_basis": "Internal to Santo-Andre-Laboratory/DOCS@958b9ec: the cited lines conflict with the process catalog and the working-tree listing in the same repo."
+  },
+  "does_not": "This closure does NOT admit truth and does NOT fix the docs. It closes evidence that the drift exists.",
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "f51948783a974bd5766d3455250414184a3ac6ab5b7d75ad13b5f73c2f8125f6",
+    "content_hash": "87dd497ea4c64430d0f562fa2e060bbea0e2d10a27909d839f3ddc544c634cf8"
+  },
+  "id": "87dd497ea4c64430d0f562fa2e060bbea0e2d10a27909d839f3ddc544c634cf8"
+}

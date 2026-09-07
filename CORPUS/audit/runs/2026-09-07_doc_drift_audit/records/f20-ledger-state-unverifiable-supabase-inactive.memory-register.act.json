@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin_lab_doc_drift_audit",
+  "did": "observed",
+  "this": "Every ledger claim in the corpus is unverified: the Supabase project was not queried in this audit",
+  "when": "2026-09-07T17:00:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "create_ghost_record",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "memory",
+  "registered_at": "2026-09-07T17:00:00Z",
+  "source": "lab-doc-audit (skill: lab-doc-audit, playbook: !lab_doc_drift_audit)",
+  "tags": [
+    "doc-audit",
+    "drift",
+    "high",
+    "ghost"
+  ],
+  "doc_audit": {
+    "request": "doc-audit",
+    "run_id": "2026-09-07_doc_drift_audit",
+    "finding_slug": "f20-ledger-state-unverifiable-supabase-inactive",
+    "drift_type": "missing evidence / ghost",
+    "severity": "high",
+    "expected": "Claims about ledger contents (that `public.logline_acts` holds the admitted Acts, that the legacy `public.lab_log` table has been dropped by migrations/2026-06-21_drop_legacy_lab_log.sql, that the founding chain of 13 Acts and `c0551d65…` are admitted) should be backed by a ledger read.",
+    "found": "No ledger query was made. The parallel 2026-08-16 lineage reports Supabase project `ipfbjwhnhgbxoynqmfxz` as INACTIVE. Reactivating a paused production database is an external effect requiring review, so it was deliberately not attempted. F1/F4 are therefore proven as DOC-level contradictions only; the ledger's actual state is unknown.",
+    "evidence_refs": [
+      "00_STRUCTURE.md:138",
+      "migrations/2026-06-21_drop_legacy_lab_log.sql:7-8",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:66",
+      "CORPUS/ECOSYSTEM.md:90-92"
+    ],
+    "counter_evidence_refs": [],
+    "confirmed": false,
+    "note": "NOT a claim that any ledger statement is false — unknown is not false. Registered as a Ghost so the gap is visible instead of implied: three consecutive weekly runs have asserted doc-level drift about `lab_log` without ever reading the ledger. Closing this Ghost requires an owner-approved read of the Supabase project (an external effect), not another doc pass. Matches D9 of the 2026-08-16 lineage.",
+    "remediation": "register-only; do NOT fix docs silently. Fix requires a follow-up content record + review."
+  },
+  "hashes": {
+    "algorithm": "sha256",
+    "tuple_hash": "150ecb9854c6172387c117f6157edcc41901a399f31cc93cc275c6b3b14ef05b",
+    "content_hash": "8c456d3e227a84c5cee8039cfcf9cbc611ca44137587e1b3d3285096ee3455d3"
+  },
+  "id": "8c456d3e227a84c5cee8039cfcf9cbc611ca44137587e1b3d3285096ee3455d3"
+}
