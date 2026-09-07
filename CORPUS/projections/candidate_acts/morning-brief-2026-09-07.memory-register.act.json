@@ -1,0 +1,59 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-41583ca7e7a24409880db9cd877f18ff",
+  "when": "2026-09-07T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "status": "registered",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-09-07",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "process": "activate.memory_register.v1",
+  "session": "devin-41583ca7e7a24409880db9cd877f18ff",
+  "playbook": "lab_morning_brief",
+  "skills_invoked": [
+    "lab-read-first",
+    "lab-critic"
+  ],
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-09-07.md",
+  "observation_window": "2026-09-06T13:00:00Z/2026-09-07T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_state": "not reachable from this session: getent hosts returns no result (exit 2) and the REST endpoint returns HTTP 000; measured in-window by another producer (the 2026-09-06 23:07Z doc-drift audit) as status INACTIVE via the Supabase Management API, with SQL timing out",
+  "ledger_query_reason": "in-window Act movement is unknown, not zero",
+  "evidence_surfaces": [
+    "git (fresh clones of DOCS, PROJECTIONS, AUTOMATION, ATLAS; fetch --all; log --all --since/--until over the window; ls-remote --heads; git show and ls-tree of the two in-window commits and of the 09-06 brief candidates)",
+    "github_api via gh (pulls?state=all with pagination; pulls/{73,74}/reviews; issues/{73,74}/comments; issues?since and issues/comments?since; commits/8f4bf59/check-runs; actions/workflows; tags; repos/CORPUS 404; repo visibility)",
+    "devin_automation_manage list + get on auto-0ab89ae8, auto-ea47f2ec, auto-8b82c1aa; devin_session_interact get on devin-43ee7fc9c8ac4d018d38bff2d2f5b294 (403)",
+    "node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs (Node 22 fetched into the session home directory; system node absent) over the 18 receipts of 09_processes/lab/audits/2026-09-06_doc_drift and the 2 candidates of the 09-06 brief, read from git show copies",
+    "python3 re-run of the audit's committed gen.py in an empty directory, diffed field-by-field against the 18 committed receipts",
+    "sha256sum of DOC_DRIFT_AUDIT.md compared with the artifact_hashes claimed in DA-01.evidence-closure",
+    "getent hosts + curl against the ledger REST endpoint",
+    "shared automation scratchpad lab_morning_briefs/ (30 files) compared against 35 brief dates in git"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "cards": [
+    "movement: window not empty - 2 commits, 2 PRs (#73, #74), 1 audit run folder with 18 receipts, 20/20 candidate Acts verifier-clean; last cycle's prediction of a 09-06 23:0x audit and a 09-07 brief scored true; gen.py committed makes the audit lineage reproducible up to an uncommitted hash-fill step",
+    "blocker: verifier-clean output is unadmissible - 74 open PRs with 0 merged and 0 reviewed ever, 0 check-runs, 0 workflows, 0 tags, node absent again, and a third run-folder convention appeared, none of the three matching RUN_FOLDER_STANDARD.md; credential tracked on public main for the 18th cycle",
+    "ghost: the 09-06 23:07 audit was not produced by auto-ea47f2ec (last fired 2026-08-31T17:00:17Z) and its own session 43ee7fc9 is 403, so a ten-occurrence nightly lineage has no identifiable dispatcher; the missing Monday synthesis is likewise unattributed; Tue-Sat firing remains undecidable"
+  ],
+  "decisions_routed_to_dan": 3,
+  "admission_claimed": false,
+  "external_consequences_created": "none",
+  "AUX_notes": "Morning brief projection candidate for 2026-09-07. Register-only. Projection, not truth; candidate, not admitted.",
+  "hashes": {
+    "tuple_hash": "63281523570fde54cb8a414edc620b3cb52b081127ef25513bab962ce9aec16d",
+    "content_hash": "c8c440541fbd64df091a131b2d05d2d96a931bcfa94292099f2bc805888dbe76",
+    "algorithm": "sha256"
+  },
+  "id": "c8c440541fbd64df091a131b2d05d2d96a931bcfa94292099f2bc805888dbe76"
+}
