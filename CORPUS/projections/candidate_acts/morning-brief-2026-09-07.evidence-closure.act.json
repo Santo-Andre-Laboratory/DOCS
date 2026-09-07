@@ -1,0 +1,62 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-41583ca7e7a24409880db9cd877f18ff",
+  "when": "2026-09-07T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "status": "registered",
+  "did": "attached.evidence_for_morning_brief.v1",
+  "this": "evidence:morning-brief-2026-09-07",
+  "if_ok": "review_evidence_scope",
+  "if_doubt": "re_run_listed_commands",
+  "if_not": "discard_evidence_claim",
+  "process": "activate.evidence_closure.v1",
+  "scope": "form and observable state only; no semantic truth, no admission, no activation",
+  "target_projection": "projection:morning-brief-2026-09-07",
+  "claims_verified": [
+    "exactly two commits across all branches of DOCS, PROJECTIONS, AUTOMATION and ATLAS have a committer date in 2026-09-06T13:00Z/2026-09-07T13:00Z: f42b8948ccb731d59baf298e3f361d49ec8bcf6d at 2026-09-06T13:07:50Z (3 files: the 09-06 brief and its two candidates) and 8f4bf5970d000feea4681c9aa72e41a7fcc4f68d at 2026-09-06T23:07:38Z (20 files under 09_processes/lab/audits/2026-09-06_doc_drift/); each lives only on its own unmerged devin/ branch",
+    "DOCS has 74 pull requests all-time, all open, 0 merged and 0 closed; #73 was opened 2026-09-06T13:08:07Z and #74 at 2026-09-06T23:08:02Z; pulls/{73,74}/reviews returns 0 each; the only comments on either are one devin-ai-integration[bot] boilerplate comment each (2026-09-06T13:08:08Z and 23:08:04Z); no non-PR issue was created in the window",
+    "gh api commits/8f4bf59.../check-runs returns total_count 0; actions/workflows returns total_count 0; tags returns 0; repos/Santo-Andre-Laboratory/CORPUS returns 404; repos/Santo-Andre-Laboratory/lab-bootstrap could not be cloned through this session's git proxy (repository not found)",
+    "DOCS main is 958b9ec dated 2026-06-21 (78 days), one commit, 75 remote heads, visibility public; .devin/config.local.json is tracked on main with blob fafe705fa80330bd8e43829d6aac1464a40e8723 and .gitignore contains only .DS_Store entries",
+    "PROJECTIONS, AUTOMATION and ATLAS latest commits are e12f6cb (2026-06-22), 9b16775 (2026-06-21) and d3e1e57 (2026-06-16); each has 1 remote head",
+    "system node is absent on this box (which node returns nothing); after fetching Node 22 into the session home directory, all 18 receipt files of 09_processes/lab/audits/2026-09-06_doc_drift print receipt OK under the pinned verifier, as do both candidate Acts of the 09-06 brief (20/20 total, stdout read rather than exit code)",
+    "re-running the audit's committed gen.py with python3 in an empty directory produces the 10 memory-register and 8 evidence-closure receipts; after removing hashes and id, the 10 memory-register files match the committed ones exactly and the 8 evidence-closure files differ only in artifact_hashes and input_record_hash, which the committed records' own pending_reason attributes to a later fill step that is not committed",
+    "sha256 of DOC_DRIFT_AUDIT.md as committed is 11e878b90bce944693741d40f29beaac5e83a94c82f3bbf68dc9628b837d0b92, equal to the value claimed for it in DA-01.evidence-closure artifact_hashes",
+    "the audit leaves DA-06 and DA-08 without an evidence-closure record and labels them ghost and partially_confirmed respectively; every one of the 18 receipts carries ledger_write: not_performed with reason supabase project ipfbjwhnhgbxoynqmfxz status INACTIVE",
+    "auto-0ab89ae8 last invocation 2026-09-07T13:00:59Z succeeded, rrule FREQ=DAILY;BYHOUR=13;BYMINUTE=0, max_acu_limit 10, MCP servers none; auto-ea47f2ec last invocation 2026-08-31T17:00:17Z succeeded, i.e. before the 2026-09-06T23:07:38Z audit commit; auto-8b82c1aa last invocation 2026-09-07T12:00:10Z succeeded; all six automations report MCP servers none",
+    "devin_session_interact get on devin-43ee7fc9c8ac4d018d38bff2d2f5b294, the session named in all 18 audit receipts, returns HTTP 403 Unauthorized",
+    "ipfbjwhnhgbxoynqmfxz.supabase.co does not resolve via getent hosts (exit 2) and its REST endpoint for logline_acts returns HTTP 000 from this session",
+    "git holds morning-brief artifacts for 35 distinct dates across all branches and the shared scratchpad holds 30 files; symmetric difference is 9 of 37 dates (git-only 06-22, 06-23, 07-05, 07-06, 07-07, 08-19, 08-31; scratchpad-only 07-12, 07-15); the 09-06 cycle wrote to both surfaces",
+    "the weekly research synthesis lineage has commits on 06-22, 06-29, 07-06, 07-20, 07-27, 08-03, 08-10, 08-17 and 08-31 at ~09:0x and none in this window; the Sunday ~23:0x audit lineage has commits on 06-21, 06-28, 07-05, 07-26, 08-02, 08-09, 08-16, 08-23, 08-30 and 09-06",
+    "skill invoke of lab-read-first and lab-critic resolved from CORPUS/.agents/skills only when the project path was the DOCS clone root; invoking without a path failed"
+  ],
+  "claims_not_verified": [
+    "any statement about rows in public.logline_acts for this window: the ledger was not queried from here and Act movement is unknown, not zero",
+    "the current status of Supabase project ipfbjwhnhgbxoynqmfxz: the only in-window measurement (INACTIVE) is the 09-06 audit's, not this session's",
+    "what dispatched session 43ee7fc9c8ac4d018d38bff2d2f5b294 and the other nine dates of the Sunday nightly audit lineage: no readable surface names it and the session itself is 403",
+    "whether the 2026-09-01 to 2026-09-05 daily brief slots fired: only the last invocation of each automation is exposed and session search is 403",
+    "whether the missing Monday research synthesis is a failure or an intended skip: its producer is unattributed",
+    "the substantive correctness of the 10 findings in the 09-06 audit: only receipt form, hashes, regeneration and one claimed artifact hash were checked; the findings' line references were not re-audited",
+    "whether the fill step that wrote artifact_hashes, input_record_hash, hashes and id for the 09-06 audit is deterministic: the step is not committed",
+    "whether artifacts on unmerged branches count as Lab material",
+    "whether the exposed credential is still valid or was ever fetched: no access-log surface",
+    "the content of CORPUS/.devin/setup.sh and whether it provisions Node: not read or executed"
+  ],
+  "commands_run": [
+    "git clone of DOCS, PROJECTIONS, AUTOMATION and ATLAS (CORPUS and lab-bootstrap: not found through the proxy); git fetch --all; git log --all --since/--until; git log --all --diff-filter=A --name-only; git ls-remote --heads; git show and ls-tree of f42b894 and 8f4bf59",
+    "gh api repos/.../pulls?state=all --paginate; pulls?sort=created&direction=desc; pulls/{73,74}/reviews; issues/{73,74}/comments; issues?since; issues/comments?since; commits/8f4bf59/check-runs; actions/workflows; tags; repos/Santo-Andre-Laboratory/CORPUS; repos/Santo-Andre-Laboratory/DOCS",
+    "devin_automation_manage action=list and action=get on auto-0ab89ae8, auto-ea47f2ec and auto-8b82c1aa; devin_session_interact action=get on devin-43ee7fc9... (403); skill search and skill invoke of lab-read-first and lab-critic",
+    "getent hosts ipfbjwhnhgbxoynqmfxz.supabase.co; curl -o /dev/null -w %{http_code} against its REST endpoint",
+    "which node (absent); curl of node-v22.11.0-linux-x64.tar.xz into the home directory; node verify-receipt.mjs over 18 audit receipts and 2 prior-brief candidates; python3 gen.py in a temporary directory plus per-field json diffs; sha256sum of DOC_DRIFT_AUDIT.md; verify-receipt.mjs --fill and verify over this brief's two records"
+  ],
+  "critique_of_this_brief": "The temptation this cycle is the opposite of last cycle's: the window finally has movement, so the brief could read the 20/20 verifier result as progress. It is not progress in the sense that matters - nothing merged, nothing reviewed, nothing admitted, and the ledger is still cold - so Card 2 states the gap between well-formed and admissible rather than reporting a green number. Two claims are deliberately weakened: the ledger reading is another producer's and is labelled as such, and the reproducibility result is stated as reproducible up to an uncommitted fill step rather than reproducible. Card 3 corrects a framing this loop itself published last cycle (that fixing Tue-Sat silence is actionable) because the dispatcher of the Sun-Mon artifacts turns out not to be the automation the loop assumed. Remaining weaknesses: the audit's findings were checked for form, not substance; the Node absence was worked around rather than diagnosed; and the prediction scored here was authored by the same loop that scored it.",
+  "mutations_performed": "none in any repository other than this branch's three new files, plus one new file in the shared automation scratchpad and a Node 22 tarball extracted under the session home directory",
+  "admission_claimed": false,
+  "AUX_notes": "Evidence closure for the 2026-09-07 morning brief projection candidate. Scoped closure, not omniscient truth: it closes what was observed and names what was not.",
+  "hashes": {
+    "tuple_hash": "f7916594cd96ea4ae4ebe5e8fc9e24946ead96eed07d0e2bcfb02557de1e5737",
+    "content_hash": "496fb260be28a3fb9e23cf333043da601e01c2fb1d4f07ac371904b1480136c8",
+    "algorithm": "sha256"
+  },
+  "id": "496fb260be28a3fb9e23cf333043da601e01c2fb1d4f07ac371904b1480136c8"
+}
