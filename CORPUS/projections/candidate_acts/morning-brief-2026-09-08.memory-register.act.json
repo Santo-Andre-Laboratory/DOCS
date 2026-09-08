@@ -1,0 +1,59 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-5827575ebefa490e97d593c7acaa7077",
+  "when": "2026-09-08T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "status": "registered",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-09-08",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "process": "activate.memory_register.v1",
+  "session": "devin-5827575ebefa490e97d593c7acaa7077",
+  "playbook": "lab_morning_brief",
+  "skills_invoked": [
+    "lab-read-first",
+    "lab-critic"
+  ],
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-09-08.md",
+  "observation_window": "2026-09-07T13:00:00Z/2026-09-08T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_state": "not reachable from this session: getent hosts returns no result (exit 2) and the REST endpoint returns HTTP 000; not measured by any other producer in this window (the 09-07 weekly audit states Supabase was not queried by choice); last reading anywhere is the 09-06 audit's INACTIVE",
+  "ledger_query_reason": "in-window Act movement is unknown, not zero",
+  "evidence_surfaces": [
+    "git (fresh clones of DOCS, PROJECTIONS, AUTOMATION, ATLAS; log --all --since over the window; ls-remote --heads; worktrees of 48e7a32 and 176853e; ls-tree of origin/main)",
+    "github_api via gh (pulls?state=all sorted by created; pulls/{75,76}/reviews; issues/comments?since; commits/176853e/check-runs; actions/workflows; repos/CORPUS 404)",
+    "devin_automation_manage list + get on auto-0ab89ae8, auto-ea47f2ec, auto-8b82c1aa; devin_session_interact get on devin-f742df857dd147728a55bbd6d67c512b (403)",
+    "node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs (Node 22 fetched into the session home directory; system node absent) over the 72 receipts of CORPUS/audit/runs/2026-09-07_doc_drift_audit/records and the 2 candidates of the 09-07 brief",
+    "python3 re-run of the audit's committed gen_records.py in an empty directory, diff -rq against the 72 committed records and manifest.json",
+    "grep for evidence_store across 09_processes/lab/processes and CORPUS",
+    "getent hosts + curl against the ledger REST endpoint",
+    "shared automation scratchpad lab_morning_briefs/ (31 files) compared against 36 brief dates in git"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "cards": [
+    "movement: 2 commits, 2 PRs (#75, #76), 1 weekly audit run folder with 72 receipts, 74/74 candidate Acts verifier-clean; gen_records.py reproduces all 72 records byte-identically including hashes and id, the first end-to-end reproducible lineage this brief has measured; F37 and F38 new",
+    "blocker: 76 open PRs with 0 merged and 0 reviewed ever, 0 check-runs, 0 workflows, node absent for the third cycle; F37 means every evidence-closure record (including this brief's) cites an undefined requires_infra evidence_store; four audit lineages and three run-folder conventions are live; credential tracked on public main for the 19th cycle",
+    "ghost: the Monday 17:0x weekly audit is attributable by inference to auto-ea47f2ec (last invocation 2026-09-07T17:00:20Z, commit 17:09:39Z; session body 403), while the Sunday 23:0x lineage and the missing Monday research synthesis remain unattributed"
+  ],
+  "decisions_routed_to_dan": 3,
+  "admission_claimed": false,
+  "external_consequences_created": "none",
+  "AUX_notes": "Morning brief projection candidate for 2026-09-08. Register-only. Projection, not truth; candidate, not admitted.",
+  "hashes": {
+    "tuple_hash": "b725f1c3f9b475ec4024c131367023642b6412e2423946c1f0ab64c833a5ddb3",
+    "content_hash": "9406923168670f9d87c43a51b4d5f79d24c81d262604a1cb68b9f79fcb85136c",
+    "algorithm": "sha256"
+  },
+  "id": "9406923168670f9d87c43a51b4d5f79d24c81d262604a1cb68b9f79fcb85136c"
+}

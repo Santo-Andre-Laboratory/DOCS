@@ -1,0 +1,58 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-5827575ebefa490e97d593c7acaa7077",
+  "when": "2026-09-08T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "status": "registered",
+  "did": "attached.evidence_for_morning_brief.v1",
+  "this": "evidence:morning-brief-2026-09-08",
+  "if_ok": "review_evidence_scope",
+  "if_doubt": "re_run_listed_commands",
+  "if_not": "discard_evidence_claim",
+  "process": "activate.evidence_closure.v1",
+  "scope": "form and observable state only; no semantic truth, no admission, no activation",
+  "activation_note": "activate.evidence_closure.v1 declares requires_infra: evidence_store, which is defined nowhere in the tracked tree (audit finding F37); this record is register-only and claims no activation",
+  "target_projection": "projection:morning-brief-2026-09-08",
+  "claims_verified": [
+    "exactly two commits across all branches of DOCS, PROJECTIONS, AUTOMATION and ATLAS have a committer date in 2026-09-07T13:00Z/2026-09-08T13:00Z: 48e7a32 at 2026-09-07T13:08:35Z (3 files: the 09-07 brief and its two candidates) and 176853e at 2026-09-07T17:09:39Z (76 files under CORPUS/audit/runs/2026-09-07_doc_drift_audit/); each lives only on its own unmerged devin/ branch",
+    "DOCS has 76 pull requests all-time, all open, 0 merged and 0 closed; #75 opened 2026-09-07T13:09:15Z and #76 at 17:10:12Z; pulls/{75,76}/reviews returns 0 each; the only comments since 2026-09-07T13:00Z are one devin-ai-integration[bot] comment on each",
+    "gh api commits/176853e/check-runs returns total_count 0; actions/workflows returns total_count 0; repos/Santo-Andre-Laboratory/CORPUS returns 404; CORPUS could not be cloned through this session's git proxy",
+    "DOCS main is 958b9ec dated 2026-06-21 (79 days), one commit, 77 remote heads, visibility public; .devin/config.local.json is tracked on main with blob fafe705fa80330bd8e43829d6aac1464a40e8723",
+    "PROJECTIONS, AUTOMATION and ATLAS latest commits are e12f6cb, 9b16775 and d3e1e57; each has 1 remote head",
+    "system node is absent on this box; after fetching Node 22 into the session home directory, all 72 receipt files under CORPUS/audit/runs/2026-09-07_doc_drift_audit/records print receipt OK under the pinned verifier, as do both candidate Acts of the 09-07 brief (74/74 total, stdout read rather than exit code)",
+    "re-running the audit's committed gen_records.py with python3 in an empty directory produces 72 records that are byte-identical to the committed ones (diff -rq reports 0 differences) and a manifest.json identical except for created_at",
+    "manifest.json reports 38 findings, 34 confirmed, 4 ghost, 38 memory_register_records, 34 evidence_closure_records",
+    "the string evidence_store occurs in 09_processes/lab/processes/TEMPLATE.md, evidence-closure.v1.md and research-experiment.v1.md and in no other tracked file",
+    "auto-0ab89ae8 last invocation 2026-09-08T13:01:17Z succeeded, MCP servers none; auto-ea47f2ec last invocation 2026-09-07T17:00:20Z succeeded, rrule FREQ=WEEKLY;BYDAY=MO;BYHOUR=17, prompt still names !lab_doc_audit; auto-8b82c1aa last invocation 2026-09-08T12:00:15Z succeeded; all six automations report MCP servers none",
+    "devin_session_interact get on devin-f742df857dd147728a55bbd6d67c512b, the session named in PR #76, returns HTTP 403 Unauthorized",
+    "ipfbjwhnhgbxoynqmfxz.supabase.co does not resolve via getent hosts (exit 2) and its REST endpoint for logline_acts returns HTTP 000 from this session",
+    "git holds morning-brief artifacts for 36 distinct dates across all branches and the shared scratchpad holds 31 files"
+  ],
+  "claims_not_verified": [
+    "any statement about rows in public.logline_acts for this window: the ledger was not queried from here or by any other producer in the window",
+    "that auto-ea47f2ec dispatched session f742df85: inferred from a 9-minute gap between last invocation and commit, not read from the session body (403)",
+    "what dispatches the Sunday ~23:0x audit lineage or the Monday research synthesis lineage",
+    "whether the 2026-09-01 to 2026-09-05 daily brief slots fired: only the last invocation of each automation is exposed",
+    "the substantive correctness of the 38 findings in the 09-07 audit: receipt form, hashes, regeneration and the evidence_store grep were checked; the 176 anchors were not re-resolved by this session",
+    "whether artifacts on unmerged branches count as Lab material",
+    "whether the exposed credential is still valid or was ever fetched: no access-log surface"
+  ],
+  "commands_run": [
+    "git clone of DOCS, PROJECTIONS, AUTOMATION and ATLAS (CORPUS: not found through the proxy); git fetch; git log --all --since; git ls-remote --heads; git worktree add for 48e7a32 and 176853e; git ls-tree origin/main",
+    "gh api repos/.../pulls?state=all&sort=created; pulls/{75,76}/reviews; issues/comments?since; commits/176853e/check-runs; actions/workflows; repos/Santo-Andre-Laboratory/CORPUS",
+    "devin_automation_manage action=list and action=get on auto-0ab89ae8, auto-ea47f2ec and auto-8b82c1aa; devin_session_interact action=get on devin-f742df85... (403); skill invoke of lab-read-first and lab-critic",
+    "getent hosts ipfbjwhnhgbxoynqmfxz.supabase.co; curl -o /dev/null -w %{http_code} against its REST endpoint",
+    "which node (absent); curl of node-v22.11.0-linux-x64.tar.xz into the home directory; node verify-receipt.mjs over 72 audit receipts and 2 prior-brief candidates; python3 gen_records.py in a temporary directory plus diff -rq; grep -rn evidence_store; verify-receipt.mjs --fill and verify over this brief's two records"
+  ],
+  "critique_of_this_brief": "The strongest number this cycle (72/72 byte-identical regeneration) is a statement about the audit's form, not about whether its 38 findings are true; the brief says so and does not re-audit the anchors. Card 3 upgrades a Ghost to attributed-by-inference on timing evidence alone; that is labelled as inference because the only surface that would confirm it is 403. The brief also applies F37 to its own evidence-closure record rather than exempting itself. Remaining weaknesses: the Node absence was again worked around rather than diagnosed; the ledger was not measured by anyone this window, so the ledger-cold claim is carried, not fresh; and the loop scoring its own prediction remains self-referential.",
+  "mutations_performed": "none in any repository other than this branch's three new files, plus one new file in the shared automation scratchpad and a Node 22 tarball extracted under the session home directory",
+  "admission_claimed": false,
+  "AUX_notes": "Evidence closure for the 2026-09-08 morning brief projection candidate. Scoped closure, not omniscient truth: it closes what was observed and names what was not.",
+  "hashes": {
+    "tuple_hash": "4c09db6e0db63ba656b2851ec709a2eb3926288ea472b2f96e9cceadb545e748",
+    "content_hash": "1bc78d00e5468c0a7d47cfb1c19aa23bbd7ad51b68ee6711b265caa2bc8ee4d7",
+    "algorithm": "sha256"
+  },
+  "id": "1bc78d00e5468c0a7d47cfb1c19aa23bbd7ad51b68ee6711b265caa2bc8ee4d7"
+}
