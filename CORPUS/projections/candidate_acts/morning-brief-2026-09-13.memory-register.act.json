@@ -1,0 +1,57 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-f1e31023e6244bfa85dd39ffdbe241d2",
+  "when": "2026-09-13T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "status": "registered",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-09-13",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "process": "activate.memory_register.v1",
+  "session": "devin-f1e31023e6244bfa85dd39ffdbe241d2",
+  "playbook": "lab_morning_brief",
+  "skills_invoked": [
+    "lab-read-first",
+    "lab-critic"
+  ],
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-09-13.md",
+  "observation_window": "2026-09-12T13:00:00Z/2026-09-13T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_state": "not reachable from this session: getent hosts returns no result (exit 2) and the REST endpoint returns HTTP 000; no other producer measured the ledger in this window; last reading anywhere is the 09-06 audit's INACTIVE",
+  "ledger_query_reason": "in-window Act movement is unknown, not zero",
+  "evidence_surfaces": [
+    "git (fresh clones of DOCS, PROJECTIONS, AUTOMATION, ATLAS; fetch of all heads; log --all --since over the window; for-each-ref sorted by committerdate; ls-tree of origin/main)",
+    "github_api via gh (pr list state=all; issues/comments?since; pulls/77/reviews and comments; commits/67d382a/check-runs; actions/workflows; repos/CORPUS 404)",
+    "devin_automation_manage list + get on auto-0ab89ae8, auto-ea47f2ec, auto-8b82c1aa; devin_session_search created_after=2026-09-08 (403)",
+    "node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs (Node 22 fetched into the session home directory; system node absent) over the 2 candidates of the 09-08 brief",
+    "getent hosts + curl against the ledger REST endpoint",
+    "shared automation scratchpad lab_morning_briefs/ (32 files) compared against 37 morning-brief branches in git"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "cards": [
+    "movement: none — 0 commits, 0 PRs, 0 run folders, 0 comments in the window and in the four preceding windows; no brief artifact exists for 09-09, 09-10, 09-11 or 09-12 although auto-0ab89ae8 is enabled with a daily rrule",
+    "blocker: 77 open PRs with 0 merged and 0 reviewed ever, 0 check-runs, 0 workflows, main at one commit for 84 days, node absent for the fourth cycle, F37 evidence_store still undefined, credential tracked on public main for the 20th cycle",
+    "ghost: the daily brief's own lineage has a four-day hole whose cause (failed, empty or not fired) is not measurable because only the last invocation is exposed and session search is 403; the Sunday 23:0x audit lineage and the Monday research synthesis remain unattributed"
+  ],
+  "decisions_routed_to_dan": 3,
+  "admission_claimed": false,
+  "external_consequences_created": "none",
+  "AUX_notes": "Morning brief projection candidate for 2026-09-13. Register-only. Projection, not truth; candidate, not admitted.",
+  "hashes": {
+    "tuple_hash": "397bdb9f96e652808e5e0498187d29e21a573368e1c0182859f99385094d352d",
+    "content_hash": "91f9066dfab52d4642efaed40802451c470e1cffd6fb3119c65050b8f0b1aaca",
+    "algorithm": "sha256"
+  },
+  "id": "91f9066dfab52d4642efaed40802451c470e1cffd6fb3119c65050b8f0b1aaca"
+}
