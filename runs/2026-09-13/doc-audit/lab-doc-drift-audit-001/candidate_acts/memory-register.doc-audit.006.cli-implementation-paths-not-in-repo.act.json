@@ -1,0 +1,48 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-6b9a75f1dd6b4ddbab0ff03dd10fe089",
+  "did": "observed_doc_drift",
+  "this": "doc-audit: `~/cli/src/main.rs` (1684 lines) 'proven running on lab-256'; Files section lists `crates/lab-clock/src/*.rs`, `cli/src/commands/{clock,executor}.rs`, `CORPUS/configs/lab-clock.env.template`, `CORPUS/configs/launchd/*.plist`; implementation status says `cli/src/main.rs`.",
+  "when": "2026-09-13T23:10:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "doc-audit",
+  "when_modes": {
+    "registered_at": "2026-09-13T23:10:00Z"
+  },
+  "source": {
+    "repo": "github.com/Santo-Andre-Laboratory/DOCS",
+    "commit": "958b9ec",
+    "session": "https://app.devin.ai/sessions/6b9a75f1dd6b4ddbab0ff03dd10fe089",
+    "playbook": "Lab Doc Drift Audit"
+  },
+  "finding": {
+    "id": "DRIFT-006",
+    "drift_type": "invented_wiring",
+    "severity": "medium",
+    "files": [
+      "06_CLI_FOUNDERS_GUIDE.md:114",
+      "15_LAB_CLOCK.md:216-223",
+      "15_LAB_CLOCK.md:264",
+      "HANDOFF.md:9-45"
+    ],
+    "observed": "No `cli/`, `crates/`, `CORPUS/configs/launchd/`, or `lab-clock.env.template` exists in this repo (CORPUS/configs contains only `agent-plugin`). 15_LAB_CLOCK internally inconsistent (crates/commands vs single main.rs). No evidence in repo for 'proven running'. Code may live in another repo: no evidence either way."
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "invented_wiring"
+  ],
+  "notes": "Candidate record. NOT registered in public.logline_acts: Supabase project ipfbjwhnhgbxoynqmfxz was INACTIVE at audit time. Register via `lab` CLI when the ledger is back.",
+  "json_canonicalization": "jcs-rfc8785",
+  "hashes": {
+    "tuple_hash": "a070b318387ec2fa0a66371d2d3ee8299cc6003581054e72678737c87256fbec",
+    "content_hash": "bf311ffcab5f5551378e45093bc4bedfa06d39f98e390cf46226fbfcf262092e",
+    "algorithm": "sha256"
+  },
+  "id": "bf311ffcab5f5551378e45093bc4bedfa06d39f98e390cf46226fbfcf262092e"
+}

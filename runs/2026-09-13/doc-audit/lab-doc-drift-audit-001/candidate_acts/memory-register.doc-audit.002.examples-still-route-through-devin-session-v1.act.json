@@ -1,0 +1,47 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-6b9a75f1dd6b4ddbab0ff03dd10fe089",
+  "did": "observed_doc_drift",
+  "this": "doc-audit: Envelope example uses `process: activate.devin_session.v1` and says devin-session 'remains content'; composition example says route-to-devin 'may become' a process in a future version.",
+  "when": "2026-09-13T23:10:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "doc-audit",
+  "when_modes": {
+    "registered_at": "2026-09-13T23:10:00Z"
+  },
+  "source": {
+    "repo": "github.com/Santo-Andre-Laboratory/DOCS",
+    "commit": "958b9ec",
+    "session": "https://app.devin.ai/sessions/6b9a75f1dd6b4ddbab0ff03dd10fe089",
+    "playbook": "Lab Doc Drift Audit"
+  },
+  "finding": {
+    "id": "DRIFT-002",
+    "drift_type": "removed_process_referenced",
+    "severity": "high",
+    "files": [
+      "09_processes/lab/examples/research-experiment.route-to-devin.md:63",
+      "09_processes/lab/examples/research-experiment.route-to-devin.md:70",
+      "09_processes/lab/examples/composition-by-hash.md:262"
+    ],
+    "observed": "processes/route-to-devin.v1.md exists, is Active, class envelope, and explicitly deprecates devin_session.v1 (line 137). The gold examples contradict the current contract."
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "removed_process_referenced"
+  ],
+  "notes": "Candidate record. NOT registered in public.logline_acts: Supabase project ipfbjwhnhgbxoynqmfxz was INACTIVE at audit time. Register via `lab` CLI when the ledger is back.",
+  "json_canonicalization": "jcs-rfc8785",
+  "hashes": {
+    "tuple_hash": "ae23ba363237c2475dde2a032823c7a910a10d6d44c5055bb15f57096736c382",
+    "content_hash": "21b8a55041b9a6ebe22a6beb38be7a919fc2eb82776d46b8f25517246cfa4ade",
+    "algorithm": "sha256"
+  },
+  "id": "21b8a55041b9a6ebe22a6beb38be7a919fc2eb82776d46b8f25517246cfa4ade"
+}
