@@ -1,0 +1,56 @@
+[
+  {
+    "id": "DRIFT-001",
+    "file": "memory-register.doc-audit.001.runnable-snapshot-lists-deprecated-devin-session.act.json",
+    "severity": "high",
+    "drift_type": "removed_process_referenced"
+  },
+  {
+    "id": "DRIFT-002",
+    "file": "memory-register.doc-audit.002.examples-still-route-through-devin-session-v1.act.json",
+    "severity": "high",
+    "drift_type": "removed_process_referenced"
+  },
+  {
+    "id": "DRIFT-003",
+    "file": "memory-register.doc-audit.003.structure-file-count-and-inventory-stale.act.json",
+    "severity": "medium",
+    "drift_type": "claim_without_evidence"
+  },
+  {
+    "id": "DRIFT-004",
+    "file": "memory-register.doc-audit.004.devin-web-doc-knowledge-base-state-stale.act.json",
+    "severity": "medium",
+    "drift_type": "stale_state"
+  },
+  {
+    "id": "DRIFT-005",
+    "file": "memory-register.doc-audit.005.inbox-docs-name-lab-log-as-ledger.act.json",
+    "severity": "medium",
+    "drift_type": "stale_terminology"
+  },
+  {
+    "id": "DRIFT-006",
+    "file": "memory-register.doc-audit.006.cli-implementation-paths-not-in-repo.act.json",
+    "severity": "medium",
+    "drift_type": "invented_wiring"
+  },
+  {
+    "id": "DRIFT-007",
+    "file": "memory-register.doc-audit.007.meu-lab-repo-name-not-resolvable.act.json",
+    "severity": "medium",
+    "drift_type": "invented_wiring"
+  },
+  {
+    "id": "DRIFT-008",
+    "file": "memory-register.doc-audit.008.gate-terminology-in-active-research-fronts.act.json",
+    "severity": "low",
+    "drift_type": "actgraph_term"
+  },
+  {
+    "id": "DRIFT-009",
+    "file": "memory-register.doc-audit.009.single-ledger-project-inactive.act.json",
+    "severity": "high",
+    "drift_type": "claim_without_evidence"
+  }
+]

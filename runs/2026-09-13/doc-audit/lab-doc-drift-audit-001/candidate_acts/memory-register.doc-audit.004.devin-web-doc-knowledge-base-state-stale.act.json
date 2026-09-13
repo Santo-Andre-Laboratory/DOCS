@@ -1,0 +1,46 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-6b9a75f1dd6b4ddbab0ff03dd10fe089",
+  "did": "observed_doc_drift",
+  "this": "doc-audit: '19 notes currently exist, mostly ActGraph-era. Needs to be rewritten for Lab-era doctrine.'",
+  "when": "2026-09-13T23:10:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "doc-audit",
+  "when_modes": {
+    "registered_at": "2026-09-13T23:10:00Z"
+  },
+  "source": {
+    "repo": "github.com/Santo-Andre-Laboratory/DOCS",
+    "commit": "958b9ec",
+    "session": "https://app.devin.ai/sessions/6b9a75f1dd6b4ddbab0ff03dd10fe089",
+    "playbook": "Lab Doc Drift Audit"
+  },
+  "finding": {
+    "id": "DRIFT-004",
+    "drift_type": "stale_state",
+    "severity": "medium",
+    "files": [
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:43",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:301"
+    ],
+    "observed": "list_knowledge_notes on 2026-09-13 returned 24 notes; 16 are Lab-era notes matching the Tier 0/1/2 rewrite table in section 8. Planned state is presented as current state."
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "stale_state"
+  ],
+  "notes": "Candidate record. NOT registered in public.logline_acts: Supabase project ipfbjwhnhgbxoynqmfxz was INACTIVE at audit time. Register via `lab` CLI when the ledger is back.",
+  "json_canonicalization": "jcs-rfc8785",
+  "hashes": {
+    "tuple_hash": "a54cb6bc22d8c55f766bdb0bd5b590dcc62bdd20dcda9dce899c8da8ba5bea49",
+    "content_hash": "7617b5c50ae453665e14d04eee07b775362a8af5968a66b56f6b0625f5869ba9",
+    "algorithm": "sha256"
+  },
+  "id": "7617b5c50ae453665e14d04eee07b775362a8af5968a66b56f6b0625f5869ba9"
+}

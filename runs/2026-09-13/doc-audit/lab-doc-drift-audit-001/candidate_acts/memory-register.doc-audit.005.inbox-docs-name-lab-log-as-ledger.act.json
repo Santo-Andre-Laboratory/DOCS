@@ -1,0 +1,47 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-6b9a75f1dd6b4ddbab0ff03dd10fe089",
+  "did": "observed_doc_drift",
+  "this": "doc-audit: Supabase `lab_log` is the fleet's append-only spine / ledger; MCP tools read `lab_log` rows.",
+  "when": "2026-09-13T23:10:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "doc-audit",
+  "when_modes": {
+    "registered_at": "2026-09-13T23:10:00Z"
+  },
+  "source": {
+    "repo": "github.com/Santo-Andre-Laboratory/DOCS",
+    "commit": "958b9ec",
+    "session": "https://app.devin.ai/sessions/6b9a75f1dd6b4ddbab0ff03dd10fe089",
+    "playbook": "Lab Doc Drift Audit"
+  },
+  "finding": {
+    "id": "DRIFT-005",
+    "drift_type": "stale_terminology",
+    "severity": "medium",
+    "files": [
+      "01_UNIVERSAL_INBOX_V1.md:75,87,91,107-110,177,223",
+      "02_UNIVERSAL_INBOX_V2.md:79,109",
+      "13_DEVIN_WEB_LAB_INTEGRATION.md:350-351"
+    ],
+    "observed": "00_STRUCTURE.md rule 10 and migrations/2026-06-21_drop_legacy_lab_log.sql declare `lab_log` legacy and dropped; single ledger is `public.logline_acts`. Docs are not marked legacy and are in the active Belief Layer."
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "stale_terminology"
+  ],
+  "notes": "Candidate record. NOT registered in public.logline_acts: Supabase project ipfbjwhnhgbxoynqmfxz was INACTIVE at audit time. Register via `lab` CLI when the ledger is back.",
+  "json_canonicalization": "jcs-rfc8785",
+  "hashes": {
+    "tuple_hash": "ea6b210021e84142c11a0c02fa98f073e77595de21aa824492c1ced943ebb00e",
+    "content_hash": "9852e4e7180d2ccae9db4c0531ac4f72a593660ab3267b3c195c18b4348d6edb",
+    "algorithm": "sha256"
+  },
+  "id": "9852e4e7180d2ccae9db4c0531ac4f72a593660ab3267b3c195c18b4348d6edb"
+}

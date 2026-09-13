@@ -1,0 +1,51 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-6b9a75f1dd6b4ddbab0ff03dd10fe089",
+  "did": "observed_doc_drift",
+  "this": "doc-audit: 'does not admit findings without Dan/Gate'; 'the gate is the only thing that turns a held card into a played one'; lab-8gb 'runs the canonical clock and admission gate'; 'Devin output is always candidate until it passes the Gate'.",
+  "when": "2026-09-13T23:10:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "doc-audit",
+  "when_modes": {
+    "registered_at": "2026-09-13T23:10:00Z"
+  },
+  "source": {
+    "repo": "github.com/Santo-Andre-Laboratory/DOCS",
+    "commit": "958b9ec",
+    "session": "https://app.devin.ai/sessions/6b9a75f1dd6b4ddbab0ff03dd10fe089",
+    "playbook": "Lab Doc Drift Audit"
+  },
+  "finding": {
+    "id": "DRIFT-008",
+    "drift_type": "actgraph_term",
+    "severity": "low",
+    "files": [
+      "10_research/fronts/*/profile.md:29 (10 files)",
+      "10_research/fronts/human-ai-relay-as-actstream/CARD_LENS.md:4,22,35,41,44",
+      "10_research/fronts/human-ai-relay-as-actstream/declared_card_lens.candidate.act.json:18,27,31",
+      "16_LAB_PRODUCTION_RUNBOOK.md:177",
+      "04_DYNAMIC_PROJECTIONS.md:129-172",
+      "05_ATTENTION_FIELD.md:152,687",
+      "CORPUS/.devin/rules/canon-boundary.md"
+    ],
+    "observed": "12_TERMINOLOGY_TRANSITION.md maps Gate -> activation boundary / process contract evaluator and restricts ActGraph terms to historical docs. These files are active (not in _archive/) and not marked legacy."
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "actgraph_term"
+  ],
+  "notes": "Candidate record. NOT registered in public.logline_acts: Supabase project ipfbjwhnhgbxoynqmfxz was INACTIVE at audit time. Register via `lab` CLI when the ledger is back.",
+  "json_canonicalization": "jcs-rfc8785",
+  "hashes": {
+    "tuple_hash": "1285547709945478fe7cf2e8af49c8b5e4b149dd28bbf00a580af135fd3c0781",
+    "content_hash": "3df71f935bc6f8bf1fd9f58794995ab428e2fb51262e23e75dabde1ab0ce0168",
+    "algorithm": "sha256"
+  },
+  "id": "3df71f935bc6f8bf1fd9f58794995ab428e2fb51262e23e75dabde1ab0ce0168"
+}

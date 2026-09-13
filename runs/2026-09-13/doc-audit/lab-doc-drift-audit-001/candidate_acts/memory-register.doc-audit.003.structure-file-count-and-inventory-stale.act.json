@@ -1,0 +1,47 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-6b9a75f1dd6b4ddbab0ff03dd10fe089",
+  "did": "observed_doc_drift",
+  "this": "doc-audit: '309 arquivos úteis. Sem lixo.' Belief Layer declared as (00-08, 11); root docs listed through 16; terminology doc says root docs are `00-11`.",
+  "when": "2026-09-13T23:10:00Z",
+  "confirmed_by": "none",
+  "if_ok": "",
+  "if_doubt": "archive_inert",
+  "if_not": "",
+  "status": "registered",
+  "process": "activate.memory_register.v1",
+  "kind": "doc-audit",
+  "when_modes": {
+    "registered_at": "2026-09-13T23:10:00Z"
+  },
+  "source": {
+    "repo": "github.com/Santo-Andre-Laboratory/DOCS",
+    "commit": "958b9ec",
+    "session": "https://app.devin.ai/sessions/6b9a75f1dd6b4ddbab0ff03dd10fe089",
+    "playbook": "Lab Doc Drift Audit"
+  },
+  "finding": {
+    "id": "DRIFT-003",
+    "drift_type": "claim_without_evidence",
+    "severity": "medium",
+    "files": [
+      "00_STRUCTURE.md:3",
+      "00_STRUCTURE.md:10-25",
+      "12_TERMINOLOGY_TRANSITION.md:14"
+    ],
+    "observed": "find -type f (excluding .git) = 313. `test_hello.txt` (content: 'hello') and `HANDOFF.md` are untracked by the map. `17_LAB_FOUNDERS_GUIDE.md` exists but is not listed. Root docs run to 17."
+  },
+  "tags": [
+    "doc-audit",
+    "drift",
+    "claim_without_evidence"
+  ],
+  "notes": "Candidate record. NOT registered in public.logline_acts: Supabase project ipfbjwhnhgbxoynqmfxz was INACTIVE at audit time. Register via `lab` CLI when the ledger is back.",
+  "json_canonicalization": "jcs-rfc8785",
+  "hashes": {
+    "tuple_hash": "14e27adec923c845f83e86f3600046e9470a7399ff4bcffb43eabe4b7e51050f",
+    "content_hash": "422e513eca5c6256dd3cd13ab6ea637908a045d68a7b8664d3b6da9cfe71185a",
+    "algorithm": "sha256"
+  },
+  "id": "422e513eca5c6256dd3cd13ab6ea637908a045d68a7b8664d3b6da9cfe71185a"
+}

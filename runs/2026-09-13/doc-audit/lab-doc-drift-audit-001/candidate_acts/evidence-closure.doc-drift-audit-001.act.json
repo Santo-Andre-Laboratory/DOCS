@@ -1,0 +1,82 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "who": "devin:session-6b9a75f1dd6b4ddbab0ff03dd10fe089",
+  "did": "verify_evidence",
+  "this": "runs/2026-09-13/doc-audit/lab-doc-drift-audit-001",
+  "when": "2026-09-13T23:15:00Z",
+  "confirmed_by": "hashes",
+  "if_ok": "mark_evidence_attached",
+  "if_doubt": "create_ghost_record",
+  "if_not": "mark_evidence_incomplete",
+  "status": "pending_completion",
+  "process": "activate.evidence_closure.v1",
+  "when_modes": {
+    "observed_at": "2026-09-13T23:01:00Z",
+    "completed_at": "2026-09-13T23:15:00Z"
+  },
+  "subject_ref": "github.com/Santo-Andre-Laboratory/DOCS@958b9ec",
+  "idempotency_key": "evidence-closure:doc-drift-audit:DOCS@958b9ec:2026-09-13",
+  "evidence_refs": [
+    "runs/2026-09-13/doc-audit/lab-doc-drift-audit-001/README.md",
+    "runs/2026-09-13/doc-audit/lab-doc-drift-audit-001/logs/commands.md",
+    "runs/2026-09-13/doc-audit/lab-doc-drift-audit-001/output/findings_index.json",
+    "09_processes/lab/PROCESS_CATALOG.md",
+    "09_processes/lab/CURRENT_RUNNABLE_PROCESSES.md",
+    "12_TERMINOLOGY_TRANSITION.md",
+    "00_STRUCTURE.md",
+    "migrations/2026-06-21_drop_legacy_lab_log.sql",
+    "supabase.get_project(ipfbjwhnhgbxoynqmfxz) -> status INACTIVE @2026-09-13T23:05Z"
+  ],
+  "artifact_hashes": [
+    "c6029c0469f759a723d4624a797bf5d78226d5b9a328d6cf120d0ccbeb4458bb",
+    "21b8a55041b9a6ebe22a6beb38be7a919fc2eb82776d46b8f25517246cfa4ade",
+    "422e513eca5c6256dd3cd13ab6ea637908a045d68a7b8664d3b6da9cfe71185a",
+    "7617b5c50ae453665e14d04eee07b775362a8af5968a66b56f6b0625f5869ba9",
+    "9852e4e7180d2ccae9db4c0531ac4f72a593660ab3267b3c195c18b4348d6edb",
+    "bf311ffcab5f5551378e45093bc4bedfa06d39f98e390cf46226fbfcf262092e",
+    "18fcede8d5443c47d6e1edf6af37f082878342722f3714850564ff92c42eec7e",
+    "3df71f935bc6f8bf1fd9f58794995ab428e2fb51262e23e75dabde1ab0ce0168",
+    "de8dd550eaf02c181c2ff8b788fe7ab342e9928702f5f9273b7ffd4723e1a84b"
+  ],
+  "evidence_bundle": {
+    "input_record_hash": [
+      "c6029c0469f759a723d4624a797bf5d78226d5b9a328d6cf120d0ccbeb4458bb",
+      "21b8a55041b9a6ebe22a6beb38be7a919fc2eb82776d46b8f25517246cfa4ade",
+      "422e513eca5c6256dd3cd13ab6ea637908a045d68a7b8664d3b6da9cfe71185a",
+      "7617b5c50ae453665e14d04eee07b775362a8af5968a66b56f6b0625f5869ba9",
+      "9852e4e7180d2ccae9db4c0531ac4f72a593660ab3267b3c195c18b4348d6edb",
+      "bf311ffcab5f5551378e45093bc4bedfa06d39f98e390cf46226fbfcf262092e",
+      "18fcede8d5443c47d6e1edf6af37f082878342722f3714850564ff92c42eec7e",
+      "3df71f935bc6f8bf1fd9f58794995ab428e2fb51262e23e75dabde1ab0ce0168",
+      "de8dd550eaf02c181c2ff8b788fe7ab342e9928702f5f9273b7ffd4723e1a84b"
+    ],
+    "process_id": "activate.evidence_closure.v1",
+    "started_at": "2026-09-13T23:01:00Z",
+    "completed_at": "2026-09-13T23:15:00Z",
+    "result_status": "drift_confirmed",
+    "logs_or_trace": "runs/2026-09-13/doc-audit/lab-doc-drift-audit-001/logs/commands.md",
+    "artifact_refs": [
+      "candidate_acts/memory-register.doc-audit.001.runnable-snapshot-lists-deprecated-devin-session.act.json",
+      "candidate_acts/memory-register.doc-audit.002.examples-still-route-through-devin-session-v1.act.json",
+      "candidate_acts/memory-register.doc-audit.003.structure-file-count-and-inventory-stale.act.json",
+      "candidate_acts/memory-register.doc-audit.004.devin-web-doc-knowledge-base-state-stale.act.json",
+      "candidate_acts/memory-register.doc-audit.005.inbox-docs-name-lab-log-as-ledger.act.json",
+      "candidate_acts/memory-register.doc-audit.006.cli-implementation-paths-not-in-repo.act.json",
+      "candidate_acts/memory-register.doc-audit.007.meu-lab-repo-name-not-resolvable.act.json",
+      "candidate_acts/memory-register.doc-audit.008.gate-terminology-in-active-research-fronts.act.json",
+      "candidate_acts/memory-register.doc-audit.009.single-ledger-project-inactive.act.json"
+    ]
+  },
+  "pending_reasons": [
+    "who: Devin session identity is not an authenticated Lab principal (contract requires who: authenticated)",
+    "requires_infra evidence_store: ledger public.logline_acts unreachable (Supabase project INACTIVE); nothing registered",
+    "human_confirmation not yet given; findings are candidates"
+  ],
+  "json_canonicalization": "jcs-rfc8785",
+  "hashes": {
+    "tuple_hash": "aa37b0d3da6a58bc3d9d532e43d3ea5c4ed979fe1980f223aa61bfba0ea54b85",
+    "content_hash": "f652fbc096bac35a4481672e86b94927398c8fb01a50ec59284bbc00f7b38f8e",
+    "algorithm": "sha256"
+  },
+  "id": "f652fbc096bac35a4481672e86b94927398c8fb01a50ec59284bbc00f7b38f8e"
+}
