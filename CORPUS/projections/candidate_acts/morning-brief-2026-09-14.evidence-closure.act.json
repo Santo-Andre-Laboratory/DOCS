@@ -1,0 +1,46 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-aba141eb18eb4a4a82efc45754173bbe",
+  "when": "2026-09-14T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "status": "registered",
+  "did": "attached.evidence_for_morning_brief.v1",
+  "this": "evidence:morning-brief-2026-09-14",
+  "if_ok": "review_evidence_scope",
+  "if_doubt": "re_run_listed_commands",
+  "if_not": "discard_evidence_claim",
+  "process": "activate.evidence_closure.v1",
+  "scope": "form and observable state only; no semantic truth, no admission, no activation",
+  "activation_note": "activate.evidence_closure.v1 declares requires_infra: evidence_store, which is unreachable (ledger project INACTIVE per PR #79) and defined only inside its own contract (audit finding F37); this record is register-only and claims no activation",
+  "target_projection": "projection:morning-brief-2026-09-14",
+  "claims_verified": [
+    "exactly two commits across all branches of DOCS, PROJECTIONS, AUTOMATION and ATLAS have a committer date in 2026-09-13T13:00Z/2026-09-14T13:00Z: 9dff752 at 13:05:22Z (devin/1789304626-morning-brief-2026-09-13) and ed8815d at 23:08:05Z (devin/1789340885-doc-drift-audit), both authored by Devin AI",
+    "ed8815d adds 14 files under runs/2026-09-13/doc-audit/lab-doc-drift-audit-001/ including 9 memory-register and 1 evidence-closure candidate; all 10 print receipt OK under external/LogLine-Foundation/conformance/tools/verify-receipt.mjs run from this session; the evidence-closure carries status pending_completion and who devin:session-6b9a75f1dd6b4ddbab0ff03dd10fe089",
+    "the 09-13 brief's 2 candidates also print receipt OK",
+    "DOCS has 79 pull requests all-time, all open, 0 merged and 0 closed; pulls/78/reviews, pulls/78/comments, pulls/79/reviews, pulls/79/comments each return 0; issues/comments?since=2026-09-13T13:00Z returns 0",
+    "gh api commits/ed8815d/check-runs returns total_count 0; actions/workflows returns total_count 0; repos/Santo-Andre-Laboratory/CORPUS returns 404; git clone of CORPUS and lab-bootstrap through the git proxy fails with not found although git_list_repos lists both",
+    "DOCS main is 958b9ec dated 2026-06-21 (85 days), one commit, 81 remote heads, visibility public, pushed_at 2026-09-13T23:08:06Z; .devin/config.local.json is tracked on main with blob fafe705fa80330bd8e43829d6aac1464a40e8723",
+    "PROJECTIONS, AUTOMATION and ATLAS latest commits are e12f6cb, 9b16775 and d3e1e57",
+    "system node is absent on this box; Node 22.12.0 was fetched into the session home directory",
+    "auto-0ab89ae8 last invocation 2026-09-14T13:01:15Z succeeded; auto-ea47f2ec last invocation 2026-09-07T17:00:20Z, rrule FREQ=WEEKLY;BYDAY=MO;BYHOUR=17, prompt names !lab_doc_audit; auto-8b82c1aa last invocation 2026-09-14T12:00:13Z succeeded, prompt names !war_room and lab-bootstrap; all six automations report MCP servers none; the API exposes only the last invocation",
+    "devin_session_search returns HTTP 403 Missing required permission org.sessions.view; devin_session_interact get on devin-6b9a75f1dd6b4ddbab0ff03dd10fe089 returns HTTP 403 Unauthorized",
+    "ipfbjwhnhgbxoynqmfxz.supabase.co does not resolve via getent hosts (exit 2) and its REST endpoint for logline_acts returns HTTP 000 from this session",
+    "git holds 38 morning-brief branches and the shared scratchpad holds 33 files, both ending at 09-13 before this brief"
+  ],
+  "claims_not_verified": [
+    "the content of the nine DRIFT findings in PR #79 (attributed to that PR; not re-derived line-by-line here)",
+    "the status INACTIVE @2026-09-13T23:05Z of the Supabase project (attributed to PR #79's evidence-closure; not observed by this session)",
+    "what dispatched session 6b9a75f1 and which credential it used to reach Supabase",
+    "whether auto-0ab89ae8 fired on 2026-09-09..09-12 and what auto-8b82c1aa's succeeded invocations produce",
+    "any row of public.logline_acts in the window"
+  ],
+  "admission_claimed": false,
+  "AUX_notes": "Evidence-closure candidate scoped to the observable state listed above. Register-only; not admitted.",
+  "hashes": {
+    "tuple_hash": "7c1a3f92216f3b275bca10e54437c613be3ac5f7f2db42cc34140c7bd2d0c21f",
+    "content_hash": "41f198b39e46dc4f04a837e770cd15dbc0cac6f779b9b9db8619f9ddf4a51564",
+    "algorithm": "sha256"
+  },
+  "id": "41f198b39e46dc4f04a837e770cd15dbc0cac6f779b9b9db8619f9ddf4a51564"
+}
