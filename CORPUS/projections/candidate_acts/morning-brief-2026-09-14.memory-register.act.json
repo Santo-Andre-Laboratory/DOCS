@@ -1,0 +1,57 @@
+{
+  "receipt_version": "logline.receipt.v0",
+  "json_canonicalization": "jcs-rfc8785",
+  "who": "devin-session:devin-aba141eb18eb4a4a82efc45754173bbe",
+  "when": "2026-09-14T13:00:00Z",
+  "confirmed_by": "devin-session",
+  "status": "registered",
+  "did": "registered.morning_brief_projection.v1",
+  "this": "projection:morning-brief-2026-09-14",
+  "if_ok": "review_projection_candidate",
+  "if_doubt": "rebuild_from_ledger_and_git",
+  "if_not": "discard_projection",
+  "process": "activate.memory_register.v1",
+  "session": "devin-aba141eb18eb4a4a82efc45754173bbe",
+  "playbook": "lab_morning_brief",
+  "skills_invoked": [
+    "lab-read-first",
+    "lab-critic"
+  ],
+  "projection_type": "morning_brief",
+  "not_truth": true,
+  "rebuildable": true,
+  "source_file": "CORPUS/projections/morning-brief-2026-09-14.md",
+  "observation_window": "2026-09-13T13:00:00Z/2026-09-14T13:00:00Z",
+  "ledger_queried": false,
+  "ledger_state": "not reachable from this session (getent exit 2, REST HTTP 000); the 09-13 doc-drift audit (PR #79, session 6b9a75f1) recorded supabase.get_project -> INACTIVE @2026-09-13T23:05Z",
+  "ledger_query_reason": "in-window Act movement is zero by construction if INACTIVE, otherwise unknown; no row was read by this brief",
+  "evidence_surfaces": [
+    "git (fresh clones of DOCS, PROJECTIONS, AUTOMATION, ATLAS; fetch of all heads; log --all --since over the window; ls-tree of origin/main; ls-tree -r of audit branches for runs/)",
+    "github_api via gh (pulls state=all; issues/comments?since; pulls/78,79/reviews and comments; commits/ed8815d/check-runs; actions/workflows; repos/CORPUS 404; repos/DOCS visibility+pushed_at)",
+    "devin_automation_manage list + get on auto-0ab89ae8, auto-ea47f2ec, auto-8b82c1aa; devin_session_search (403); devin_session_interact get devin-6b9a75f1 (403)",
+    "node external/LogLine-Foundation/conformance/tools/verify-receipt.mjs (Node 22.12.0 fetched into session home; system node absent) over PR #79's 10 candidates and PR #78's 2 candidates",
+    "getent hosts + curl against the ledger REST endpoint",
+    "shared automation scratchpad lab_morning_briefs/ (33 files) compared against 38 morning-brief branches in git"
+  ],
+  "repos_scanned": [
+    "Santo-Andre-Laboratory/DOCS",
+    "Santo-Andre-Laboratory/PROJECTIONS",
+    "Santo-Andre-Laboratory/AUTOMATION",
+    "Santo-Andre-Laboratory/ATLAS"
+  ],
+  "cards": [
+    "movement: the Sunday 23:0x audit lineage fired on 09-13 (ed8815d, PR #79) and shipped a full run folder runs/2026-09-13/doc-audit/lab-doc-drift-audit-001 with 9 memory-register + 1 evidence-closure (pending_completion) candidates, all 10 verifying OK; the 09-13 brief landed as PR #78",
+    "blocker: 79 open PRs with 0 merged and 0 reviewed ever, 0 check-runs, 0 workflows, main at one commit for 85 days, node absent for the fifth cycle, F37 evidence_store still unreachable, credential tracked on public main for the 21st cycle, Lab Pulse clone target lab-bootstrap not resolvable",
+    "ghost: session 6b9a75f1 reached Supabase with credentials no listed automation has and is 403 to this identity; the 09-09..09-12 brief hole remains unexplained; the Monday research synthesis is absent a third week; Lab Pulse reports succeeded with zero artifacts ever"
+  ],
+  "decisions_routed_to_dan": 3,
+  "admission_claimed": false,
+  "external_consequences_created": "none",
+  "AUX_notes": "Morning brief projection candidate for 2026-09-14. Register-only. Projection, not truth; candidate, not admitted.",
+  "hashes": {
+    "tuple_hash": "a3ae02d3956d38a9b730b586e34e01ab3d5bf4e5d158e43194095c9f04c9c182",
+    "content_hash": "bafd9b429bd0f72f1f71016e8e3127a8c5f79a6dbcf1664dd6c0b98881682ac6",
+    "algorithm": "sha256"
+  },
+  "id": "bafd9b429bd0f72f1f71016e8e3127a8c5f79a6dbcf1664dd6c0b98881682ac6"
+}
